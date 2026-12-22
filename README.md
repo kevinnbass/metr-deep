@@ -1,5 +1,11 @@
 # metr_deep: a public-records reconstruction of METR's funding, in-kind support and project independence
 
+## Start here
+
+![71 pale squares, one for each million dollars, with a third of one square in color](figures/who_gave_metr_71_million/CARD.png)
+
+**[METR raised about $71 million in six months. One grant on the public record fits, $350,000](figures/who_gave_metr_71_million/).** One page with the card, the tables, the sources and the limits, read again on December 22, 2026. Everything below is the full search behind it, as of September 16, 2026.
+
 This repository is an investigation pack. It reconstructs, from public records only, what money, in-kind resources, access, personnel relationships and governance conditions support METR (Model Evaluation and Threat Research, Inc., EIN 99-1219864), which of those have documented Anthropic investor or company connections, and how far each statement about them can be taken on the documents that exist.
 
 The pack was built on 16 September 2026 by a plan-driven pipeline (`PLAN.md`) of 59 research lanes, two adversarial audits, seven figure audits and a claim gate. Every fact lives in a row of `research/*.csv`, carries its source URL, an exact quote, the lane that found it and a review verdict, and is bound to one or more elements of the ten claims in `case.json`. Nothing enters the tables except through a reviewed promotion, and rows are never deleted; corrections append a note.

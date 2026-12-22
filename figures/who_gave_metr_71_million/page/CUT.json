@@ -1,0 +1,31 @@
+{
+ "sha256": "9d53f5b9d13e2b09dcd42faef15acc9960fe05a76f66531bdac2cd464b9cabcc",
+ "document": "METR, funding update, August 14, 2026",
+ "box": [
+  6,
+  3551,
+  2346,
+  3920
+ ],
+ "pad": 32,
+ "words": "In the last 6 months, METR raised commitments of around $71 million.",
+ "marked_words": "raised commitments of around $71 million",
+ "marks": [
+  [
+   1750,
+   52,
+   2151,
+   184
+  ],
+  [
+   56,
+   259,
+   2284,
+   391
+  ]
+ ],
+ "address": "https://metr.org/blog/2026-08-14-funding-update/",
+ "page_sha256": "0f0509f6dfccae57aacf6338e828acca0973457fa64d47fe266957394d47989e",
+ "seen": "2026-12-22T21:44:05Z",
+ "how": "Whole lines, as an ordinary browser 360 points wide showed the page on December 22, 2026, with blank paper above and below, nothing set anew."
+}

@@ -1,0 +1,203 @@
+{
+ "card": {
+  "cut": {
+   "caption": "METR, funding update, August 14, 2026",
+   "marks": [
+    [
+     1750,
+     52,
+     2151,
+     184
+    ],
+    [
+     56,
+     259,
+     2284,
+     391
+    ]
+   ],
+   "reads": "In the last 6 months, METR raised commitments of around $71 million.",
+   "rows": [],
+   "tall": 470
+  },
+  "foot": [
+   "One grant, from the Packard Foundation.",
+   "With every amount that may belong to it, 3.6%."
+  ],
+  "high": 2950,
+  "kind": "millions",
+  "known": "$350,000, the only grant we can trace",
+  "one": "one square, one million dollars",
+  "part": 350000,
+  "rest": "METR’s page names 17 supporters, but no amounts",
+  "share": "0.5%",
+  "squares": 71,
+  "title": [
+   "METR raised about $71 million",
+   "in six months"
+  ],
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2061,
+    258
+   ],
+   "text": "METR raised about $71 million"
+  },
+  {
+   "box": [
+    130,
+    292,
+    982,
+    397
+   ],
+   "text": "in six months"
+  },
+  {
+   "box": [
+    130,
+    2767,
+    1587,
+    2835
+   ],
+   "text": "With every amount that may belong to it, 3.6%."
+  },
+  {
+   "box": [
+    130,
+    2673,
+    1396,
+    2741
+   ],
+   "text": "One grant, from the Packard Foundation."
+  },
+  {
+   "box": [
+    130,
+    1994,
+    1585,
+    2070
+   ],
+   "text": "METR, funding update, August 14, 2026"
+  },
+  {
+   "box": [
+    1960,
+    491,
+    2829,
+    764
+   ],
+   "text": "0.5%"
+  },
+  {
+   "box": [
+    1960,
+    814,
+    2784,
+    913
+   ],
+   "text": "$350,000, the only"
+  },
+  {
+   "box": [
+    1960,
+    952,
+    2767,
+    1034
+   ],
+   "text": "grant we can trace"
+  },
+  {
+   "box": [
+    1960,
+    1164,
+    2320,
+    1234
+   ],
+   "text": "The rest"
+  },
+  {
+   "box": [
+    1960,
+    1268,
+    2794,
+    1357
+   ],
+   "text": "METR’s page names"
+  },
+  {
+   "box": [
+    1960,
+    1388,
+    2526,
+    1476
+   ],
+   "text": "17 supporters,"
+  },
+  {
+   "box": [
+    1960,
+    1508,
+    2599,
+    1578
+   ],
+   "text": "but no amounts"
+  },
+  {
+   "box": [
+    326,
+    1764,
+    1265,
+    1831
+   ],
+   "text": "one square, one million dollars"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    2110,
+    2677,
+    2587
+   ],
+   "name": "the cut"
+  },
+  {
+   "box": [
+    130,
+    491,
+    1864,
+    1697
+   ],
+   "count": 71,
+   "name": "the squares",
+   "part": 52,
+   "square": 150,
+   "step": 176
+  },
+  {
+   "box": [
+    1876,
+    562,
+    1938,
+    569
+   ],
+   "name": "the way to its words"
+  },
+  {
+   "box": [
+    130,
+    1723,
+    280,
+    1873
+   ],
+   "name": "the last row"
+  }
+ ],
+ "size": 1
+}

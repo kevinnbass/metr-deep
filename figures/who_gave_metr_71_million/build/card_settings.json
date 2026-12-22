@@ -1,0 +1,33 @@
+{
+ "card": {
+  "title": [
+   "METR raised about $71 million",
+   "in six months"
+  ],
+  "cut": "METR, funding update, August 14, 2026",
+  "tall": 470,
+  "reads": "In the last 6 months, METR raised commitments of around $71 million.",
+  "foot": [
+   "One grant, from the Packard Foundation.",
+   "With every amount that may belong to it, 3.6%."
+  ]
+ },
+ "picture": {
+  "kind": "millions",
+  "table": "three_counts",
+  "tables": [
+   "three_counts",
+   "on_record_for_2026",
+   "supporters_metr_names"
+  ],
+  "where": {
+   "count": "what fits"
+  },
+  "parts": "on_record_for_2026",
+  "names": "supporters_metr_names",
+  "high": 2950,
+  "known": "$350,000, the only grant we can trace",
+  "rest": "METR's page names 17 supporters, but no amounts",
+  "one": "one square, one million dollars"
+ }
+}
