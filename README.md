@@ -2,6 +2,10 @@
 
 ## Start here
 
+![Five rows, four of them Anthropic's, and the first word of the title, Independent](figures/anthropics_ai_ran_the_independent_test_of_anthropics_ai/CARD.png)
+
+**[Anthropic's AI ran the independent test of Anthropic's AI](figures/anthropics_ai_ran_the_independent_test_of_anthropics_ai/).** METR's report of December 22, 2026 on Anthropic's models, with every passage on who did the work, word for word and by section. METR chose the questions, was not paid and stands by its findings.
+
 ![71 pale squares, one for each million dollars, with a third of one square in color](figures/who_gave_metr_71_million/CARD.png)
 
 **[METR raised about $71 million in six months. One grant on the public record fits, $350,000](figures/who_gave_metr_71_million/).** One page with the card, the tables, the sources and the limits, read again on December 22, 2026. Everything below is the full search behind it, as of September 16, 2026.

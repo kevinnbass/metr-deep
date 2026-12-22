@@ -1,0 +1,26 @@
+{
+ "card": {
+  "title": [
+   "Anthropic's AI ran the independent test",
+   "of Anthropic's AI"
+  ],
+  "cut": "METR's own checklist, report of December 22, 2026",
+  "tall": 620,
+  "reads": "implemented all of our experiments.",
+  "foot": [
+   "Agent ensembles are teams of AI agents built on Anthropic's models.",
+   "METR chose the questions, was not paid and stands by its findings."
+  ]
+ },
+ "picture": {
+  "kind": "ledger",
+  "table": "rows",
+  "tables": [
+   "rows"
+  ],
+  "high": 2950,
+  "left": "thing",
+  "right": "whose",
+  "words": "words_on_the_page"
+ }
+}

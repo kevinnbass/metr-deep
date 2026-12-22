@@ -1,0 +1,206 @@
+{
+ "card": {
+  "cut": {
+   "caption": "METR’s own checklist, report of December 22, 2026",
+   "marks": [
+    [
+     1187,
+     86,
+     1529,
+     192
+    ],
+    [
+     1657,
+     492,
+     3127,
+     596
+    ]
+   ],
+   "reads": "implemented all of our experiments.",
+   "rows": [],
+   "tall": 620
+  },
+  "foot": [
+   "Agent ensembles are teams of AI agents built on Anthropic’s models.",
+   "METR chose the questions, was not paid and stands by its findings."
+  ],
+  "high": 2950,
+  "kind": "ledger",
+  "rows": [
+   [
+    "The AI that was tested",
+    "Anthropic’s"
+   ],
+   [
+    "The AI that ran the experiments",
+    "Anthropic’s"
+   ],
+   [
+    "The laptops and the desks",
+    "Anthropic’s"
+   ],
+   [
+    "The right to redact parts of it",
+    "Anthropic’s"
+   ],
+   [
+    "The first word of the title",
+    "Independent"
+   ]
+  ],
+  "title": [
+   "Anthropic’s AI ran the independent test",
+   "of Anthropic’s AI"
+  ],
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2649,
+    257
+   ],
+   "text": "Anthropic’s AI ran the independent test"
+  },
+  {
+   "box": [
+    130,
+    291,
+    1196,
+    423
+   ],
+   "text": "of Anthropic’s AI"
+  },
+  {
+   "box": [
+    130,
+    2768,
+    2227,
+    2835
+   ],
+   "text": "METR chose the questions, was not paid and stands by its findings."
+  },
+  {
+   "box": [
+    130,
+    2675,
+    2264,
+    2742
+   ],
+   "text": "Agent ensembles are teams of AI agents built on Anthropic’s models."
+  },
+  {
+   "box": [
+    130,
+    1919,
+    2037,
+    1994
+   ],
+   "text": "METR’s own checklist, report of December 22, 2026"
+  },
+  {
+   "box": [
+    130,
+    614,
+    1025,
+    683
+   ],
+   "text": "The AI that was tested"
+  },
+  {
+   "box": [
+    1650,
+    537,
+    2746,
+    725
+   ],
+   "text": "Anthropic’s"
+  },
+  {
+   "box": [
+    130,
+    864,
+    1383,
+    951
+   ],
+   "text": "The AI that ran the experiments"
+  },
+  {
+   "box": [
+    1650,
+    787,
+    2746,
+    975
+   ],
+   "text": "Anthropic’s"
+  },
+  {
+   "box": [
+    130,
+    1114,
+    1184,
+    1201
+   ],
+   "text": "The laptops and the desks"
+  },
+  {
+   "box": [
+    1650,
+    1037,
+    2746,
+    1225
+   ],
+   "text": "Anthropic’s"
+  },
+  {
+   "box": [
+    130,
+    1364,
+    1266,
+    1452
+   ],
+   "text": "The right to redact parts of it"
+  },
+  {
+   "box": [
+    1650,
+    1287,
+    2746,
+    1475
+   ],
+   "text": "Anthropic’s"
+  },
+  {
+   "box": [
+    130,
+    1614,
+    1102,
+    1683
+   ],
+   "text": "The first word of the title"
+  },
+  {
+   "box": [
+    1650,
+    1537,
+    2852,
+    1725
+   ],
+   "text": "Independent"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    2034,
+    2869,
+    2589
+   ],
+   "name": "the cut"
+  }
+ ],
+ "size": 1
+}

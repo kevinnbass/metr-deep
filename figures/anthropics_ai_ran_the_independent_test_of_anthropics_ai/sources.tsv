@@ -1,0 +1,4 @@
+source_id	what	address	sha256_of_the_page_as_read
+S1	METR, Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models, December 22, 2026, read the same afternoon	https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/	df1c468b563b674402c16103ac13f3b4cbcc04a56ca1848582f033d5fef616f1
+S2	Sam McCandlish, co-founder of Anthropic, post on X, December 22, 2026	https://x.com/Sam_McCandlish/status/2135454597938553079	
+S3	METR, Independent Assessment of Anthropic's Agent Control and Monitoring Systems, December 22, 2026	https://metr.org/blog/2026-12-22-anthropic-control-assessment/	62e1be10343cda8bda78b041c13de455a449574541408846d8cdc7ab0d8635d5

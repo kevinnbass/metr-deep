@@ -1,0 +1,37 @@
+{
+ "sha256": "200ca05d5ae745f2b5e8dfc570fe5d6e4d5c20fe105e77bb835f6880805b658a",
+ "document": "METR, checklist at the end of its report, December 22, 2026",
+ "box": [
+  200,
+  82,
+  3408,
+  661
+ ],
+ "pad": 32,
+ "words": "Recommendation: The evaluator ran the evaluations themselves via direct system access. Partially Anthropic’s agent ensembles entirely mediated our access to data and infrastructure and implemented all of our experiments.",
+ "cells": [
+  "Recommendation: The evaluator ran the evaluations themselves via direct system access.",
+  "Partially",
+  "Anthropic’s agent ensembles entirely mediated our access to data and infrastructure and implemented all of our experiments."
+ ],
+ "marked_words": "Partially ... implemented all of our experiments",
+ "marks": [
+  [
+   1187,
+   86,
+   1529,
+   192
+  ],
+  [
+   1657,
+   492,
+   3127,
+   596
+  ]
+ ],
+ "address": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+ "page_sha256": "df1c468b563b674402c16103ac13f3b4cbcc04a56ca1848582f033d5fef616f1",
+ "seen": "2026-12-22T22:11:47Z",
+ "width": 578,
+ "how": "One row of a table from its second column on, down to the end of a line, as an ordinary browser 578 points wide showed the page on December 22, 2026, with blank paper above and below, nothing set anew."
+}
