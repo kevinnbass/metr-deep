@@ -1,0 +1,402 @@
+{
+ "card": {
+  "day": "In a comment on the Alignment Forum, October 27, 2023",
+  "first": {
+   "about": "",
+   "address": "https://www.alignmentforum.org/posts/dxgEaDrEBkkE96CXr/thoughts-on-responsible-scaling-policies-and-regulation?commentId=HMAL8nK47hD6XBTCw",
+   "cut": "CUT_ran",
+   "label": "",
+   "marks": [
+    [
+     2850,
+     3,
+     4697,
+     112
+    ],
+    [
+     22,
+     163,
+     163,
+     271
+    ]
+   ],
+   "part": 1,
+   "rows": [
+    [
+     942,
+     0,
+     2789,
+     114
+    ],
+    [
+     2800,
+     1,
+     4737,
+     115
+    ],
+    [
+     26,
+     161,
+     1026,
+     274
+    ]
+   ],
+   "says": "Given this, if I personally ran the world I would not be open-sourcing or scaling up current systems."
+  },
+  "foot": [
+   "These are personal opinions, and METR’s test reports don’t call for a pause. “This” is a chance of “maybe",
+   "~1/1000” that the AI of 2023 could be made to do much more. The comment also calls it “defensible for an",
+   "individual company/country” to go on. On open models METR’s head has changed course since. The post of",
+   "December goes on: “I ultimately think the healthiest option is to bring in many more voices.” Amodei writes",
+   "that pacing “does not mean halting model training or technical progress”."
+  ],
+  "foot_size": 58,
+  "high": 3480,
+  "kind": "world",
+  "last": {
+   "about": "The first step of the plan to “pace” AI, September 2026",
+   "address": "https://darioamodei.com/post/we-must-pace-the-frontier",
+   "cut": "CUT_step",
+   "label": "Who Dario Amodei, the head of Anthropic, wants inside every big AI company",
+   "marks": [
+    [
+     2157,
+     482,
+     3229,
+     625
+    ]
+   ],
+   "part": 0.82,
+   "rows": [
+    [
+     1548,
+     0,
+     3817,
+     140
+    ],
+    [
+     23,
+     248,
+     3358,
+     388
+    ],
+    [
+     24,
+     480,
+     3232,
+     628
+    ]
+   ],
+   "says": "Each frontier AI company commits to giving ongoing, employee-like access to a team of embedded third-party evaluators (such as METR),"
+  },
+  "size": 78,
+  "title": [
+   "The head of METR, the group that tests",
+   "Anthropic’s AI, in October 2023:"
+  ],
+  "title_size": 140,
+  "under": "",
+  "voices": [
+   {
+    "about": "On X, May 22, 2026",
+    "label": "The head of METR again",
+    "mark": "much more slowly and carefully",
+    "words": "IMO, any “reasonable” civilization would clearly be taking things much more slowly and carefully with AI."
+   },
+   {
+    "about": "On X, December 22, 2026",
+    "label": "The person who led the writing of METR’s new report on Anthropic",
+    "mark": "you probably don’t get into this line of work if you think risk is really small",
+    "words": "Risk assessors are subject to their own selection effects, too — you probably don’t get into this line of work if you think risk is really small."
+   }
+  ]
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2650,
+    258
+   ],
+   "text": "The head of METR, the group that tests"
+  },
+  {
+   "box": [
+    130,
+    292,
+    2177,
+    425
+   ],
+   "text": "Anthropic’s AI, in October 2023:"
+  },
+  {
+   "box": [
+    130,
+    3310,
+    1941,
+    3365
+   ],
+   "text": "that pacing “does not mean halting model training or technical progress”."
+  },
+  {
+   "box": [
+    130,
+    3229,
+    2787,
+    3284
+   ],
+   "text": "December goes on: “I ultimately think the healthiest option is to bring in many more voices.” Amodei writes"
+  },
+  {
+   "box": [
+    130,
+    3146,
+    2839,
+    3203
+   ],
+   "text": "individual company/country” to go on. On open models METR’s head has changed course since. The post of"
+  },
+  {
+   "box": [
+    130,
+    3069,
+    2791,
+    3120
+   ],
+   "text": "~1/1000” that the AI of 2023 could be made to do much more. The comment also calls it “defensible for an"
+  },
+  {
+   "box": [
+    130,
+    2988,
+    2738,
+    3043
+   ],
+   "text": "These are personal opinions, and METR’s test reports don’t call for a pause. “This” is a chance of “maybe"
+  },
+  {
+   "box": [
+    130,
+    471,
+    2103,
+    547
+   ],
+   "text": "In a comment on the Alignment Forum, October 27, 2023"
+  },
+  {
+   "box": [
+    130,
+    1361,
+    938,
+    1428
+   ],
+   "text": "The head of METR again"
+  },
+  {
+   "box": [
+    130,
+    1450,
+    703,
+    1513
+   ],
+   "text": "On X, May 22, 2026"
+  },
+  {
+   "box": [
+    174,
+    1545,
+    2810,
+    1623
+   ],
+   "text": "IMO, any “reasonable” civilization would clearly be taking things much"
+  },
+  {
+   "box": [
+    174,
+    1651,
+    1448,
+    1727
+   ],
+   "text": "more slowly and carefully with AI."
+  },
+  {
+   "box": [
+    130,
+    1839,
+    2327,
+    1906
+   ],
+   "text": "The person who led the writing of METR’s new report on Anthropic"
+  },
+  {
+   "box": [
+    130,
+    1928,
+    880,
+    1986
+   ],
+   "text": "On X, December 22, 2026"
+  },
+  {
+   "box": [
+    174,
+    2023,
+    2589,
+    2102
+   ],
+   "text": "Risk assessors are subject to their own selection effects, too — you"
+  },
+  {
+   "box": [
+    174,
+    2128,
+    2802,
+    2206
+   ],
+   "text": "probably don’t get into this line of work if you think risk is really small."
+  },
+  {
+   "box": [
+    130,
+    2317,
+    2683,
+    2384
+   ],
+   "text": "Who Dario Amodei, the head of Anthropic, wants inside every big AI company"
+  },
+  {
+   "box": [
+    130,
+    2406,
+    1694,
+    2469
+   ],
+   "text": "The first step of the plan to “pace” AI, September 2026"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    593,
+    2741,
+    803
+   ],
+   "name": "line 1 of CUT_ran"
+  },
+  {
+   "box": [
+    130,
+    813,
+    2866,
+    1023
+   ],
+   "name": "line 2 of CUT_ran"
+  },
+  {
+   "box": [
+    130,
+    1033,
+    1568,
+    1243
+   ],
+   "name": "line 3 of CUT_ran"
+  },
+  {
+   "box": [
+    2590,
+    1541,
+    2820,
+    1627
+   ],
+   "name": "marked much",
+   "under": true
+  },
+  {
+   "box": [
+    164,
+    1646,
+    1145,
+    1732
+   ],
+   "name": "marked more slowly and carefully",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    1541,
+    138,
+    1734
+   ],
+   "name": "the bar beside much more slowly and carefully"
+  },
+  {
+   "box": [
+    2442,
+    2019,
+    2600,
+    2105
+   ],
+   "name": "marked you",
+   "under": true
+  },
+  {
+   "box": [
+    164,
+    2124,
+    2812,
+    2210
+   ],
+   "name": "marked probably don’t get into this line of work if you think risk is really small.",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    2019,
+    138,
+    2212
+   ],
+   "name": "the bar beside you probably don’t get into this line of work if you think risk is really small"
+  },
+  {
+   "box": [
+    130,
+    2489,
+    1673,
+    2620
+   ],
+   "name": "line 1 of CUT_step"
+  },
+  {
+   "box": [
+    130,
+    2630,
+    2373,
+    2761
+   ],
+   "name": "line 2 of CUT_step"
+  },
+  {
+   "box": [
+    130,
+    2771,
+    2289,
+    2902
+   ],
+   "name": "line 3 of CUT_step"
+  },
+  {
+   "box": [
+    130,
+    2910,
+    2870,
+    2911
+   ],
+   "name": "the end"
+  }
+ ],
+ "size": 1
+}

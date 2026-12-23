@@ -1,0 +1,55 @@
+{
+ "sha256": "e970bc91f50417cd1adb4d330212096e9a38c9e41eab85c8c470389e82bfcbb3",
+ "document": "a comment on the Alignment Forum, October 27, 2023",
+ "box": [
+  48,
+  540,
+  4785,
+  814
+ ],
+ "words": "Given this, if I personally ran the world I would not be open-sourcing or scaling up current systems.",
+ "marked_words": "would not be open-sourcing or scaling up",
+ "marks": [
+  [
+   2850,
+   3,
+   4697,
+   112
+  ],
+  [
+   22,
+   163,
+   163,
+   271
+  ]
+ ],
+ "rows": [
+  [
+   942,
+   0,
+   2789,
+   114
+  ],
+  [
+   2800,
+   1,
+   4737,
+   115
+  ],
+  [
+   26,
+   161,
+   1026,
+   274
+  ]
+ ],
+ "row_words": [
+  "Given this, if I personally ran the world",
+  "I would not be open-sourcing or scaling",
+  "up current systems."
+ ],
+ "address": "https://www.alignmentforum.org/posts/dxgEaDrEBkkE96CXr/thoughts-on-responsible-scaling-policies-and-regulation?commentId=HMAL8nK47hD6XBTCw",
+ "page_sha256": "9bc0b8c8deb0ca98aa5fd9907956d584992f1879e3ae0f5a072fc4788b348a69",
+ "seen": "2026-12-23T11:35:17Z",
+ "how": "set by a browser from the saved page, with the site's own type"
+}

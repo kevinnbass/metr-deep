@@ -1,0 +1,56 @@
+{
+ "card": {
+  "title": [
+   "The head of METR, the group that tests",
+   "Anthropic's AI, in October 2023:"
+  ],
+  "under": "",
+  "foot_size": 58,
+  "foot": [
+   "These are personal opinions, and METR's test reports don't call for a pause. “This” is a chance of “maybe",
+   "~1/1000” that the AI of 2023 could be made to do much more. The comment also calls it “defensible for an",
+   "individual company/country” to go on. On open models METR's head has changed course since. The post of",
+   "December goes on: “I ultimately think the healthiest option is to bring in many more voices.” Amodei writes",
+   "that pacing “does not mean halting model training or technical progress”."
+  ]
+ },
+ "picture": {
+  "kind": "world",
+  "table": "quotations",
+  "tables": [
+   "quotations"
+  ],
+  "high": 3480,
+  "title_size": 140,
+  "size": 78,
+  "day": "In a comment on the Alignment Forum, October 27, 2023",
+  "first": {
+   "cut": "CUT_ran",
+   "row": "Q01",
+   "label": ""
+  },
+  "voices": [
+   {
+    "row": "Q21",
+    "label": "The head of METR again",
+    "about": "On X, May 22, 2026",
+    "words": "IMO, any \"reasonable\" civilization would clearly be taking things much more slowly and carefully with AI.",
+    "mark": "much more slowly and carefully"
+   },
+   {
+    "row": "Q30",
+    "label": "The person who led the writing of METR's new report on Anthropic",
+    "about": "On X, December 22, 2026",
+    "words": "Risk assessors are subject to their own selection effects, too — you probably don't get into this line of work if you think risk is really small.",
+    "mark": "you probably don't get into this line of work if you think risk is really small"
+   }
+  ],
+  "last": {
+   "cut": "CUT_step",
+   "row": "Q41",
+   "label": "Who Dario Amodei, the head of Anthropic, wants inside every big AI company",
+   "about": "The first step of the plan to \"pace\" AI, September 2026",
+   "part": 0.82
+  }
+ }
+}

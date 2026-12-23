@@ -2,6 +2,10 @@
 
 ## Start here
 
+![The head of METR in a comment of October 27, 2023, and under it the same person in May 2026, the person who led the writing of METR's newest report on Anthropic, and the first step of Dario Amodei's plan to pace AI](figures/metrs_head_on_scaling_up_and_pausing_ai/CARD.png)
+
+**[The head of METR in October 2023: "if I personally ran the world I would not be open-sourcing or scaling up current systems"](figures/metrs_head_on_scaling_up_and_pausing_ai/).** The page has the comment with what stands around it, what METR's head wrote about the speed of AI in May 2026 and has changed since 2023, what the person who led the writing of METR's report on Anthropic said in December 2026, and the first step of Dario Amodei's plan to pace AI, which names METR as an example of the testers it wants inside every big AI company. These are personal opinions, and METR's test reports do not call for a pause.
+
 ![METR's form on its own independence, May 2026: the question about other conflicts of interest and METR's answer, at least 6 people](figures/metr_on_its_own_independence/CARD.png)
 
 **[At least 6 people who helped test the AI of Anthropic, Google, Meta and OpenAI had "close personal relationships with AI company staff"](figures/metr_on_its_own_independence/).** METR, which ran the test, says so itself in its report of May 2026. The page has its form on its own independence in three reports side by side, its footnote on unflattering claims that it left out and why, what its founder wrote about bad results, and the rules that it has had since the summer of 2026. METR takes no pay from the companies and stands by its conclusions.

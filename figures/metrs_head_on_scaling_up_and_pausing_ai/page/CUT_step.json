@@ -1,0 +1,49 @@
+{
+ "sha256": "9846708d3ff318d4444c914e75e50b92a559a727e060613e8fde0909389f4a2d",
+ "document": "We Must Pace the Frontier, September 2026",
+ "box": [
+  46,
+  102,
+  3863,
+  730
+ ],
+ "words": "Each frontier AI company commits to giving ongoing, employee-like access to a team of embedded third-party evaluators (such as METR ),",
+ "marked_words": "(such as METR ),",
+ "marks": [
+  [
+   2157,
+   482,
+   3229,
+   625
+  ]
+ ],
+ "rows": [
+  [
+   1548,
+   0,
+   3817,
+   140
+  ],
+  [
+   23,
+   248,
+   3358,
+   388
+  ],
+  [
+   24,
+   480,
+   3232,
+   628
+  ]
+ ],
+ "row_words": [
+  "Each frontier AI company commits",
+  "to giving ongoing, employee-like access to a team of",
+  "embedded third-party evaluators (such as METR ),"
+ ],
+ "address": "https://darioamodei.com/post/we-must-pace-the-frontier",
+ "page_sha256": "346a14ea12a7eedc79251aac8fdfb131f912fe3000607698ab2ca58cdcff48eb",
+ "seen": "2026-12-23T11:35:37Z",
+ "how": "set by a browser from the saved page, with the site's own type"
+}
