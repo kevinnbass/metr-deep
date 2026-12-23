@@ -28,4 +28,7 @@ Q26	S6	being too critical of Anthropic's redactions could make companies less wi
 Q27	S7	METR is not capable of being a meaningful check on Anthropic.	https://www.lesswrong.com/posts/eeJB8x2pK8injCuBN/is-metr-a-meaningful-check-on-anthropic
 Q28	S2	To mitigate informal pressures, we generally aim to share enough of the relevant evidence for the public to arrive at its own conclusions	https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/
 Q29	S9	METR will publish its analysis of our risk levels, incidents, or practices. Anthropic can't veto publication, but we can require them to redact information if it falls into predefined categories such as reproducing confidential IP.	https://www.anthropic.com/news/an-update-on-independent-evaluators
+Q31	S3	Except as explicitly noted in this report, Anthropic redacted no additional information that was material to our conclusions	https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/
+Q32	S4	Except as explicitly noted in this report, Anthropic redacted no additional information that was material to our conclusions	https://metr.org/blog/2026-12-22-anthropic-control-assessment/
+Q33	S10	We had near-employee access, we chose our scope, and very little was redacted.	https://x.com/ajeya_cotra/status/2135506377087070252
 Q30	S1	An IVO's pay and access should never depend on its findings, and both sides should disclose any financial ties, including support like free model credits.	https://www.anthropic.com/news/policy-principles-embedded-evaluators

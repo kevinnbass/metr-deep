@@ -10,7 +10,7 @@ def ok(c, w):
 R, L = ((P / n).read_text(encoding='utf-8') for n in ('README.md', 'LIMITS.md')); A = R + L
 def on(t, x=None): ok(t in (R if x is None else x), 'not on the page: ' + t[:110])
 ok('PICTURE LINE' not in R and R.splitlines()[2].startswith('![') and R.splitlines()[2].endswith('](CARD.png)'), 'the picture line')
-Q = rd('tables/quotations.tsv'); K = {x['id']: x['words'] for x in Q}; S = {z['source_id']: z for z in rd('sources.tsv')}; SENT = K['Q05']; ok(len(Q) == 30 and K['Q05'] == K['Q06'] == K['Q07'], 'one sentence three times'); ok(R.count(SENT) == 1 and '\n> ' + SENT + '\n' in R, 'the sentence on the page')
+Q = rd('tables/quotations.tsv'); K = {x['id']: x['words'] for x in Q}; S = {z['source_id']: z for z in rd('sources.tsv')}; SENT = K['Q05']; ok(len(Q) == 33 and K['Q05'] == K['Q06'] == K['Q07'], 'one sentence three times'); ok(R.count(SENT) == 1 and '\n> ' + SENT + '\n' in R, 'the sentence on the page')
 for x in Q: ok(x['address'] == S[x['source']]['address'], 'the address of ' + x['id'])
 rest = re.sub(r'!\[[^\]]*\]', '', A)
 for i, w in sorted(K.items(), key=lambda x: -len(x[1])):
@@ -26,6 +26,7 @@ on('| December 15, 2026 | Anthropic, on testers of AI companies.'); on('| Decemb
 ok(R.index(K['Q09']) < R.index('\n1. "' + K['Q10']) < R.index('\n2. "' + K['Q11']), 'the ranking')
 for t in ('from August to December 2026 and wrote three reports', '**METR tells this itself, takes no pay from Anthropic, only free use of its models for the work, and stands by its findings.**', 'It is not about its findings on the models. Nothing here says that METR changed a finding.', 'METR is chosen by Anthropic and is not paid.', 'The report of November 5 has a list', 'if a neutral body chooses', 'In November METR wrote', 'on November 29, 2026', 'on September 16, 2026', 'X was not searched.', 'The {} are not METR\'s whole blog.'.format(len(O)), 'on its work at Anthropic from August to December 2026.', 'an AI model made by Anthropic', 'needs Python 3 and nothing else', 'addresses and SHA-256.', 'And in December, on the changes', 'python3 -IB build/count.py --check\npython3 -IB build/count.py --web'): on(t)
 for t in ('**No finding is said to be softer for it.**', 'Access limitations and redactions, not the risk of the models.', 'METR gets free use of the models and no money.', 'is of November 5 only. The two reports of December have no such list.', 'METR had not come to a conclusion on it.', 'was declined, and the work was checked.', 'as their pages had them on December 23, 2026.', '[Anthropic, October 15, 2026]'): on(t, L)
+on('**In December.** Both reports of December 22 say: "' + K['Q31'] + '"'); on('The person who led the writing of the first one wrote on X: "' + K['Q33'] + '"'); ok(K['Q31'] == K['Q32'], 'one sentence in both reports of December')
 for z in S.values(): ok('](' + z['address'] + ')' in A, 'the address of ' + z['source_id'])
 for x in re.findall(r'\]\((?!http)([^)#]+)\)', A): ok(x == 'CARD.png' or (P / x).exists(), 'link ' + x)
 if '--web' in sys.argv:
@@ -33,7 +34,7 @@ if '--web' in sys.argv:
     fix = lambda t: re.sub(r' ([.,;:])', r'\1', re.sub(r'\s+', ' ', t.replace('\u2019', "'").replace('\u2018', "'").replace('\u201c', '"').replace('\u201d', '"').replace('\u00a0', ' ')))
     def page(u):
         t = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) count'}), timeout=120).read().decode('utf-8', 'replace'); t = re.sub(r'(?s)<(script|style|noscript).*?</\1>', ' ', t); t = re.sub(r'(?i)</?(p|h\d|li|tr|td|div|ul|ol|br)\b[^>]*>', ' ', t); return fix(html.unescape(re.sub(r'<[^>]+>', '', t)))
-    W = {s: page(S[s]['address']) for s in sorted({x['source'] for x in Q}) if s not in ('S6', 'S7')}; n = 0
+    W = {s: page(S[s]['address']) for s in sorted({x['source'] for x in Q}) if s not in ('S6', 'S7', 'S10')}; n = 0
     for x in Q:
         if x['source'] in W: ok(fix(x['words']) in W[x['source']], x['id'] + ' is not on its page any more'); n += 1
     ok(all(W[t['source']].count(fix(SENT)) == 1 for t in T), 'the sentence in the three reports'); print(n, 'passages found on', len(W), 'live pages, the sentence once in each of the three reports')
