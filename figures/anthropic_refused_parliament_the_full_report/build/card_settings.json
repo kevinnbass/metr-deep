@@ -1,0 +1,74 @@
+{
+ "card": {
+  "title": [
+   "Anthropic told Parliament no twice.",
+   "Four days later it wrote this."
+  ],
+  "under": "A committee of the British Parliament wants what Anthropic cut out of a report",
+  "under_low": 70,
+  "foot_size": 58,
+  "foot": [
+   "The report is on how much AI speeds up Anthropic's own research. METR wrote it and says that Anthropic",
+   "redacted “a majority of the evidence we found most informative”. Anthropic says that the rest “could",
+   "accelerate other AI developers”. It offered a private briefing on the published report and on why the rest is so",
+   "sensitive. The law that it wants would bind Anthropic, too. As of December 23, 2026 no answer to the third",
+   "letter had been published."
+  ]
+ },
+ "picture": {
+  "kind": "inquiry",
+  "table": "the_days",
+  "tables": [
+   "the_days",
+   "quotations",
+   "letters"
+  ],
+  "high": 3740,
+  "title_size": 150,
+  "lanes": [
+   {
+    "who": "committee",
+    "label": "They ask",
+    "color": "#141413",
+    "signs": {
+     "asks": "?"
+    }
+   },
+   {
+    "who": "Anthropic",
+    "label": "Anthropic",
+    "color": "#c96442",
+    "signs": {
+     "no": "No",
+     "paper": "Law"
+    }
+   }
+  ],
+  "papers": [
+   {
+    "cut": "CUT_no1",
+    "row": "S2/5",
+    "day": "December 4",
+    "about": "The first no goes on like this:"
+   },
+   {
+    "cut": "CUT_no2",
+    "row": "S4/4",
+    "day": "December 11",
+    "about": "They had asked again, in confidence. The answer:"
+   },
+   {
+    "cut": "CUT_word",
+    "row": "P1",
+    "day": "December 15",
+    "about": "Its paper on the law that it wants begins like this:"
+   },
+   {
+    "cut": "CUT_redact",
+    "row": "P4",
+    "day": "",
+    "about": "And further down in the same paper:"
+   }
+  ]
+ }
+}

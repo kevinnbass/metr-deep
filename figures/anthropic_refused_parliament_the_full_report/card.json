@@ -1,0 +1,756 @@
+{
+ "card": {
+  "every": [
+   [
+    "November",
+    27
+   ],
+   [
+    "November",
+    28
+   ],
+   [
+    "November",
+    29
+   ],
+   [
+    "November",
+    30
+   ],
+   [
+    "December",
+    1
+   ],
+   [
+    "December",
+    2
+   ],
+   [
+    "December",
+    3
+   ],
+   [
+    "December",
+    4
+   ],
+   [
+    "December",
+    5
+   ],
+   [
+    "December",
+    6
+   ],
+   [
+    "December",
+    7
+   ],
+   [
+    "December",
+    8
+   ],
+   [
+    "December",
+    9
+   ],
+   [
+    "December",
+    10
+   ],
+   [
+    "December",
+    11
+   ],
+   [
+    "December",
+    12
+   ],
+   [
+    "December",
+    13
+   ],
+   [
+    "December",
+    14
+   ],
+   [
+    "December",
+    15
+   ],
+   [
+    "December",
+    16
+   ]
+  ],
+  "foot": [
+   "The report is on how much AI speeds up Anthropic’s own research. METR wrote it and says that Anthropic",
+   "redacted “a majority of the evidence we found most informative”. Anthropic says that the rest “could",
+   "accelerate other AI developers”. It offered a private briefing on the published report and on why the rest is so",
+   "sensitive. The law that it wants would bind Anthropic, too. As of December 23, 2026 no answer to the third",
+   "letter had been published."
+  ],
+  "foot_size": 58,
+  "high": 3740,
+  "kind": "inquiry",
+  "lanes": [
+   {
+    "color": "#141413",
+    "label": "They ask",
+    "on": {
+     "0": "?",
+     "19": "?",
+     "7": "?"
+    }
+   },
+   {
+    "color": "#c96442",
+    "label": "Anthropic",
+    "on": {
+     "14": "No",
+     "18": "Law",
+     "7": "No"
+    }
+   }
+  ],
+  "papers": [
+   {
+    "about": "The first no goes on like this:",
+    "address": "https://committees.parliament.uk/publications/56190/documents/316849/default/",
+    "cut": "CUT_no1",
+    "day": "December 4",
+    "marks": [
+     [
+      4566,
+      43,
+      5575,
+      206
+     ],
+     [
+      52,
+      202,
+      1171,
+      359
+     ]
+    ],
+    "rows": [
+     [
+      2952,
+      46,
+      5612,
+      200
+     ],
+     [
+      47,
+      200,
+      1176,
+      353
+     ]
+    ],
+    "says": "We accept that this makes it hard for others to verify METR’s work."
+   },
+   {
+    "about": "They had asked again, in confidence. The answer:",
+    "address": "https://committees.parliament.uk/publications/56429/documents/318002/default/",
+    "cut": "CUT_no2",
+    "day": "December 11",
+    "marks": [
+     [
+      1292,
+      43,
+      2507,
+      206
+     ]
+    ],
+    "rows": [
+     [
+      15,
+      46,
+      2512,
+      199
+     ]
+    ],
+    "says": "Unfortunately, we are not able to provide it."
+   },
+   {
+    "about": "Its paper on the law that it wants begins like this:",
+    "address": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+    "cut": "CUT_word",
+    "day": "December 15",
+    "marks": [
+     [
+      440,
+      194,
+      2525,
+      319
+     ],
+     [
+      38,
+      394,
+      815,
+      521
+     ]
+    ],
+    "rows": [
+     [
+      24,
+      0,
+      2377,
+      131
+     ],
+     [
+      24,
+      192,
+      2565,
+      322
+     ],
+     [
+      26,
+      392,
+      2502,
+      524
+     ]
+    ],
+    "says": "As AI models grow more powerful, the public should not have to take developers at their word that these systems are safe."
+   },
+   {
+    "about": "And further down in the same paper:",
+    "address": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+    "cut": "CUT_redact",
+    "day": "",
+    "marks": [
+     [
+      1622,
+      2,
+      2441,
+      127
+     ],
+     [
+      38,
+      194,
+      1365,
+      308
+     ]
+    ],
+    "rows": [
+     [
+      25,
+      0,
+      2481,
+      130
+     ],
+     [
+      26,
+      192,
+      2299,
+      311
+     ],
+     [
+      25,
+      392,
+      1329,
+      523
+     ]
+    ],
+    "says": "Developers should also be able to redact sensitive information, but not to hide unfavorable findings."
+   }
+  ],
+  "title": [
+   "Anthropic told Parliament no twice.",
+   "Four days later it wrote this."
+  ],
+  "title_size": 150,
+  "under": "A committee of the British Parliament wants what Anthropic cut out of a report",
+  "under_low": 70
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2561,
+    266
+   ],
+   "text": "Anthropic told Parliament no twice."
+  },
+  {
+   "box": [
+    130,
+    300,
+    2042,
+    441
+   ],
+   "text": "Four days later it wrote this."
+  },
+  {
+   "box": [
+    130,
+    489,
+    2865,
+    565
+   ],
+   "text": "A committee of the British Parliament wants what Anthropic cut out of a report"
+  },
+  {
+   "box": [
+    130,
+    3570,
+    778,
+    3625
+   ],
+   "text": "letter had been published."
+  },
+  {
+   "box": [
+    130,
+    3488,
+    2792,
+    3544
+   ],
+   "text": "sensitive. The law that it wants would bind Anthropic, too. As of December 23, 2026 no answer to the third"
+  },
+  {
+   "box": [
+    130,
+    3407,
+    2829,
+    3462
+   ],
+   "text": "accelerate other AI developers”. It offered a private briefing on the published report and on why the rest is so"
+  },
+  {
+   "box": [
+    130,
+    3326,
+    2621,
+    3381
+   ],
+   "text": "redacted “a majority of the evidence we found most informative”. Anthropic says that the rest “could"
+  },
+  {
+   "box": [
+    130,
+    3245,
+    2783,
+    3300
+   ],
+   "text": "The report is on how much AI speeds up Anthropic’s own research. METR wrote it and says that Anthropic"
+  },
+  {
+   "box": [
+    662,
+    581,
+    934,
+    626
+   ],
+   "text": "November"
+  },
+  {
+   "box": [
+    680,
+    661,
+    742,
+    701
+   ],
+   "text": "27"
+  },
+  {
+   "box": [
+    792,
+    660,
+    854,
+    702
+   ],
+   "text": "28"
+  },
+  {
+   "box": [
+    902,
+    660,
+    964,
+    702
+   ],
+   "text": "29"
+  },
+  {
+   "box": [
+    1012,
+    660,
+    1077,
+    702
+   ],
+   "text": "30"
+  },
+  {
+   "box": [
+    1106,
+    581,
+    1379,
+    626
+   ],
+   "text": "December"
+  },
+  {
+   "box": [
+    1146,
+    661,
+    1166,
+    701
+   ],
+   "text": "1"
+  },
+  {
+   "box": [
+    1252,
+    660,
+    1282,
+    701
+   ],
+   "text": "2"
+  },
+  {
+   "box": [
+    1362,
+    660,
+    1394,
+    702
+   ],
+   "text": "3"
+  },
+  {
+   "box": [
+    1471,
+    661,
+    1506,
+    701
+   ],
+   "text": "4"
+  },
+  {
+   "box": [
+    1584,
+    661,
+    1615,
+    702
+   ],
+   "text": "5"
+  },
+  {
+   "box": [
+    1694,
+    660,
+    1726,
+    702
+   ],
+   "text": "6"
+  },
+  {
+   "box": [
+    1808,
+    661,
+    1836,
+    701
+   ],
+   "text": "7"
+  },
+  {
+   "box": [
+    1917,
+    660,
+    1948,
+    702
+   ],
+   "text": "8"
+  },
+  {
+   "box": [
+    2028,
+    660,
+    2060,
+    702
+   ],
+   "text": "9"
+  },
+  {
+   "box": [
+    2128,
+    660,
+    2181,
+    702
+   ],
+   "text": "10"
+  },
+  {
+   "box": [
+    2244,
+    661,
+    2286,
+    701
+   ],
+   "text": "11"
+  },
+  {
+   "box": [
+    2352,
+    660,
+    2402,
+    701
+   ],
+   "text": "12"
+  },
+  {
+   "box": [
+    2462,
+    660,
+    2514,
+    702
+   ],
+   "text": "13"
+  },
+  {
+   "box": [
+    2572,
+    661,
+    2625,
+    701
+   ],
+   "text": "14"
+  },
+  {
+   "box": [
+    2683,
+    661,
+    2736,
+    702
+   ],
+   "text": "15"
+  },
+  {
+   "box": [
+    2794,
+    661,
+    2848,
+    702
+   ],
+   "text": "16"
+  },
+  {
+   "box": [
+    130,
+    754.5,
+    405,
+    816.5
+   ],
+   "text": "They ask"
+  },
+  {
+   "box": [
+    130,
+    865.5,
+    434,
+    927.5
+   ],
+   "text": "Anthropic"
+  },
+  {
+   "box": [
+    130,
+    1031,
+    797,
+    1120
+   ],
+   "text": "December 4"
+  },
+  {
+   "box": [
+    837,
+    1067,
+    1676,
+    1131
+   ],
+   "text": "The first no goes on like this:"
+  },
+  {
+   "box": [
+    130,
+    1543,
+    872,
+    1632
+   ],
+   "text": "December 11"
+  },
+  {
+   "box": [
+    912,
+    1579,
+    2379,
+    1643
+   ],
+   "text": "They had asked again, in confidence. The answer:"
+  },
+  {
+   "box": [
+    130,
+    1895,
+    872,
+    1984
+   ],
+   "text": "December 15"
+  },
+  {
+   "box": [
+    912,
+    1931,
+    2332,
+    1995
+   ],
+   "text": "Its paper on the law that it wants begins like this:"
+  },
+  {
+   "box": [
+    130,
+    2537,
+    1205,
+    2601
+   ],
+   "text": "And further down in the same paper:"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    662,
+    729,
+    761,
+    828
+   ],
+   "name": "They ask, November 27, ?"
+  },
+  {
+   "box": [
+    1439,
+    729,
+    1538,
+    828
+   ],
+   "name": "They ask, December 4, ?"
+  },
+  {
+   "box": [
+    2771,
+    729,
+    2870,
+    828
+   ],
+   "name": "They ask, December 16, ?"
+  },
+  {
+   "box": [
+    1439,
+    840,
+    1538,
+    939
+   ],
+   "name": "Anthropic, December 4, No"
+  },
+  {
+   "box": [
+    2216,
+    840,
+    2315,
+    939
+   ],
+   "name": "Anthropic, December 11, No"
+  },
+  {
+   "box": [
+    2660,
+    840,
+    2759,
+    939
+   ],
+   "name": "Anthropic, December 15, Law"
+  },
+  {
+   "box": [
+    130,
+    1153,
+    2324,
+    1305
+   ],
+   "name": "line 1 of CUT_no1"
+  },
+  {
+   "box": [
+    130,
+    1313,
+    1091,
+    1465
+   ],
+   "name": "line 2 of CUT_no1"
+  },
+  {
+   "box": [
+    130,
+    1665,
+    2206,
+    1817
+   ],
+   "name": "line 1 of CUT_no2"
+  },
+  {
+   "box": [
+    130,
+    2017,
+    2392,
+    2169
+   ],
+   "name": "line 1 of CUT_word"
+  },
+  {
+   "box": [
+    130,
+    2177,
+    2569,
+    2329
+   ],
+   "name": "line 2 of CUT_word"
+  },
+  {
+   "box": [
+    130,
+    2337,
+    2508,
+    2489
+   ],
+   "name": "line 3 of CUT_word"
+  },
+  {
+   "box": [
+    130,
+    2617,
+    2507,
+    2769
+   ],
+   "name": "line 1 of CUT_redact"
+  },
+  {
+   "box": [
+    130,
+    2777,
+    2334,
+    2929
+   ],
+   "name": "line 2 of CUT_redact"
+  },
+  {
+   "box": [
+    130,
+    2937,
+    1416,
+    3089
+   ],
+   "name": "line 3 of CUT_redact"
+  }
+ ],
+ "size": 1
+}

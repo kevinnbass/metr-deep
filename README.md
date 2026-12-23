@@ -2,6 +2,10 @@
 
 ## Start here
 
+![A row of days from November 27 to December 16, 2026 with three requests by a committee of the British Parliament, two answers of no from Anthropic and Anthropic's paper on the law that it wants, and below it the sentences from the letters and the paper](figures/anthropic_refused_parliament_the_full_report/CARD.png)
+
+**[Anthropic refused twice to show a committee of the British Parliament what it cut out of an outside report on its AI](figures/anthropic_refused_parliament_the_full_report/).** The report is METR's, on how much AI speeds up Anthropic's own research. The page has all five letters whole, from November 27 to December 16, 2026, what METR writes about the redactions, and Anthropic's paper of December 15, which begins with the sentence that "the public should not have to take developers at their word". Anthropic gave its reason and offered a private briefing, and METR does not say that a bad finding was hidden.
+
 ![The head of METR in a comment of October 27, 2023, and under it the same person in May 2026, the person who led the writing of METR's newest report on Anthropic, and the first step of Dario Amodei's plan to pace AI](figures/metrs_head_on_scaling_up_and_pausing_ai/CARD.png)
 
 **[The head of METR in October 2023: "if I personally ran the world I would not be open-sourcing or scaling up current systems"](figures/metrs_head_on_scaling_up_and_pausing_ai/).** The page has the comment with what stands around it, what METR's head wrote about the speed of AI in May 2026 and has changed since 2023, what the person who led the writing of METR's report on Anthropic said in December 2026, and the first step of Dario Amodei's plan to pace AI, which names METR as an example of the testers it wants inside every big AI company. These are personal opinions, and METR's test reports do not call for a pause.

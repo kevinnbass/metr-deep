@@ -1,0 +1,36 @@
+{
+ "sha256": "ebf579c85bb555ec8cf3da6de9d67bcc2c63e2aecb370afce867b9838b8504fe",
+ "document": "Letter of Anthropic to the committee, December 11, 2026",
+ "box": [
+  803,
+  4495,
+  3326,
+  4648
+ ],
+ "pad": 46,
+ "page": 1,
+ "words": "Unfortunately, we are not able to provide it.",
+ "marked_words": "not able to provide it.",
+ "marks": [
+  [
+   1292,
+   43,
+   2507,
+   206
+  ]
+ ],
+ "rows": [
+  [
+   15,
+   46,
+   2512,
+   199
+  ]
+ ],
+ "row_words": [
+  "Unfortunately, we are not able to provide it."
+ ],
+ "address": "https://committees.parliament.uk/publications/56429/documents/318002/default/",
+ "page_sha256": "bf7d2c270f29d35496741c651d5141457772c0750710095606a56dbab11280cd",
+ "how": "Whole words of page 1, rendered from the PDF at 864 dots an inch, with blank paper above and below, nothing set anew."
+}

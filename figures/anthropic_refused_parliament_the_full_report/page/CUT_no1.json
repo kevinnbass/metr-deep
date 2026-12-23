@@ -1,0 +1,49 @@
+{
+ "sha256": "2195558f2083ece79403eecaf59bf9d4c6818561756dc00d309acc45666d2099",
+ "document": "Letter of Anthropic to the committee, December 4, 2026",
+ "box": [
+  803,
+  5690,
+  6431,
+  5997
+ ],
+ "pad": 46,
+ "page": 1,
+ "words": "unredacted report or with the omitted information. We accept that this makes it hard for others to verify METR’s work. This is a trade-off, and one that we continue to assess.",
+ "marked_words": "hard for others to verify METR’s work.",
+ "marks": [
+  [
+   4566,
+   43,
+   5575,
+   206
+  ],
+  [
+   52,
+   202,
+   1171,
+   359
+  ]
+ ],
+ "rows": [
+  [
+   2952,
+   46,
+   5612,
+   200
+  ],
+  [
+   47,
+   200,
+   1176,
+   353
+  ]
+ ],
+ "row_words": [
+  "We accept that this makes it hard for others to",
+  "verify METR’s work."
+ ],
+ "address": "https://committees.parliament.uk/publications/56190/documents/316849/default/",
+ "page_sha256": "141963e52fc022b8ed0194a9046cc949dea76d225e4d0f79ea27ed951d068330",
+ "how": "Whole words of page 1, rendered from the PDF at 864 dots an inch, with blank paper above and below, nothing set anew."
+}

@@ -1,0 +1,12 @@
+Anthropic told Parliament no twice. Four days later it wrote this. A committee of the British Parliament wants what Anthropic cut out of a report
+They ask: November 27 (?), December 4 (?), December 16 (?).
+Anthropic: December 4 (No), December 11 (No), December 15 (Law).
+December 4, The first no goes on like this:: “We accept that this makes it hard for others to verify METR’s work.”
+December 11, They had asked again, in confidence. The answer:: “Unfortunately, we are not able to provide it.”
+December 15, Its paper on the law that it wants begins like this:: “As AI models grow more powerful, the public should not have to take developers at their word that these systems are safe.”
+And further down in the same paper:: “Developers should also be able to redact sensitive information, but not to hide unfavorable findings.”
+The report is on how much AI speeds up Anthropic’s own research. METR wrote it and says that Anthropic
+redacted “a majority of the evidence we found most informative”. Anthropic says that the rest “could
+accelerate other AI developers”. It offered a private briefing on the published report and on why the rest is so
+sensitive. The law that it wants would bind Anthropic, too. As of December 23, 2026 no answer to the third
+letter had been published.

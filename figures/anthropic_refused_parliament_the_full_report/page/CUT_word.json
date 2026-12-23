@@ -1,0 +1,55 @@
+{
+ "sha256": "48cf50c7f3d7b566a731ce20e45f96989774ebe5adefa4f9100e4f968f7e193a",
+ "document": "Anthropic, Policy principles for embedding independent evaluators in frontier AI companies, December 15, 2026",
+ "box": [
+  32,
+  86,
+  2597,
+  610
+ ],
+ "words": "As AI models grow more powerful, the public should not have to take developers at their word that these systems are safe.",
+ "marked_words": "should not have to take developers at their word",
+ "marks": [
+  [
+   440,
+   194,
+   2525,
+   319
+  ],
+  [
+   38,
+   394,
+   815,
+   521
+  ]
+ ],
+ "rows": [
+  [
+   24,
+   0,
+   2377,
+   131
+  ],
+  [
+   24,
+   192,
+   2565,
+   322
+  ],
+  [
+   26,
+   392,
+   2502,
+   524
+  ]
+ ],
+ "row_words": [
+  "As AI models grow more powerful, the",
+  "public should not have to take developers",
+  "at their word that these systems are safe."
+ ],
+ "address": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+ "page_sha256": "a532ea47d48fb596a55ca541ccfb9db32ceea6904f6dec6b7df8dc22eedf6bc6",
+ "seen": "2026-12-23T12:16:33Z",
+ "how": "the first sentence, whole, at the page's own line breaks"
+}

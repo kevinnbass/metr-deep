@@ -1,0 +1,55 @@
+{
+ "sha256": "03c49d39e387c901a78aa31f8695887d631826ea8bd23db2af2d1e5294978fc0",
+ "document": "Anthropic, Policy principles for embedding independent evaluators in frontier AI companies, December 15, 2026",
+ "box": [
+  32,
+  88,
+  2513,
+  611
+ ],
+ "words": "Developers should also be able to redact sensitive information, but not to hide unfavorable findings.",
+ "marked_words": "able to redact sensitive information,",
+ "marks": [
+  [
+   1622,
+   2,
+   2441,
+   127
+  ],
+  [
+   38,
+   194,
+   1365,
+   308
+  ]
+ ],
+ "rows": [
+  [
+   25,
+   0,
+   2481,
+   130
+  ],
+  [
+   26,
+   192,
+   2299,
+   311
+  ],
+  [
+   25,
+   392,
+   1329,
+   523
+  ]
+ ],
+ "row_words": [
+  "Developers should also be able to redact",
+  "sensitive information, but not to hide",
+  "unfavorable findings."
+ ],
+ "address": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+ "page_sha256": "a532ea47d48fb596a55ca541ccfb9db32ceea6904f6dec6b7df8dc22eedf6bc6",
+ "seen": "2026-12-23T12:16:33Z",
+ "how": "one sentence of principle 5, whole, at the page's own line breaks"
+}
