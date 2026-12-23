@@ -1,0 +1,50 @@
+{
+ "sha256": "8bffc83d57e73111a104074e225a34d6637639461f5fc22bc338ea220e905735",
+ "document": "Anthropic, December 15, 2026",
+ "box": [
+  32,
+  1862,
+  4326,
+  2194
+ ],
+ "words": "An IVO’s pay and access should never depend on its findings,",
+ "marked_words": [
+  "pay and access should never depend on its findings,"
+ ],
+ "marks": [
+  [
+   2533,
+   2,
+   4254,
+   130
+  ],
+  [
+   38,
+   202,
+   1425,
+   329
+  ]
+ ],
+ "rows": [
+  [
+   1968,
+   0,
+   4294,
+   133
+  ],
+  [
+   18,
+   200,
+   1428,
+   332
+  ]
+ ],
+ "row_words": [
+  "An IVO’s pay and access should never",
+  "depend on its findings,"
+ ],
+ "address": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+ "page_sha256": "0c9ed77a4d29f9ffce94045ed3b9438678e441f8d7da20bf9536e991fd488d6c",
+ "seen": "2026-12-23T10:56:40Z",
+ "how": "the page as saved on December 23, 2026, opened at a width of 638"
+}

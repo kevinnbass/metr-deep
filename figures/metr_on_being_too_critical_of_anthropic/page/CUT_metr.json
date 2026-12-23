@@ -1,0 +1,85 @@
+{
+ "sha256": "c8b844236d3632ae7f95474c8ee134bf63e83ed61d1e7287b60e3fd64e05e315",
+ "document": "METR, November 5, 2026",
+ "box": [
+  25,
+  1044,
+  4690,
+  1661
+ ],
+ "words": "if we are too critical of Anthropic for access limitations or making particular redactions, this might make other companies or Anthropic itself less willing to work with us in the future.",
+ "marked_words": [
+  "too critical of Anthropic",
+  "less willing to work with us"
+ ],
+ "marks": [
+  [
+   1306,
+   2,
+   2960,
+   141
+  ],
+  [
+   1327,
+   474,
+   2091,
+   614
+  ],
+  [
+   2101,
+   472,
+   3161,
+   583
+  ]
+ ],
+ "rows": [
+  [
+   701,
+   0,
+   2964,
+   144
+  ],
+  [
+   2967,
+   0,
+   4497,
+   114
+  ],
+  [
+   27,
+   238,
+   2270,
+   385
+  ],
+  [
+   2273,
+   238,
+   4665,
+   385
+  ],
+  [
+   27,
+   472,
+   2095,
+   617
+  ],
+  [
+   2099,
+   470,
+   4078,
+   586
+  ]
+ ],
+ "row_words": [
+  "if we are too critical of Anthropic",
+  "for access limitations",
+  "or making particular redactions,",
+  "this might make other companies",
+  "or Anthropic itself less willing",
+  "to work with us in the future."
+ ],
+ "address": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/",
+ "page_sha256": "c204da21f76eb6f36f5a02fb70db50a0851ae04fdc08e66891459b4e6c7f832f",
+ "seen": "2026-12-23T10:56:40Z",
+ "how": "the page as saved on December 23, 2026, opened at a width of 590"
+}

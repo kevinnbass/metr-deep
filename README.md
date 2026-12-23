@@ -2,6 +2,10 @@
 
 ## Start here
 
+![Two passages. Anthropic says that a tester's pay and access should never depend on its findings. METR writes what may happen if it is too critical of Anthropic](figures/metr_on_being_too_critical_of_anthropic/CARD.png)
+
+**[METR, which tests Anthropic, wrote in three reports that being "too critical" could cost it access. Anthropic says that a tester's "pay and access should never depend on its findings"](figures/metr_on_being_too_critical_of_anthropic/).** METR's sentence in all three reports, its own ranking of what may have affected its work, and Anthropic's proposal for a law, word for word. METR tells all of this itself, takes no pay from Anthropic and stands by its findings.
+
 ![Five rows, four of them Anthropic's, and the first word of the title, Independent](figures/anthropics_ai_ran_the_independent_test_of_anthropics_ai/CARD.png)
 
 **[Anthropic's AI ran the independent test of Anthropic's AI](figures/anthropics_ai_ran_the_independent_test_of_anthropics_ai/).** METR's report of December 22, 2026 on Anthropic's models, with every passage on who did the work, word for word and by section. METR chose the questions, was not paid and stands by its findings.

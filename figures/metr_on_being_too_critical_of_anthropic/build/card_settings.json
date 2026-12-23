@@ -1,0 +1,68 @@
+{
+ "card": {
+  "title": [
+   "Being \"too critical of Anthropic\"",
+   "could cost a tester its access"
+  ],
+  "under": "",
+  "foot_size": 62,
+  "foot": [
+   "METR takes no fee from Anthropic, only free use of its AI, and it stands by its findings.",
+   "The sentence is about criticism of what METR wasn't shown or had to leave out,",
+   "not about its findings on the AI. The ranking is from the report of November 5."
+  ]
+ },
+ "picture": {
+  "kind": "access",
+  "table": "reports",
+  "tables": [
+   "quotations",
+   "reports"
+  ],
+  "high": 3540,
+  "title_size": 178,
+  "name_size": 132,
+  "who": "METR, a nonprofit that tests Anthropic's AI, says so itself",
+  "papers": [
+   {
+    "cut": "CUT_rule",
+    "row": "Q30",
+    "first": true,
+    "name": "Anthropic",
+    "label": [
+     "on outside testers,",
+     "which it calls IVOs,",
+     "December 15, 2026"
+    ]
+   },
+   {
+    "cut": "CUT_metr",
+    "row": "Q05",
+    "name": "METR",
+    "label": [
+     "on its work",
+     "at Anthropic,",
+     "November 5, 2026"
+    ]
+   },
+   {
+    "cut": "CUT_rank",
+    "row": "Q10",
+    "ranked": "Q09",
+    "first": true,
+    "name": "No. 1",
+    "label": [
+     "in its own ranking",
+     "of what may have",
+     "affected the report"
+    ]
+   }
+  ],
+  "count": "The same sentence in all three reports:",
+  "same": [
+   "Q05",
+   "Q06",
+   "Q07"
+  ]
+ }
+}

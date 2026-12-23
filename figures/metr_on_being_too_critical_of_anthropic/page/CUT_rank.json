@@ -1,0 +1,64 @@
+{
+ "sha256": "010811809298ebc6bc8734c6888b288f1c6614dffea724a9d6d03779d35e6eb4",
+ "document": "METR, November 5, 2026",
+ "box": [
+  25,
+  92,
+  4454,
+  477
+ ],
+ "words": "Considering impact on negotiations with other companies and possibility of Anthropic retracting access.",
+ "marked_words": [
+  "possibility of Anthropic retracting access."
+ ],
+ "marks": [
+  [
+   44,
+   242,
+   1672,
+   381
+  ],
+  [
+   1682,
+   243,
+   2929,
+   382
+  ]
+ ],
+ "rows": [
+  [
+   32,
+   0,
+   2554,
+   145
+  ],
+  [
+   2558,
+   1,
+   4429,
+   144
+  ],
+  [
+   17,
+   240,
+   1676,
+   384
+  ],
+  [
+   1679,
+   241,
+   2933,
+   385
+  ]
+ ],
+ "row_words": [
+  "Considering impact on negotiations",
+  "with other companies and",
+  "possibility of Anthropic",
+  "retracting access."
+ ],
+ "address": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/",
+ "page_sha256": "c204da21f76eb6f36f5a02fb70db50a0851ae04fdc08e66891459b4e6c7f832f",
+ "seen": "2026-12-23T10:56:40Z",
+ "how": "the page as saved on December 23, 2026, opened at a width of 590"
+}

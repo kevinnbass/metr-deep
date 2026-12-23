@@ -1,0 +1,529 @@
+{
+ "card": {
+  "count": {
+   "days": [
+    "November 5",
+    "December 22",
+    "December 22"
+   ],
+   "said": "The same sentence in all three reports:"
+  },
+  "foot": [
+   "METR takes no fee from Anthropic, only free use of its AI, and it stands by its findings.",
+   "The sentence is about criticism of what METR wasn’t shown or had to leave out,",
+   "not about its findings on the AI. The ranking is from the report of November 5."
+  ],
+  "foot_size": 62,
+  "high": 3540,
+  "kind": "access",
+  "name_size": 132,
+  "papers": [
+   {
+    "address": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+    "cut": "CUT_rule",
+    "day": "Anthropic, December 15, 2026",
+    "label": [
+     "on outside testers,",
+     "which it calls IVOs,",
+     "December 15, 2026"
+    ],
+    "marks": [
+     [
+      2533,
+      2,
+      4254,
+      130
+     ],
+     [
+      38,
+      202,
+      1425,
+      329
+     ]
+    ],
+    "name": "Anthropic",
+    "rows": [
+     [
+      1968,
+      0,
+      4294,
+      133
+     ],
+     [
+      18,
+      200,
+      1428,
+      332
+     ]
+    ],
+    "says": "An IVO’s pay and access should never depend on its findings,"
+   },
+   {
+    "address": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/",
+    "cut": "CUT_metr",
+    "day": "METR, November 5, 2026",
+    "label": [
+     "on its work",
+     "at Anthropic,",
+     "November 5, 2026"
+    ],
+    "marks": [
+     [
+      1306,
+      2,
+      2960,
+      141
+     ],
+     [
+      1327,
+      474,
+      2091,
+      614
+     ],
+     [
+      2101,
+      472,
+      3161,
+      583
+     ]
+    ],
+    "name": "METR",
+    "rows": [
+     [
+      701,
+      0,
+      2964,
+      144
+     ],
+     [
+      2967,
+      0,
+      4497,
+      114
+     ],
+     [
+      27,
+      238,
+      2270,
+      385
+     ],
+     [
+      2273,
+      238,
+      4665,
+      385
+     ],
+     [
+      27,
+      472,
+      2095,
+      617
+     ],
+     [
+      2099,
+      470,
+      4078,
+      586
+     ]
+    ],
+    "says": "if we are too critical of Anthropic for access limitations or making particular redactions, this might make other companies or Anthropic itself less willing to work with us in the future."
+   },
+   {
+    "address": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/",
+    "cut": "CUT_rank",
+    "day": "METR, November 5, 2026",
+    "label": [
+     "in its own ranking",
+     "of what may have",
+     "affected the report"
+    ],
+    "marks": [
+     [
+      44,
+      242,
+      1672,
+      381
+     ],
+     [
+      1682,
+      243,
+      2929,
+      382
+     ]
+    ],
+    "name": "No. 1",
+    "rows": [
+     [
+      32,
+      0,
+      2554,
+      145
+     ],
+     [
+      2558,
+      1,
+      4429,
+      144
+     ],
+     [
+      17,
+      240,
+      1676,
+      384
+     ],
+     [
+      1679,
+      241,
+      2933,
+      385
+     ]
+    ],
+    "says": "Considering impact on negotiations with other companies and possibility of Anthropic retracting access."
+   }
+  ],
+  "title": [
+   "Being “too critical of Anthropic”",
+   "could cost a tester its access"
+  ],
+  "title_size": 178,
+  "under": "METR, a nonprofit that tests Anthropic’s AI, says so itself"
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2723,
+    294
+   ],
+   "text": "Being “too critical of Anthropic”"
+  },
+  {
+   "box": [
+    130,
+    328,
+    2510,
+    461
+   ],
+   "text": "could cost a tester its access"
+  },
+  {
+   "box": [
+    130,
+    509,
+    2652,
+    606
+   ],
+   "text": "METR, a nonprofit that tests Anthropic’s AI, says so itself"
+  },
+  {
+   "box": [
+    130,
+    3366,
+    2200,
+    3425
+   ],
+   "text": "not about its findings on the AI. The ranking is from the report of November 5."
+  },
+  {
+   "box": [
+    130,
+    3285,
+    2270,
+    3340
+   ],
+   "text": "The sentence is about criticism of what METR wasn’t shown or had to leave out,"
+  },
+  {
+   "box": [
+    130,
+    3200,
+    2421,
+    3259
+   ],
+   "text": "METR takes no fee from Anthropic, only free use of its AI, and it stands by its findings."
+  },
+  {
+   "box": [
+    130,
+    714,
+    787,
+    842
+   ],
+   "text": "Anthropic"
+  },
+  {
+   "box": [
+    130,
+    862,
+    623,
+    917
+   ],
+   "text": "on outside testers,"
+  },
+  {
+   "box": [
+    130,
+    942,
+    631,
+    997
+   ],
+   "text": "which it calls IVOs,"
+  },
+  {
+   "box": [
+    130,
+    1021,
+    657,
+    1077
+   ],
+   "text": "December 15, 2026"
+  },
+  {
+   "box": [
+    130,
+    1196,
+    574,
+    1301
+   ],
+   "text": "METR"
+  },
+  {
+   "box": [
+    130,
+    1346,
+    421,
+    1393
+   ],
+   "text": "on its work"
+  },
+  {
+   "box": [
+    130,
+    1426,
+    472,
+    1485
+   ],
+   "text": "at Anthropic,"
+  },
+  {
+   "box": [
+    130,
+    1505,
+    633,
+    1561
+   ],
+   "text": "November 5, 2026"
+  },
+  {
+   "box": [
+    130,
+    2220,
+    1342,
+    2284
+   ],
+   "text": "The same sentence in all three reports:"
+  },
+  {
+   "box": [
+    1466,
+    2224,
+    1798,
+    2271
+   ],
+   "text": "November 5"
+  },
+  {
+   "box": [
+    1910,
+    2224,
+    2277,
+    2271
+   ],
+   "text": "December 22"
+  },
+  {
+   "box": [
+    2389,
+    2224,
+    2756,
+    2271
+   ],
+   "text": "December 22"
+  },
+  {
+   "box": [
+    130,
+    2397,
+    454,
+    2494
+   ],
+   "text": "No. 1"
+  },
+  {
+   "box": [
+    130,
+    2542,
+    596,
+    2601
+   ],
+   "text": "in its own ranking"
+  },
+  {
+   "box": [
+    130,
+    2622,
+    604,
+    2681
+   ],
+   "text": "of what may have"
+  },
+  {
+   "box": [
+    130,
+    2702,
+    630,
+    2761
+   ],
+   "text": "affected the report"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    830,
+    696,
+    2870,
+    849
+   ],
+   "name": "line 1 of CUT_rule"
+  },
+  {
+   "box": [
+    830,
+    859,
+    2090,
+    1012
+   ],
+   "name": "line 2 of CUT_rule"
+  },
+  {
+   "box": [
+    830,
+    1180,
+    2667,
+    1335
+   ],
+   "name": "line 1 of CUT_metr"
+  },
+  {
+   "box": [
+    830,
+    1345,
+    2091,
+    1500
+   ],
+   "name": "line 2 of CUT_metr"
+  },
+  {
+   "box": [
+    830,
+    1510,
+    2651,
+    1665
+   ],
+   "name": "line 3 of CUT_metr"
+  },
+  {
+   "box": [
+    830,
+    1675,
+    2768,
+    1830
+   ],
+   "name": "line 4 of CUT_metr"
+  },
+  {
+   "box": [
+    830,
+    1840,
+    2514,
+    1995
+   ],
+   "name": "line 5 of CUT_metr"
+  },
+  {
+   "box": [
+    830,
+    2005,
+    2444,
+    2160
+   ],
+   "name": "line 6 of CUT_metr"
+  },
+  {
+   "box": [
+    1390,
+    2202,
+    1448,
+    2280
+   ],
+   "name": "report 1"
+  },
+  {
+   "box": [
+    1834,
+    2202,
+    1892,
+    2280
+   ],
+   "name": "report 2"
+  },
+  {
+   "box": [
+    2313,
+    2202,
+    2371,
+    2280
+   ],
+   "name": "report 3"
+  },
+  {
+   "box": [
+    830,
+    2376,
+    2870,
+    2530
+   ],
+   "name": "line 1 of CUT_rank"
+  },
+  {
+   "box": [
+    830,
+    2540,
+    2359,
+    2694
+   ],
+   "name": "line 2 of CUT_rank"
+  },
+  {
+   "box": [
+    830,
+    2704,
+    2192,
+    2858
+   ],
+   "name": "line 3 of CUT_rank"
+  },
+  {
+   "box": [
+    830,
+    2868,
+    1875,
+    3022
+   ],
+   "name": "line 4 of CUT_rank"
+  }
+ ],
+ "size": 1
+}
