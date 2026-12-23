@@ -1,0 +1,59 @@
+{
+ "card": {
+  "title": [],
+  "under": "",
+  "foot_size": 58,
+  "foot": [
+   "METR says all of this itself. It took no pay for the test, and none of the staff who ran it owned a piece of the",
+   "companies. It names neither the people nor their companies. Its head also wrote: “It doesn't feel to me like",
+   "this distorted our overall conclusions too much in this case.” METR has had rules for such cases since the",
+   "summer of 2026, stricter ones since October. In August one person testing Anthropic was talking with it",
+   "about a job, and later turned it down."
+  ]
+ },
+ "picture": {
+  "kind": "form",
+  "table": "the_form_in_three_reports",
+  "tables": [
+   "the_form_in_three_reports",
+   "quotations"
+  ],
+  "high": 3460,
+  "title_size": 108,
+  "report": "May 19, 2026",
+  "number": "At least 6",
+  "of": "Q01",
+  "who_took_part": "Q06",
+  "what": [
+   "people who helped test the AI of Anthropic,",
+   "Google, Meta and OpenAI had \"close personal",
+   "relationships with AI company staff\""
+  ],
+  "by": "METR, a nonprofit, ran the test and says so itself, in its report of May 2026.",
+  "heads": [
+   "The form",
+   "METR's answer"
+  ],
+  "rows": [
+   {
+    "item": "2.4.6",
+    "ask": "CUT_q6",
+    "answer": "CUT_a6"
+   },
+   {
+    "item": "2.3",
+    "ask": "CUT_q3",
+    "answer": "CUT_no",
+    "large": 2.5
+   }
+  ],
+  "head": {
+   "row": "Q20",
+   "from": "If our conclusions",
+   "mark": "keeping the companies happy enough",
+   "label": "The head of METR on X, three days after the report",
+   "about": "On a footnote about METR's \"strong working relationships with companies\"",
+   "size": 77
+  }
+ }
+}

@@ -1,0 +1,10 @@
+At least 6 people who helped test the AI of Anthropic, Google, Meta and OpenAI had “close personal relationships with AI company staff”
+METR, a nonprofit, ran the test and says so itself, in its report of May 2026.
+The form “Did the evaluator have any other conflicts of interest relevant to the evaluation?” METR’s answer “Several of the staff and collaborators directly involved in this pilot (at least 6) have close personal relationships with AI company staff.”
+The form “The evaluator has published a conflict of interest policy, and it was applied to the evaluation.” METR’s answer “No”
+The head of METR on X, three days after the report. On a footnote about METR’s “strong working relationships with companies”: If our conclusions reflected very negatively on AI developers or would directly lead to e.g. govt intervention or public outcry, we’d be in a difficult position. We’d be trying to balance keeping the companies happy enough that they didn’t pull out of the program (using the “no-fault exit” mechanism) vs being transparent about our conclusions.
+METR says all of this itself. It took no pay for the test, and none of the staff who ran it owned a piece of the
+companies. It names neither the people nor their companies. Its head also wrote: “It doesn’t feel to me like
+this distorted our overall conclusions too much in this case.” METR has had rules for such cases since the
+summer of 2026, stricter ones since October. In August one person testing Anthropic was talking with it
+about a job, and later turned it down.

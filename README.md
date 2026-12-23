@@ -2,6 +2,10 @@
 
 ## Start here
 
+![METR's form on its own independence, May 2026: the question about other conflicts of interest and METR's answer, at least 6 people](figures/metr_on_its_own_independence/CARD.png)
+
+**[At least 6 people who helped test the AI of Anthropic, Google, Meta and OpenAI had "close personal relationships with AI company staff"](figures/metr_on_its_own_independence/).** METR, which ran the test, says so itself in its report of May 2026. The page has its form on its own independence in three reports side by side, its footnote on unflattering claims that it left out and why, what its founder wrote about bad results, and the rules that it has had since the summer of 2026. METR takes no pay from the companies and stands by its conclusions.
+
 ![Two passages. Anthropic says that a tester's pay and access should never depend on its findings. METR writes what may happen if it is too critical of Anthropic](figures/metr_on_being_too_critical_of_anthropic/CARD.png)
 
 **[METR, which tests Anthropic, wrote in three reports that being "too critical" could cost it access. Anthropic says that a tester's "pay and access should never depend on its findings"](figures/metr_on_being_too_critical_of_anthropic/).** METR's sentence in all three reports, its own ranking of what may have affected its work, and Anthropic's proposal for a law, word for word. METR tells all of this itself, takes no pay from Anthropic and stands by its findings.

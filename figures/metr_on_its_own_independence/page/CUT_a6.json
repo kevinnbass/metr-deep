@@ -1,0 +1,69 @@
+{
+ "sha256": "5b80fe757610175e772e517588a651479c606d107a642fcd17ea40554dd74a55",
+ "document": "METR, Frontier Risk Report, May 19, 2026, page 69",
+ "box": [
+  4759,
+  3044,
+  6449,
+  3565
+ ],
+ "pad": 35,
+ "page": 69,
+ "words": "Several of the staff and collaborators directly involved in this pilot (at least 6) have close personal relationships with AI company staff.",
+ "marked_words": "(at least 6) ... close personal relationships",
+ "marks": [
+  [
+   1271,
+   167,
+   1632,
+   291
+  ],
+  [
+   40,
+   302,
+   138,
+   426
+  ],
+  [
+   379,
+   302,
+   1599,
+   426
+  ]
+ ],
+ "rows": [
+  [
+   12,
+   35,
+   1679,
+   152
+  ],
+  [
+   12,
+   170,
+   1660,
+   287
+  ],
+  [
+   12,
+   304,
+   1634,
+   421
+  ],
+  [
+   12,
+   439,
+   1052,
+   556
+  ]
+ ],
+ "row_words": [
+  "Several of the staff and collaborators",
+  "directly involved in this pilot (at least",
+  "6) have close personal relationships",
+  "with AI company staff."
+ ],
+ "address": "https://metr.org/risk-report-feb-mar-2026.pdf",
+ "page_sha256": "63495e7e93c0a8e9d7de9ddc00e8b778f2ba271eb119a4ec932df1e567752ca1",
+ "how": "Whole words of page 69, rendered from the PDF at 864 dots an inch, with blank paper above and below, nothing set anew."
+}

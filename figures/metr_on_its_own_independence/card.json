@@ -1,0 +1,508 @@
+{
+ "card": {
+  "by": "METR, a nonprofit, ran the test and says so itself, in its report of May 2026.",
+  "foot": [
+   "METR says all of this itself. It took no pay for the test, and none of the staff who ran it owned a piece of the",
+   "companies. It names neither the people nor their companies. Its head also wrote: “It doesn’t feel to me like",
+   "this distorted our overall conclusions too much in this case.” METR has had rules for such cases since the",
+   "summer of 2026, stricter ones since October. In August one person testing Anthropic was talking with it",
+   "about a job, and later turned it down."
+  ],
+  "foot_size": 58,
+  "form": [
+   {
+    "answer": {
+     "cut": "CUT_a6",
+     "marks": [
+      [
+       1271,
+       167,
+       1632,
+       291
+      ],
+      [
+       40,
+       302,
+       138,
+       426
+      ],
+      [
+       379,
+       302,
+       1599,
+       426
+      ]
+     ],
+     "page": 69,
+     "rows": [
+      [
+       12,
+       35,
+       1679,
+       152
+      ],
+      [
+       12,
+       170,
+       1660,
+       287
+      ],
+      [
+       12,
+       304,
+       1634,
+       421
+      ],
+      [
+       12,
+       439,
+       1052,
+       556
+      ]
+     ],
+     "says": "Several of the staff and collaborators directly involved in this pilot (at least 6) have close personal relationships with AI company staff."
+    },
+    "ask": {
+     "cut": "CUT_q6",
+     "marks": [
+      [
+       1470,
+       33,
+       2319,
+       157
+      ]
+     ],
+     "page": 69,
+     "rows": [
+      [
+       38,
+       35,
+       1861,
+       152
+      ],
+      [
+       1863,
+       35,
+       2839,
+       152
+      ],
+      [
+       38,
+       170,
+       751,
+       287
+      ]
+     ],
+     "says": "Did the evaluator have any other conflicts of interest relevant to the evaluation?"
+    },
+    "item": "2.4.6",
+    "large": 1
+   },
+   {
+    "answer": {
+     "cut": "CUT_no",
+     "marks": [
+      [
+       40,
+       33,
+       174,
+       157
+      ]
+     ],
+     "page": 68,
+     "rows": [
+      [
+       12,
+       35,
+       209,
+       153
+      ]
+     ],
+     "says": "No"
+    },
+    "ask": {
+     "cut": "CUT_q3",
+     "marks": [
+      [
+       2047,
+       33,
+       2410,
+       157
+      ],
+      [
+       40,
+       168,
+       836,
+       292
+      ]
+     ],
+     "page": 68,
+     "rows": [
+      [
+       680,
+       35,
+       2438,
+       153
+      ],
+      [
+       39,
+       170,
+       1670,
+       287
+      ],
+      [
+       1672,
+       170,
+       2502,
+       287
+      ]
+     ],
+     "says": "The evaluator has published a conflict of interest policy, and it was applied to the evaluation."
+    },
+    "item": "2.3",
+    "large": 2.5
+   }
+  ],
+  "head": {
+   "about": "On a footnote about METR’s “strong working relationships with companies”",
+   "label": "The head of METR on X, three days after the report",
+   "mark": "keeping the companies happy enough",
+   "size": 77,
+   "words": "If our conclusions reflected very negatively on AI developers or would directly lead to e.g. govt intervention or public outcry, we’d be in a difficult position. We’d be trying to balance keeping the companies happy enough that they didn’t pull out of the program (using the “no-fault exit” mechanism) vs being transparent about our conclusions."
+  },
+  "heads": [
+   "The form",
+   "METR’s answer"
+  ],
+  "high": 3460,
+  "kind": "form",
+  "number": "At least 6",
+  "title": [],
+  "title_size": 108,
+  "under": "",
+  "what": [
+   "people who helped test the AI of Anthropic,",
+   "Google, Meta and OpenAI had “close personal",
+   "relationships with AI company staff”"
+  ]
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    3290,
+    1045,
+    3345
+   ],
+   "text": "about a job, and later turned it down."
+  },
+  {
+   "box": [
+    130,
+    3208,
+    2721,
+    3264
+   ],
+   "text": "summer of 2026, stricter ones since October. In August one person testing Anthropic was talking with it"
+  },
+  {
+   "box": [
+    130,
+    3138,
+    2761,
+    3182
+   ],
+   "text": "this distorted our overall conclusions too much in this case.” METR has had rules for such cases since the"
+  },
+  {
+   "box": [
+    130,
+    3057,
+    2769,
+    3112
+   ],
+   "text": "companies. It names neither the people nor their companies. Its head also wrote: “It doesn’t feel to me like"
+  },
+  {
+   "box": [
+    130,
+    2976,
+    2782,
+    3031
+   ],
+   "text": "METR says all of this itself. It took no pay for the test, and none of the staff who ran it owned a piece of the"
+  },
+  {
+   "box": [
+    126,
+    95,
+    1760,
+    369
+   ],
+   "text": "At least 6"
+  },
+  {
+   "box": [
+    130,
+    413,
+    2278,
+    515
+   ],
+   "text": "people who helped test the AI of Anthropic,"
+  },
+  {
+   "box": [
+    130,
+    537,
+    2397,
+    640
+   ],
+   "text": "Google, Meta and OpenAI had “close personal"
+  },
+  {
+   "box": [
+    130,
+    662,
+    1934,
+    764
+   ],
+   "text": "relationships with AI company staff”"
+  },
+  {
+   "box": [
+    130,
+    808,
+    2568,
+    879
+   ],
+   "text": "METR, a nonprofit, ran the test and says so itself, in its report of May 2026."
+  },
+  {
+   "box": [
+    130,
+    993,
+    433,
+    1046
+   ],
+   "text": "The form"
+  },
+  {
+   "box": [
+    1535,
+    993,
+    2045,
+    1046
+   ],
+   "text": "METR’s answer"
+  },
+  {
+   "box": [
+    130,
+    2110,
+    1804,
+    2177
+   ],
+   "text": "The head of METR on X, three days after the report"
+  },
+  {
+   "box": [
+    130,
+    2199,
+    2264,
+    2262
+   ],
+   "text": "On a footnote about METR’s “strong working relationships with companies”"
+  },
+  {
+   "box": [
+    174,
+    2296,
+    2723,
+    2374
+   ],
+   "text": "If our conclusions reflected very negatively on AI developers or would"
+  },
+  {
+   "box": [
+    174,
+    2399,
+    2586,
+    2477
+   ],
+   "text": "directly lead to e.g. govt intervention or public outcry, we’d be in a"
+  },
+  {
+   "box": [
+    174,
+    2502,
+    2855,
+    2580
+   ],
+   "text": "difficult position. We’d be trying to balance keeping the companies happy"
+  },
+  {
+   "box": [
+    174,
+    2605,
+    2827,
+    2683
+   ],
+   "text": "enough that they didn’t pull out of the program (using the “no-fault exit”"
+  },
+  {
+   "box": [
+    174,
+    2708,
+    2240,
+    2786
+   ],
+   "text": "mechanism) vs being transparent about our conclusions."
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    1085,
+    1465,
+    1201
+   ],
+   "name": "line 1 of CUT_q6"
+  },
+  {
+   "box": [
+    130,
+    1211,
+    869,
+    1327
+   ],
+   "name": "line 2 of CUT_q6"
+  },
+  {
+   "box": [
+    130,
+    1337,
+    684,
+    1453
+   ],
+   "name": "line 3 of CUT_q6"
+  },
+  {
+   "box": [
+    1535,
+    1085,
+    2760,
+    1201
+   ],
+   "name": "line 1 of CUT_a6"
+  },
+  {
+   "box": [
+    1535,
+    1211,
+    2747,
+    1327
+   ],
+   "name": "line 2 of CUT_a6"
+  },
+  {
+   "box": [
+    1535,
+    1337,
+    2729,
+    1453
+   ],
+   "name": "line 3 of CUT_a6"
+  },
+  {
+   "box": [
+    1535,
+    1463,
+    2319,
+    1579
+   ],
+   "name": "line 4 of CUT_a6"
+  },
+  {
+   "box": [
+    130,
+    1635,
+    1419,
+    1752
+   ],
+   "name": "line 1 of CUT_q3"
+  },
+  {
+   "box": [
+    130,
+    1762,
+    1330,
+    1879
+   ],
+   "name": "line 2 of CUT_q3"
+  },
+  {
+   "box": [
+    130,
+    1889,
+    766,
+    2006
+   ],
+   "name": "line 3 of CUT_q3"
+  },
+  {
+   "box": [
+    1535,
+    1635,
+    1934,
+    1877
+   ],
+   "name": "line 1 of CUT_no"
+  },
+  {
+   "box": [
+    1755,
+    2498,
+    2865,
+    2583
+   ],
+   "holds": [
+    "difficult position. We’d be trying to balance keeping the companies happy"
+   ],
+   "name": "marked keeping the companies happy",
+   "under": true
+  },
+  {
+   "box": [
+    164,
+    2601,
+    458,
+    2686
+   ],
+   "holds": [
+    "enough that they didn’t pull out of the program (using the “no-fault exit”"
+   ],
+   "name": "marked enough",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    2292,
+    138,
+    2790
+   ],
+   "name": "the bar"
+  },
+  {
+   "box": [
+    130,
+    2795,
+    2870,
+    2796
+   ],
+   "name": "the end"
+  }
+ ],
+ "size": 1
+}

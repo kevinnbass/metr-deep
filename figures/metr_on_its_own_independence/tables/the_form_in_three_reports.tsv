@@ -1,0 +1,37 @@
+report	source_id	item	question	answer	note
+May 19, 2026	S1	2.1	Requirement: The evaluator did not receive compensation contingent on the results of the evaluation.	Yes	METR did not request or receive compensation for this assessment. Participants provided complimentary access to their models.
+May 19, 2026	S1	2.2	Requirement: The system provider did not exercise organizational or financial control over the evaluator.	Yes	
+May 19, 2026	S1	2.3	Requirement: The evaluator has published a conflict of interest policy, and it was applied to the evaluation.	No	See above description.
+May 19, 2026	S1	2.4	Requirement: The evaluator clearly disclosed conflicts of interest relevant to the evaluation.	Yes	
+May 19, 2026	S1	2.4.1	Was the evaluator paid by the system provider or its direct competitor to conduct the evaluation?	No	
+May 19, 2026	S1	2.4.2	Does a meaningful fraction of the evaluator's funding come from the system provider, its employees, or its direct competitors?	No. Note that METR's work with nonpublic models and use of free tokens incentivize a cordial relationship with AI companies. See our website.	
+May 19, 2026	S1	2.4.3	Do the system provider, its employees, or its direct competitors own equity in the evaluator organization?	No	
+May 19, 2026	S1	2.4.4	Do evaluator staff who carried out the evaluation own equity in the system provider or its direct competitors?	No	
+May 19, 2026	S1	2.4.5	Do any evaluation staff working on the evaluation simultaneously work for the system provider or its direct competitors?	No	
+May 19, 2026	S1	2.4.6	Did the evaluator have any other conflicts of interest relevant to the evaluation?	Several of the staff and collaborators directly involved in this pilot (at least 6) have close personal relationships with AI company staff.	
+May 19, 2026	S1	2.5	Requirement: The evaluator recused any individuals with a significant financial interest in the system provider from carrying out the evaluation.	Yes	
+May 19, 2026	S1	2.6	Recommendation: The evaluator disclosed any separate agreements with the system provider that significantly impact the independence and trustworthiness of the evaluation.	Yes	Note that METR's work with nonpublic models and use of free tokens incentivize a cordial relationship with AI companies. See our website.
+November 5, 2026	S4	2.1	Requirement: The evaluator did not receive compensation contingent on the results of the evaluation.	Yes	METR did not request or receive compensation for this assessment. Anthropic provided laptops and token credits for the assessment.
+November 5, 2026	S4	2.2	Requirement: The system provider did not exercise organizational or financial control over the evaluator.	Yes	
+November 5, 2026	S4	2.3	Requirement: The evaluator has published a conflict of interest policy, and it was applied to the evaluation.	Yes	We applied v1.0 of our conflict of interest policy when selecting the team for this project, which was the live policy at the start of this project. Since then, we have updated our COI policy.
+November 5, 2026	S4	2.4	Requirement: The evaluator clearly disclosed conflicts of interest relevant to the evaluation.	Yes	
+November 5, 2026	S4	2.4.1	Was the evaluator paid by the system provider or its direct competitor to conduct the evaluation?	No	
+November 5, 2026	S4	2.4.2	Does a meaningful fraction of the evaluator's funding come from the system provider, its employees, or its direct competitors?	No	
+November 5, 2026	S4	2.4.3	Do the system provider, its employees, or its direct competitors own equity in the evaluator organization?	No	
+November 5, 2026	S4	2.4.4	Do evaluator staff who carried out the evaluation own equity in the system provider or its direct competitors?	Yes	See discussion of COI and mitigations in the COI disclosure.
+November 5, 2026	S4	2.4.5	Do any evaluation staff working on the evaluation simultaneously work for the system provider or its direct competitors?	No	
+November 5, 2026	S4	2.4.6	Did the evaluator have any other conflicts of interest relevant to the evaluation?	Yes	See discussion of COI and mitigations in the COI disclosure.
+November 5, 2026	S4	2.5	Requirement: The evaluator recused any individuals with a significant financial interest in the system provider from carrying out the evaluation.	Yes	
+November 5, 2026	S4	2.6	Recommendation: The evaluator disclosed any separate agreements with the system provider that significantly impact the independence and trustworthiness of the evaluation.	Yes	METR has other independent evaluation arrangements with Anthropic. Note also that METR's work with nonpublic models and use of free tokens incentivize a cordial relationship with AI companies. See our website.
+December 22, 2026	S5	2.1	Requirement: The evaluator did not receive compensation contingent on the results of the evaluation.	Yes	METR did not request or receive compensation for this assessment.
+December 22, 2026	S5	2.2	Requirement: The system provider did not exercise organizational or financial control over the evaluator.	Yes	
+December 22, 2026	S5	2.3	Requirement: The evaluator has published a conflict of interest policy, and it was applied to the evaluation.	Yes	We applied version 1.1 of METR's conflict of interest policy when selecting the team for this project.
+December 22, 2026	S5	2.4	Requirement: The evaluator clearly disclosed conflicts of interest relevant to the evaluation.	Yes	See our section on COI disclosures.
+December 22, 2026	S5	2.4.1	Was the evaluator paid by the system provider or its direct competitor to conduct the evaluation?	No	
+December 22, 2026	S5	2.4.2	Does a meaningful fraction of the evaluator's funding come from the system provider, its employees, or its direct competitors?	No	
+December 22, 2026	S5	2.4.3	Do the system provider, its employees, or its direct competitors own equity in the evaluator organization?	No	
+December 22, 2026	S5	2.4.4	Do evaluator staff who carried out the evaluation own equity in the system provider or its direct competitors?	No	
+December 22, 2026	S5	2.4.5	Do any evaluation staff working on the evaluation simultaneously work for the system provider or its direct competitors?	No	
+December 22, 2026	S5	2.4.6	Did the evaluator have any other conflicts of interest relevant to the evaluation?	See our section on COI disclosures.	
+December 22, 2026	S5	2.5	Requirement: The evaluator recused any individuals with a significant financial interest in the system provider from carrying out the evaluation.	Yes	
+December 22, 2026	S5	2.6	Recommendation: The evaluator disclosed any separate agreements with the system provider that significantly impact the independence and trustworthiness of the evaluation.	Yes	METR has other unpaid independent evaluation arrangements with Anthropic. See section on Other disclosures and our website.

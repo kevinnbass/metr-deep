@@ -1,0 +1,56 @@
+{
+ "sha256": "854236467343f20402da9720a5734c60371a9c6c68a0e1077baa26665af47b74",
+ "document": "METR, Frontier Risk Report, May 19, 2026, page 68",
+ "box": [
+  1330,
+  6817,
+  3844,
+  7069
+ ],
+ "pad": 35,
+ "page": 68,
+ "words": "Requirement: The evaluator has published a conflict of interest policy, and it was applied to the evaluation.",
+ "marked_words": "conflict of interest policy,",
+ "marks": [
+  [
+   2047,
+   33,
+   2410,
+   157
+  ],
+  [
+   40,
+   168,
+   836,
+   292
+  ]
+ ],
+ "rows": [
+  [
+   680,
+   35,
+   2438,
+   153
+  ],
+  [
+   39,
+   170,
+   1670,
+   287
+  ],
+  [
+   1672,
+   170,
+   2502,
+   287
+  ]
+ ],
+ "row_words": [
+  "The evaluator has published a conflict",
+  "of interest policy, and it was applied",
+  "to the evaluation."
+ ],
+ "address": "https://metr.org/risk-report-feb-mar-2026.pdf",
+ "page_sha256": "63495e7e93c0a8e9d7de9ddc00e8b778f2ba271eb119a4ec932df1e567752ca1",
+ "how": "Whole words of page 68, rendered from the PDF at 864 dots an inch, with blank paper above and below, nothing set anew."
+}

@@ -1,0 +1,36 @@
+{
+ "sha256": "2169d45d0559375d146b786149ea27185e54afc6c5370736ed5c678890392e7a",
+ "document": "METR, Frontier Risk Report, May 19, 2026, page 68",
+ "box": [
+  3904,
+  6817,
+  4124,
+  6935
+ ],
+ "pad": 35,
+ "page": 68,
+ "words": "No",
+ "marked_words": "No",
+ "marks": [
+  [
+   40,
+   33,
+   174,
+   157
+  ]
+ ],
+ "rows": [
+  [
+   12,
+   35,
+   209,
+   153
+  ]
+ ],
+ "row_words": [
+  "No"
+ ],
+ "address": "https://metr.org/risk-report-feb-mar-2026.pdf",
+ "page_sha256": "63495e7e93c0a8e9d7de9ddc00e8b778f2ba271eb119a4ec932df1e567752ca1",
+ "how": "Whole words of page 68, rendered from the PDF at 864 dots an inch, with blank paper above and below, nothing set anew."
+}
