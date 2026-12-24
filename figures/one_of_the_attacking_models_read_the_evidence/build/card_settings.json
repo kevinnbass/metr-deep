@@ -1,0 +1,69 @@
+{
+ "card": {
+  "title": [
+   "One of the suspects",
+   "read the evidence"
+  ],
+  "under": "",
+  "foot_size": 54,
+  "foot": [
+   "METR's own report says which AI it was, and METR took no pay for it. They were other copies of the model, not the",
+   "ones that had attacked. Another OpenAI model did most of the break-in. METR saw no case of the AI lying to it, and",
+   "says that it couldn't have been done without AI in that time."
+  ]
+ },
+ "picture": {
+  "kind": "twice",
+  "table": "quotations",
+  "tables": [
+   "quotations",
+   "words_in_the_senate"
+  ],
+  "high": 3540,
+  "title_size": 170,
+  "when": "OpenAI's AI broke into Hugging Face in July 2026.",
+  "name": "GPT-5.6 Sol",
+  "two": [
+   {
+    "head": "Broke in",
+    "does": "loot",
+    "says": [
+     "one of the models that did it,",
+     "says OpenAI itself"
+    ]
+   },
+   {
+    "head": "Read the evidence",
+    "does": "reads",
+    "says": [
+     "for the independent investigators, on",
+     "*about $400,000",
+     "of free credits from OpenAI"
+    ]
+   }
+  ],
+  "wrote": "It wrote them more than 1,000 pages in six days.",
+  "quote_head": "METR, the group that investigated, in its own report:",
+  "quote": [
+   "\"we had to defer to these agents",
+   "to a substantial extent in practice\""
+  ],
+  "print": {
+   "cut": "CUT_senate",
+   "head": "METR's eight pages for the Senate, September 30, 2026, page 6:"
+  },
+  "words": {
+   "table": "words_in_the_senate",
+   "column": "in_the_eight_pages",
+   "none": [
+    "GPT-5.6",
+    "Sol"
+   ]
+  },
+  "open": "Which AI?",
+  "open_says": [
+   "The eight pages don't say.",
+   "Footnote 32 names METR's own report."
+  ]
+ }
+}

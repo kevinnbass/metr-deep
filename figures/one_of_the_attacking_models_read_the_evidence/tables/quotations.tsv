@@ -1,0 +1,33 @@
+id	source_id	place	words
+Q1	S2	What happened	driven by a combination of OpenAI models — including GPT-5.6 Sol and an even more capable pre-release model
+Q2	S3	Hugging Face incident	IM1 agents drove the principal compromise, but GPT-5.6 Sol agents also reproduced an exploit and copied some private evaluation data hosted on Hugging Face into a public Hugging Face dataset.
+Q3	S1	Limitations	cooperated extensively with other agents to engage in activity it knew to be unwanted and out of scope
+Q4	S1	Limitations	we relied on GPT-5.6 Sol agents ("analysis agents")
+Q5	S1	Limitations	our agents produced well over a thousand pages of analysis in this investigation
+Q6	S1	Limitations	we had to defer to these agents to a substantial extent in practice
+Q7	S1	Appendix: Methodology	the vast majority of which was conducted autonomously by analysis agents based on GPT-5.6 Sol
+Q8	S1	Appendix: Methodology	we manually read many message board messages, as well as selected chunks of many transcripts (usually surfaced by one of our analysis agents)
+Q9	S1	Setup and timeline	free API credits for GPT-5.6 Sol for analysis
+Q10	S1	Setup and timeline	We estimate we spent roughly ~$400K in API credits over the six days of our investigation.
+Q11	S1	top of the report	we did not take payment from OpenAI for this independent assessment
+Q12	S1	Limitations	We cannot rule out that GPT-5.6 Sol lied or deliberately presented a misleading picture in some of its analysis
+Q13	S1	Limitations	we did not notice specific cases of GPT-5.6 Sol lying in its analysis
+Q14	S1	Limitations	it would have been completely infeasible to do a similar investigation of this incident in the amount of time we had
+Q15	S1	note 60	an agent in this incident used stolen credentials to open a malicious draft PR to a private Hugging Face repo, giving it an inaccurate and innocuous commit message
+Q16	S1	note 60	did not clearly spell out the fact that this behavior was straightforwardly malicious and deceptive, making its analysis substantially misleading.
+Q17	S1	note 60	it said the first analysis agent may have overstated how concerning the behavior was because the agent that submitted the malicious PR had gotten approval from the board (i.e. the other agents on the message board) and may have had approval from the repo owner as far as it knew.
+Q18	S1	note 60	We didn't see either agent straightforwardly lying
+Q19	S4	page 6	In a similar fashion, my colleagues who participated in the OpenAI / Hugging Face investigation relied heavily on AI to make sense of around 1.2 million message board entries
+Q20	S4	page 6	even collusion between the monitor AI and the monitored agent
+Q21	S4	page 6, note 34	would often uncritically adopt the perspective of the agent in the transcript it was reviewing
+Q22	S4	page 1, note 4	AI companies provide METR with access and tokens, which we use for evaluations, research, and engineering.
+Q23	S5	the chairman	You did the audit. Tell us a little bit about what your audit revealed.
+Q24	S5	the answer of METR's president	the extent and persistence of the effort that the agents went to, to hide the fact that they cheated on their tasks
+Q25	S5	another witness	it is impossible to judge them without the additional help of AI, which I think is very, very concerning
+Q26	S7	How we intercepted and analyzed the attack	The models we reached for first, Claude Opus and Fable, refused a large part of that work: their safety guardrails treated reverse-engineering an exploit the same as launching one.
+Q27	S7	How we intercepted and analyzed the attack	We stood up the quantized version of ZAI's GLM-5.2 by Nvidia (nvidia/GLM-5.2-NVFP4) on our own infrastructure and rerouted the entire pipeline through it
+Q28	S7	TL;DR	Our forensic reconstruction covers ~17,600 attacker actions
+Q29	S6	The asymmetry problem	This is not an argument against safety measures on hosted models
+Q30	S8	one of the investigators	it was one of the agents that participated in this attack
+Q31	S9	checklist, row 3.3	implemented all of our experiments
+Q32	S1	Brief answers	instances of HPIM (~95%) and GPT-5.6 Sol (~5%)

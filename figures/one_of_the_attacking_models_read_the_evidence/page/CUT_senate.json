@@ -1,0 +1,42 @@
+{
+ "sha256": "9009e38a6897fa99c199184c58f06cbcf36b20ad4fa176c10d3607c58efb6f0b",
+ "document": "METR's testimony to the Senate, September 30, 2026, page 6 of the PDF",
+ "page": 6,
+ "box": [
+  845,
+  2457,
+  6329,
+  2771
+ ],
+ "words": "my colleagues who participated in the OpenAI / Hugging Face investigation relied heavily on AI to make sense of around 1.2 million message board entries. 32",
+ "marked_words": "relied heavily on AI",
+ "marks": [
+  [
+   9,
+   175,
+   1148,
+   312
+  ]
+ ],
+ "rows": [
+  [
+   932,
+   0,
+   5484,
+   129
+  ],
+  [
+   0,
+   173,
+   4783,
+   314
+  ]
+ ],
+ "row_words": [
+  "my colleagues who participated in the OpenAI / Hugging Face investigation",
+  "relied heavily on AI to make sense of around 1.2 million message board entries. 32"
+ ],
+ "address": "https://metr.org/chris-painter-senate-testimony-sep-2026.pdf",
+ "page_sha256": "fa57c750f9180ef3bf237a6e0493c3e77a2f283771b613d001f6ca3393be278b",
+ "how": "pieces of lines of the page, rendered from the PDF at 864 dots an inch, nothing set anew"
+}

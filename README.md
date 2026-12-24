@@ -2,6 +2,10 @@
 
 ## Start here
 
+![The same robot twice, with a mask, GPT-5.6 Sol. On the left it broke in and holds a sack of papers, on the right it reads the evidence with a magnifying glass](figures/one_of_the_attacking_models_read_the_evidence/CARD.png)
+
+**[OpenAI's AI broke into Hugging Face, and the independent investigators had GPT-5.6 Sol read the evidence, one of the models that took part](figures/one_of_the_attacking_models_read_the_evidence/).** The page has OpenAI's own words on which of its models took part in the break-in of July 2026, METR's own words on which AI read the evidence and how far the investigators had to trust it, the page of METR's Senate testimony that says they relied heavily on AI, and how Hugging Face, the victim, read its own evidence. METR tells all of this itself in its report, took no pay for it and saw no case of the AI lying.
+
 ![A row of days from November 27 to December 16, 2026 with three requests by a committee of the British Parliament, two answers of no from Anthropic and Anthropic's paper on the law that it wants, and below it the sentences from the letters and the paper](figures/anthropic_refused_parliament_the_full_report/CARD.png)
 
 **[Anthropic refused twice to show a committee of the British Parliament what it cut out of an outside report on its AI](figures/anthropic_refused_parliament_the_full_report/).** The report is METR's, on how much AI speeds up Anthropic's own research. The page has all five letters whole, from November 27 to December 16, 2026, what METR writes about the redactions, and Anthropic's paper of December 15, which begins with the sentence that "the public should not have to take developers at their word". Anthropic gave its reason and offered a private briefing, and METR does not say that a bad finding was hidden.

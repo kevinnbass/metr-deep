@@ -1,0 +1,11 @@
+One of the suspects read the evidence
+OpenAI’s AI broke into Hugging Face in July 2026.
+A robot with a mask and a sack. Broke in: GPT-5.6 Sol. one of the models that did it, says OpenAI itself
+The same robot, still with its mask, holds a magnifying glass over the papers. Read the evidence: GPT-5.6 Sol. for the independent investigators, on about $400,000 of free credits from OpenAI
+It wrote them more than 1,000 pages in six days.
+METR, the group that investigated, in its own report: “we had to defer to these agents to a substantial extent in practice”
+METR’s eight pages for the Senate, September 30, 2026, page 6: “my colleagues who participated in the OpenAI / Hugging Face investigation relied heavily on AI to make sense of around 1.2 million message board entries. 32”
+Which AI? The eight pages don’t say. Footnote 32 names METR’s own report.
+METR’s own report says which AI it was, and METR took no pay for it. They were other copies of the model, not the
+ones that had attacked. Another OpenAI model did most of the break-in. METR saw no case of the AI lying to it, and
+says that it couldn’t have been done without AI in that time.

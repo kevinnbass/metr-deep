@@ -1,0 +1,360 @@
+{
+ "card": {
+  "foot": [
+   "METR’s own report says which AI it was, and METR took no pay for it. They were other copies of the model, not the",
+   "ones that had attacked. Another OpenAI model did most of the break-in. METR saw no case of the AI lying to it, and",
+   "says that it couldn’t have been done without AI in that time."
+  ],
+  "foot_size": 54,
+  "high": 3540,
+  "kind": "twice",
+  "name": "GPT-5.6 Sol",
+  "open": "Which AI?",
+  "open_says": [
+   "The eight pages don’t say.",
+   "Footnote 32 names METR’s own report."
+  ],
+  "print": {
+   "cut": "CUT_senate",
+   "head": "METR’s eight pages for the Senate, September 30, 2026, page 6:",
+   "marks": [
+    [
+     9,
+     175,
+     1148,
+     312
+    ]
+   ],
+   "rows": [
+    [
+     932,
+     0,
+     5484,
+     129
+    ],
+    [
+     0,
+     173,
+     4783,
+     314
+    ]
+   ],
+   "says": "my colleagues who participated in the OpenAI / Hugging Face investigation relied heavily on AI to make sense of around 1.2 million message board entries. 32"
+  },
+  "quote": [
+   "“we had to defer to these agents",
+   "to a substantial extent in practice”"
+  ],
+  "quote_head": "METR, the group that investigated, in its own report:",
+  "title": [
+   "One of the suspects",
+   "read the evidence"
+  ],
+  "title_size": 170,
+  "two": [
+   {
+    "does": "loot",
+    "head": "Broke in",
+    "says": [
+     "one of the models that did it,",
+     "says OpenAI itself"
+    ]
+   },
+   {
+    "does": "reads",
+    "head": "Read the evidence",
+    "says": [
+     "for the independent investigators, on",
+     "*about $400,000",
+     "of free credits from OpenAI"
+    ]
+   }
+  ],
+  "under": "",
+  "when": "OpenAI’s AI broke into Hugging Face in July 2026.",
+  "wrote": "It wrote them more than 1,000 pages in six days."
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    1698,
+    286
+   ],
+   "text": "One of the suspects"
+  },
+  {
+   "box": [
+    130,
+    320,
+    1530,
+    447
+   ],
+   "text": "read the evidence"
+  },
+  {
+   "box": [
+    130,
+    3374,
+    1504,
+    3425
+   ],
+   "text": "says that it couldn’t have been done without AI in that time."
+  },
+  {
+   "box": [
+    130,
+    3296,
+    2824,
+    3348
+   ],
+   "text": "ones that had attacked. Another OpenAI model did most of the break-in. METR saw no case of the AI lying to it, and"
+  },
+  {
+   "box": [
+    130,
+    3219,
+    2805,
+    3270
+   ],
+   "text": "METR’s own report says which AI it was, and METR took no pay for it. They were other copies of the model, not the"
+  },
+  {
+   "box": [
+    130,
+    517,
+    1953,
+    597
+   ],
+   "text": "OpenAI’s AI broke into Hugging Face in July 2026."
+  },
+  {
+   "box": [
+    594,
+    679,
+    997,
+    760
+   ],
+   "text": "Broke in"
+  },
+  {
+   "box": [
+    522,
+    1500,
+    1069,
+    1576
+   ],
+   "text": "GPT-5.6 Sol"
+  },
+  {
+   "box": [
+    400,
+    1644,
+    1189,
+    1700
+   ],
+   "text": "one of the models that did it,"
+  },
+  {
+   "box": [
+    546,
+    1726,
+    1043,
+    1786
+   ],
+   "text": "says OpenAI itself"
+  },
+  {
+   "box": [
+    1746,
+    679,
+    2663,
+    760
+   ],
+   "text": "Read the evidence"
+  },
+  {
+   "box": [
+    1932,
+    1500,
+    2479,
+    1576
+   ],
+   "text": "GPT-5.6 Sol"
+  },
+  {
+   "box": [
+    1698,
+    1644,
+    2711,
+    1704
+   ],
+   "text": "for the independent investigators, on"
+  },
+  {
+   "box": [
+    1792,
+    1716,
+    2618,
+    1823
+   ],
+   "text": "about $400,000"
+  },
+  {
+   "box": [
+    1828,
+    1848,
+    2581,
+    1908
+   ],
+   "text": "of free credits from OpenAI"
+  },
+  {
+   "box": [
+    130,
+    2030,
+    2164,
+    2119
+   ],
+   "text": "It wrote them more than 1,000 pages in six days."
+  },
+  {
+   "box": [
+    130,
+    2157,
+    1518,
+    2216
+   ],
+   "text": "METR, the group that investigated, in its own report:"
+  },
+  {
+   "box": [
+    130,
+    2247,
+    1504,
+    2335
+   ],
+   "text": "“we had to defer to these agents"
+  },
+  {
+   "box": [
+    130,
+    2358,
+    1577,
+    2446
+   ],
+   "text": "to a substantial extent in practice”"
+  },
+  {
+   "box": [
+    130,
+    2508,
+    1876,
+    2568
+   ],
+   "text": "METR’s eight pages for the Senate, September 30, 2026, page 6:"
+  },
+  {
+   "box": [
+    130,
+    2853,
+    1027,
+    2995
+   ],
+   "text": "Which AI?"
+  },
+  {
+   "box": [
+    1087,
+    2861,
+    1991,
+    2936
+   ],
+   "text": "The eight pages don’t say."
+  },
+  {
+   "box": [
+    1087,
+    2956,
+    2458,
+    3031
+   ],
+   "text": "Footnote 32 names METR’s own report."
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    801,
+    1460,
+    1441
+   ],
+   "name": "robot 1"
+  },
+  {
+   "box": [
+    472,
+    1471,
+    1118,
+    1607
+   ],
+   "holds": [
+    "GPT-5.6 Sol"
+   ],
+   "name": "plate 1"
+  },
+  {
+   "box": [
+    130,
+    641,
+    1460,
+    1971
+   ],
+   "name": "box 1",
+   "under": true
+  },
+  {
+   "box": [
+    1540,
+    801,
+    2870,
+    1441
+   ],
+   "name": "robot 2"
+  },
+  {
+   "box": [
+    1882,
+    1471,
+    2528,
+    1607
+   ],
+   "holds": [
+    "GPT-5.6 Sol"
+   ],
+   "name": "plate 2"
+  },
+  {
+   "box": [
+    1540,
+    641,
+    2870,
+    1971
+   ],
+   "name": "box 2",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    2587,
+    2870,
+    2807
+   ],
+   "name": "the print"
+  }
+ ],
+ "size": 1
+}
