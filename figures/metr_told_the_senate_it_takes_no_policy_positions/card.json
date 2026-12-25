@@ -1,0 +1,324 @@
+{
+ "card": {
+  "dated": [
+   {
+    "date": "Sept. 2026",
+    "more": "Under oath, in the hearing of September 30",
+    "prints": [
+     {
+      "cut": "CUT_said",
+      "marks": [
+       [
+        619,
+        143,
+        1996,
+        260
+       ]
+      ],
+      "size": 0.68,
+      "words": "Thank you for the question, Senator. I’ll say first, my organization, we don’t take policy positions, but I’m happy to say some options."
+     }
+    ],
+    "who": "Chris Painter, METR’s president, to a senator"
+   },
+   {
+    "date": "March 2025",
+    "more": "He was METR’s Policy Director then",
+    "prints": [
+     {
+      "cut": "CUT_list",
+      "marks": [
+       [
+        149,
+        248,
+        919,
+        346
+       ],
+       [
+        149,
+        496,
+        1298,
+        594
+       ],
+       [
+        149,
+        744,
+        1883,
+        842
+       ]
+      ],
+      "size": 0.74,
+      "words": "Prepare and consider interventions on the AI development and deployment process, as future circumstances may warrant, to: a.​ Require reporting of training runs and deployments above some threshold of scale. b.​ Require external oversight of plans for public safety and national security above some threshold of scale. c.​ Require heightened information security and other mitigations (including internal controls) above some threshold of capability."
+     }
+    ],
+    "who": "METR to the White House, “we recommend”"
+   },
+   {
+    "date": "2023",
+    "more": "METR’s website has this letter under his name",
+    "prints": [
+     {
+      "cut": "CUT_require",
+      "marks": [
+       [
+        1858,
+        304,
+        3563,
+        430
+       ],
+       [
+        5,
+        456,
+        3147,
+        582
+       ]
+      ],
+      "size": 0.52,
+      "words": "Legislatures and rulemaking bodies may want to require that AI labs have plans to conduct dangerous capability evaluations before building more capable models, or require that specific dangerous capability evaluations are conducted by external auditors if doing so is feasible."
+     },
+     {
+      "cut": "CUT_partners",
+      "marks": [
+       [
+        2081,
+        0,
+        2930,
+        91
+       ]
+      ],
+      "size": 0.7,
+      "words": "ARC currently partners with two leading AI research labs, Anthropic and OpenAI, to evaluate their AI systems."
+     }
+    ],
+    "who": "METR to the government, under its old name"
+   }
+  ],
+  "foot": [
+   "The list says “as future circumstances may warrant,” and it doesn’t say who wrote it.",
+   "METR’s own staff page had Painter as its Policy Director until this spring. METR was",
+   "called ARC Evals in 2023. His written testimony says in a footnote, too, that METR",
+   "doesn’t take policy positions. The transcript of the hearing is lightly edited."
+  ],
+  "high": 3587,
+  "kind": "datedpapers",
+  "title": [
+   "The AI testers at METR told the Senate under oath, “we don’t",
+   "take policy positions.” The man who said it was their Policy",
+   "Director when they sent the White House this list."
+  ],
+  "title_size": 98,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2857,
+    213
+   ],
+   "text": "The AI testers at METR told the Senate under oath, “we don’t"
+  },
+  {
+   "box": [
+    130,
+    247,
+    2762,
+    340
+   ],
+   "text": "take policy positions.” The man who said it was their Policy"
+  },
+  {
+   "box": [
+    130,
+    374,
+    2354,
+    467
+   ],
+   "text": "Director when they sent the White House this list."
+  },
+  {
+   "box": [
+    130,
+    3405,
+    2425,
+    3472
+   ],
+   "text": "doesn’t take policy positions. The transcript of the hearing is lightly edited."
+  },
+  {
+   "box": [
+    130,
+    3311,
+    2671,
+    3379
+   ],
+   "text": "called ARC Evals in 2023. His written testimony says in a footnote, too, that METR"
+  },
+  {
+   "box": [
+    130,
+    3218,
+    2722,
+    3285
+   ],
+   "text": "METR’s own staff page had Painter as its Policy Director until this spring. METR was"
+  },
+  {
+   "box": [
+    130,
+    3125,
+    2725,
+    3192
+   ],
+   "text": "The list says “as future circumstances may warrant,” and it doesn’t say who wrote it."
+  },
+  {
+   "box": [
+    132,
+    573,
+    700,
+    680
+   ],
+   "text": "Sept. 2026"
+  },
+  {
+   "box": [
+    910,
+    561,
+    2169,
+    620
+   ],
+   "text": "Chris Painter, METR’s president, to a senator"
+  },
+  {
+   "box": [
+    910,
+    634,
+    1966,
+    689
+   ],
+   "text": "Under oath, in the hearing of September 30"
+  },
+  {
+   "box": [
+    132,
+    1160,
+    786,
+    1243
+   ],
+   "text": "March 2025"
+  },
+  {
+   "box": [
+    910,
+    1147,
+    2167,
+    1202
+   ],
+   "text": "METR to the White House, “we recommend”"
+  },
+  {
+   "box": [
+    910,
+    1221,
+    1775,
+    1275
+   ],
+   "text": "He was METR’s Policy Director then"
+  },
+  {
+   "box": [
+    132,
+    2188,
+    414,
+    2270
+   ],
+   "text": "2023"
+  },
+  {
+   "box": [
+    910,
+    2174,
+    2177,
+    2233
+   ],
+   "text": "METR to the government, under its old name"
+  },
+  {
+   "box": [
+    910,
+    2248,
+    2020,
+    2291
+   ],
+   "text": "METR’s website has this letter under his name"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    531,
+    2870,
+    537
+   ],
+   "name": "the row Sept. 2026"
+  },
+  {
+   "box": [
+    130,
+    707,
+    2870,
+    1053
+   ],
+   "name": "the print CUT_said"
+  },
+  {
+   "box": [
+    130,
+    1117,
+    2870,
+    1123
+   ],
+   "name": "the row March 2025"
+  },
+  {
+   "box": [
+    130,
+    1293,
+    2870,
+    2080
+   ],
+   "name": "the print CUT_list"
+  },
+  {
+   "box": [
+    130,
+    2144,
+    2870,
+    2150
+   ],
+   "name": "the row 2023"
+  },
+  {
+   "box": [
+    130,
+    2320,
+    2870,
+    2774
+   ],
+   "name": "the print CUT_require"
+  },
+  {
+   "box": [
+    130,
+    2790,
+    2870,
+    3008
+   ],
+   "name": "the print CUT_partners"
+  }
+ ],
+ "size": 1
+}

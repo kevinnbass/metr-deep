@@ -1,0 +1,37 @@
+id	source_id	who	page	words
+Q1	S1	Senator Ashley Moody	-	Mr. Painter, what do potential corporate responsibilities look like? Is it compelled information sharing and reporting when major incidents occur?
+Q2	S1	Chris Painter	-	Thank you for the question, Senator. I'll say first, my organization, we don't take policy positions, but I'm happy to say some options. I think I would reiterate what Daniel was saying before that right now there isn't any requirement that companies disclose things that they're seeing inside of their AI labs in terms of unintended motives that models might pick up during the training and development process. And the situation there could get quite bad and the outside world wouldn't really know. In this case, we found out because the incidents involved interacting with the outside world, but it's not guaranteed that that will happen into the future, which is why I think that the first priority should be making sure that the evidence base about these unintended goals is reaching the public.
+Q3	S1	Senator Josh Hawley	-	It's the practice of this subcommittee to swear in our witnesses.
+Q4	S1	Senator Josh Hawley	-	The record reflect they all answered in the affirmative.
+Q5	S1	Chris Painter	-	My organization, METR, its goal is to explain, not persuade, and we are not an advocacy organization.
+Q6	S1	Tech Policy Press	-	What follows is a lightly edited transcript of the hearing. Check quotes against the official recording.
+Q7	S2	Chris Painter, written testimony, footnote 2	1	METR itself does not take policy positions, aiming instead to equip the public, governments, and AI companies to make their own decisions about how to manage the technology.
+Q8	S2	Chris Painter, written testimony, footnote 37	7	METR does not take policy positions.
+Q9	S2	Chris Painter, written testimony	7	I am not here to push for a particular angle or policy agenda.
+Q10	S2	Chris Painter, written testimony	7	there is one category of interventions that I think is valuable under almost any policy choice: better public visibility into the capabilities of frontier AI agents
+Q11	S9	Chris Painter	-	My name is Chris Painter. I'm the policy director at METR
+Q12	S9	Chris Painter	-	we have a policy team as well, which I've led for about the last two-ish years. And that team has been dedicated to basically figuring out what should dangerous capability evaluations for AI systems be used for.
+Q13	S8	METR	-	leads engagement with governments and AI labs on frontier AI safety
+Q14	S8	METR	-	Response to RfC on AI Accountability Policy
+Q15	S4	the request	1	On behalf of the Office of Science and Technology Policy (OSTP)
+Q16	S3	METR	2	we recommend that the AI Action Plan include at least the following four priority actions
+Q17	S3	METR	2	Prepare and consider interventions on the AI development and deployment process, as future circumstances may warrant, to: a. Require reporting of training runs and deployments above some threshold of scale. b. Require external oversight of plans for public safety and national security above some threshold of scale. c. Require heightened information security and other mitigations (including internal controls) above some threshold of capability.
+Q18	S3	METR	11	Prepare and consider interventions on the AI development & deployment process, as future circumstances may warrant, above certain thresholds.
+Q19	S3	METR	11	the U.S. government may be inclined to intervene more directly on risks from AI development or deployment
+Q20	S3	METR	11	One basic preparation is to establish which domestic AI systems are even on the frontier.
+Q21	S3	METR	11	Consider establishing a formal reporting framework that requires AI developers to notify the government when training runs exceed specified computational or capability thresholds.
+Q22	S3	METR	12	Consider instituting public transparency requirements for frontier AI development, such as (partial) disclosure of critical capability test results.
+Q23	S3	METR	11	If the stakes of AI development and deployment become significantly higher than they are today, it would be beneficial to have neutral third-parties verify claims made within the AI industry.
+Q24	S3	METR	15	None of these actions requires restructuring of existing authorities or entirely new regulatory frameworks.
+Q25	S3	METR	15	Planning out interventions that may prove useful in future emergencies
+Q26	S5	METR	1	We believe the overall proposal is valuable, as it offers the federal government critical visibility into key aspects of the largest computing clusters and AI models.
+Q27	S5	METR	5	We believe the proposed reporting requirements are a valuable step towards improving government oversight of advanced AI activities.
+Q28	S6	the group in 2023	1	ARC currently partners with two leading AI research labs, Anthropic and OpenAI, to evaluate their AI systems.
+Q29	S6	the group in 2023	1	one of the primary goals of our early attempts at developing clear evaluations for dangerous capabilities is to provide reliable tests specific enough that AI industry standard-setting groups and policy-makers can use them to establish rules for safe AI training.
+Q30	S6	the group in 2023	6	Legislatures and rulemaking bodies may want to require that AI labs have plans to conduct dangerous capability evaluations before building more capable models, or require that specific dangerous capability evaluations are conducted by external auditors if doing so is feasible.
+Q31	S6	the group in 2023	6	It could be important for legislators and regulators to require measurement of potential dangerous capabilities before training and/or deployment of models that are much more capable than the current state of the art.
+Q32	S7	the group in 2023	-	Over time, this should include industry-wide standards; third-party audits; state and national regulation; various international enforcement mechanisms
+Q33	S7	the group in 2023	-	Views on regulation and scaling pauses vary within ARC Evals
+Q34	S14	METR	-	METR has not accepted funding from AI companies, though we make use of significant free tokens
+Q35	S15	Dario Amodei	-	a team of embedded third-party evaluators (such as METR)
+Q36	S15	Dario Amodei	-	it seems vital to have a neutral third party who can actually see the details

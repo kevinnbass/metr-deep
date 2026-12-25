@@ -1,0 +1,56 @@
+{
+ "sha256": "a5a6393a81f0d4d7ca170edba1b971adcdf09ff1cd32c7920e5aecde4045675c",
+ "box": null,
+ "document": "ARC Evals, answer to the NTIA, 2023, page 1",
+ "words": "ARC currently partners with two leading AI research labs, Anthropic and OpenAI, to evaluate their AI systems.",
+ "marked_words": "Anthropic and OpenAI,",
+ "marks": [
+  [
+   2081,
+   0,
+   2930,
+   91
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3340,
+   91
+  ],
+  [
+   0,
+   117,
+   624,
+   208
+  ]
+ ],
+ "row_words": [
+  "ARC currently partners with two leading AI research labs, Anthropic and OpenAI, to evaluate",
+  "their AI systems."
+ ],
+ "places": [
+  [
+   388,
+   51,
+   3728,
+   142
+  ],
+  [
+   66,
+   168,
+   690,
+   259
+  ]
+ ],
+ "address": "https://metr.org/ARC-NTIA-comment.pdf",
+ "page_sha256": "64deffcd2fd4b901ddbcc113a1ba912db93f0ccc8adca591b5fc03610eeafe7c",
+ "how": "whole lines of the PDF page as pdftoppm draws them, nothing set anew, what stands beside the sentence in its first and last line is left out",
+ "seen": "2026-12-25T11:25:41Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

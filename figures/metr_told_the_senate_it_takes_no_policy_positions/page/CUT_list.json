@@ -1,0 +1,146 @@
+{
+ "sha256": "b43a45ea6e0ee374b7ab3a5020d6c4e834b2aff51f8ee5212a1bee9d0263bc8f",
+ "box": null,
+ "document": "METR, comment on the AI Action Plan, March 2025, page 2",
+ "words": "Prepare and consider interventions on the AI development and deployment process, as future circumstances may warrant, to: a.​ Require reporting of training runs and deployments above some threshold of scale. b.​ Require external oversight of plans for public safety and national security above some threshold of scale. c.​ Require heightened information security and other mitigations (including internal controls) above some threshold of capability.",
+ "marked_words": "Require reporting Require external oversight Require heightened information security",
+ "marks": [
+  [
+   149,
+   248,
+   919,
+   346
+  ],
+  [
+   149,
+   496,
+   1298,
+   594
+  ],
+  [
+   149,
+   744,
+   1883,
+   842
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3254,
+   98
+  ],
+  [
+   0,
+   124,
+   2139,
+   222
+  ],
+  [
+   0,
+   248,
+   2914,
+   346
+  ],
+  [
+   0,
+   372,
+   814,
+   470
+  ],
+  [
+   0,
+   496,
+   3310,
+   594
+  ],
+  [
+   0,
+   620,
+   1356,
+   718
+  ],
+  [
+   0,
+   744,
+   3277,
+   842
+  ],
+  [
+   0,
+   868,
+   2301,
+   966
+  ]
+ ],
+ "row_words": [
+  "Prepare and consider interventions on the AI development and deployment",
+  "process, as future circumstances may warrant, to:",
+  "a.​ Require reporting of training runs and deployments above some",
+  "threshold of scale.",
+  "b.​ Require external oversight of plans for public safety and national security",
+  "above some threshold of scale.",
+  "c.​ Require heightened information security and other mitigations (including",
+  "internal controls) above some threshold of capability."
+ ],
+ "places": [
+  [
+   210,
+   62,
+   3464,
+   160
+  ],
+  [
+   210,
+   213,
+   2349,
+   311
+  ],
+  [
+   354,
+   363,
+   3268,
+   461
+  ],
+  [
+   498,
+   514,
+   1312,
+   612
+  ],
+  [
+   354,
+   664,
+   3664,
+   762
+  ],
+  [
+   498,
+   815,
+   1854,
+   913
+  ],
+  [
+   354,
+   965,
+   3631,
+   1063
+  ],
+  [
+   498,
+   1116,
+   2799,
+   1214
+  ]
+ ],
+ "address": "https://metr.org/METR_ai_action_plan_comment.pdf",
+ "page_sha256": "abfb740997364d3f6e8403550fba4635f4bc667672f9517f309a1817beee5241",
+ "how": "whole lines of the PDF page as pdftoppm draws them, nothing set anew, the number of the point left out",
+ "seen": "2026-12-25T11:21:39Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

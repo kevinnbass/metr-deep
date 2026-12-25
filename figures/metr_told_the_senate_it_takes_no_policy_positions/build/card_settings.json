@@ -1,0 +1,65 @@
+{
+ "card": {
+  "title": [
+   "The AI testers at METR told the Senate under oath, \"we don't",
+   "take policy positions.\" The man who said it was their Policy",
+   "Director when they sent the White House this list."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "The list says \"as future circumstances may warrant,\" and it doesn't say who wrote it.",
+   "METR's own staff page had Painter as its Policy Director until this spring. METR was",
+   "called ARC Evals in 2023. His written testimony says in a footnote, too, that METR",
+   "doesn't take policy positions. The transcript of the hearing is lightly edited."
+  ]
+ },
+ "picture": {
+  "kind": "datedpapers",
+  "table": "quotations",
+  "tables": [
+   "quotations"
+  ],
+  "high": 3587,
+  "title_size": 98,
+  "dated": [
+   {
+    "date": "Sept. 2026",
+    "who": "Chris Painter, METR's president, to a senator",
+    "more": "Under oath, in the hearing of September 30",
+    "prints": [
+     {
+      "cut": "CUT_said",
+      "size": 0.68
+     }
+    ]
+   },
+   {
+    "date": "March 2025",
+    "who": "METR to the White House, \"we recommend\"",
+    "more": "He was METR's Policy Director then",
+    "prints": [
+     {
+      "cut": "CUT_list",
+      "size": 0.74
+     }
+    ]
+   },
+   {
+    "date": "2023",
+    "who": "METR to the government, under its old name",
+    "more": "METR's website has this letter under his name",
+    "prints": [
+     {
+      "cut": "CUT_require",
+      "size": 0.52
+     },
+     {
+      "cut": "CUT_partners",
+      "size": 0.7
+     }
+    ]
+   }
+  ]
+ }
+}

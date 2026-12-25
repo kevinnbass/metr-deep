@@ -1,0 +1,12 @@
+The AI testers at METR told the Senate under oath, “we don’t take policy positions.” The man who said it was their Policy Director when they sent the White House this list.
+Sept. 2026. Chris Painter, METR’s president, to a senator. Under oath, in the hearing of September 30.
+Thank you for the question, Senator. I’ll say first, my organization, we don’t take policy positions, but I’m happy to say some options.
+March 2025. METR to the White House, “we recommend”. He was METR’s Policy Director then.
+Prepare and consider interventions on the AI development and deployment process, as future circumstances may warrant, to: a.​ Require reporting of training runs and deployments above some threshold of scale. b.​ Require external oversight of plans for public safety and national security above some threshold of scale. c.​ Require heightened information security and other mitigations (including internal controls) above some threshold of capability.
+2023. METR to the government, under its old name. METR’s website has this letter under his name.
+Legislatures and rulemaking bodies may want to require that AI labs have plans to conduct dangerous capability evaluations before building more capable models, or require that specific dangerous capability evaluations are conducted by external auditors if doing so is feasible.
+ARC currently partners with two leading AI research labs, Anthropic and OpenAI, to evaluate their AI systems.
+The list says “as future circumstances may warrant,” and it doesn’t say who wrote it.
+METR’s own staff page had Painter as its Policy Director until this spring. METR was
+called ARC Evals in 2023. His written testimony says in a footnote, too, that METR
+doesn’t take policy positions. The transcript of the hearing is lightly edited.

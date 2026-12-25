@@ -1,0 +1,69 @@
+{
+ "sha256": "90bf3a3d4bd0ebaf5a2dfa2f2e71b32966431f1ea0cdb209a037d41c6f9ea00f",
+ "box": null,
+ "document": "Tech Policy Press, transcript of the Senate hearing of September 30, 2026",
+ "words": "Thank you for the question, Senator. I'll say first, my organization, we don't take policy positions, but I'm happy to say some options.",
+ "marked_words": "we don't take policy positions,",
+ "marks": [
+  [
+   619,
+   143,
+   1996,
+   260
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2392,
+   117
+  ],
+  [
+   0,
+   143,
+   2646,
+   260
+  ],
+  [
+   0,
+   286,
+   941,
+   403
+  ]
+ ],
+ "row_words": [
+  "Thank you for the question, Senator. I'll say first, my",
+  "organization, we don't take policy positions, but I'm happy",
+  "to say some options."
+ ],
+ "places": [
+  [
+   66,
+   43,
+   2458,
+   160
+  ],
+  [
+   66,
+   200,
+   2712,
+   317
+  ],
+  [
+   66,
+   357,
+   1007,
+   474
+  ]
+ ],
+ "address": "https://www.techpolicy.press/senate-hearing-on-rogue-ai-securing-the-homeland-against-ai-agent-attacks/",
+ "page_sha256": "b2ae2fd6193ce81573e84f4ab5044386bc48f8ef15608798a309081cd71eb88f",
+ "how": "as a browser shows the saved page without its fonts, nothing set anew, what stands beside the sentence in its lines is left out",
+ "seen": "2026-12-25T11:21:54Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

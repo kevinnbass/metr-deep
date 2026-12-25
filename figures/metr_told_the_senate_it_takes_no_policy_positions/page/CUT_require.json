@@ -1,0 +1,101 @@
+{
+ "sha256": "7804b6b62b137acfe32dfd9ad84b21f57d319fe8591d223c542373ef3a5a3160",
+ "box": null,
+ "document": "ARC Evals, answer to the NTIA, 2023, page 6",
+ "words": "Legislatures and rulemaking bodies may want to require that AI labs have plans to conduct dangerous capability evaluations before building more capable models, or require that specific dangerous capability evaluations are conducted by external auditors if doing so is feasible.",
+ "marked_words": "require that specific dangerous capability evaluations are conducted by external auditors",
+ "marks": [
+  [
+   1858,
+   304,
+   3563,
+   430
+  ],
+  [
+   5,
+   456,
+   3147,
+   582
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3542,
+   126
+  ],
+  [
+   0,
+   152,
+   3662,
+   278
+  ],
+  [
+   0,
+   304,
+   3568,
+   430
+  ],
+  [
+   0,
+   456,
+   3600,
+   582
+  ],
+  [
+   0,
+   608,
+   733,
+   734
+  ]
+ ],
+ "row_words": [
+  "Legislatures and rulemaking bodies may want to require that AI",
+  "labs have plans to conduct dangerous capability evaluations before",
+  "building more capable models, or require that specific dangerous",
+  "capability evaluations are conducted by external auditors if doing",
+  "so is feasible."
+ ],
+ "places": [
+  [
+   66,
+   62,
+   3608,
+   188
+  ],
+  [
+   66,
+   209,
+   3728,
+   335
+  ],
+  [
+   66,
+   356,
+   3634,
+   482
+  ],
+  [
+   66,
+   503,
+   3666,
+   629
+  ],
+  [
+   66,
+   650,
+   799,
+   776
+  ]
+ ],
+ "address": "https://metr.org/ARC-NTIA-comment.pdf",
+ "page_sha256": "64deffcd2fd4b901ddbcc113a1ba912db93f0ccc8adca591b5fc03610eeafe7c",
+ "how": "whole lines of the PDF page as pdftoppm draws them, nothing set anew, what stands beside the sentence in its first and last line is left out",
+ "seen": "2026-12-25T11:24:23Z",
+ "paper": [
+  217,
+  210,
+  233
+ ]
+}
