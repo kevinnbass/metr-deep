@@ -49,3 +49,17 @@ Q47	S21	METR	did not have approval rights over this final report
 Q48	S22	METR	OpenAI had the right to redact from this public version any information that OpenAI (in its sole discretion) determined to be confidential or otherwise sensitive.
 Q49	S23	Anthropic	we have continued to conduct pilot external reviews
 Q50	S24	California's bill AB 1	A large frontier developer shall not direct, control, approve, modify, or otherwise interfere with, the findings, conclusions, or submission of a report prepared by an embedded evaluator pursuant to this section except as expressly authorized by this section.
+Q51	S25	SecureBio	Anthropic had the right to redact any information that it determined, in its reasonable discretion, to be sensitive, proprietary, or otherwise inappropriate for public disclosure.
+Q52	S25	SecureBio	Anthropic exercised this right during our engagement. Redactions do not materially affect our (dis)agreements with the report's claims in our final assessment, but may reduce relevant context.
+Q53	S25	SecureBio	publication did not require Anthropic's approval.
+Q54	S25	SecureBio	exercised its right to redact information and personal views obtained from interviews with Anthropic staff working on teams directly relevant to our review, which Anthropic believes do not accurately reflect its official position or lack sufficient context.
+Q55	S25	SecureBio	contributes to our difficulty in interpreting the uncertainty surrounding Anthropic's stated level of current risk
+Q56	S25	SecureBio	We do not claim that Anthropic exercised this right in order to conceal a concerning
+Q57	S25	SecureBio	finding, only that it had the authority.
+Q58	S26	Anthropic	External reviewers will be bound by obligations not to disclose confidential information (e.g., confidential intellectual property, matters of national security, or proprietary details such as model architecture, cost, or size), but beyond that will not be restricted in what they can publish, including concerns about the Risk Report or Anthropic's conduct in connection with the external review.
+Q59	S26	Anthropic	covers highly capable models and is significantly redacted
+Q60	S26	Anthropic	we are approaching it as an experiment
+Q61	S23	Anthropic	(nor has the RSP required that we conduct one)
+Q62	S12	METR	At Anthropic's request, our reviews have addressed the areas covered in Section 3.6.3
+Q63	S28	METR	We drafted the initial summary, and then Anthropic had the opportunity to review and edit the text. We signed off on this final text
+Q64	S15	METR	On December 18, they also used their ability to delay the publication of this report by up to five days, to change the publication date from its intended date of December 21 to December 22. Anthropic stated that this was due to the release of Opus 5.6.

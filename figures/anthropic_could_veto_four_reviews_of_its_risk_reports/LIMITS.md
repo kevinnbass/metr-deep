@@ -1,6 +1,7 @@
 # What this page does not show
 
 - **That Anthropic ever used the veto.** We don't know of a review that it stopped, and nobody says that there was one.
+- **That Anthropic broke its own policy.** The policy says that external reviewers won't be restricted in what they can publish. Anthropic calls the reviews on this page pilots, and the policy doesn't say if the sentence holds for a pilot, too.
 - **That Anthropic hid it.** The reviews say it in the open, and Anthropic's announcement links to METR's list of them and to SecureBio's review.
 - **That METR's or SecureBio's findings are wrong,** or that anybody softened them because of the veto.
 - **Why Anthropic had that right.** METR writes that the reviews were still being piloted. The contracts aren't public.
