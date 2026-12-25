@@ -2,6 +2,10 @@
 
 ## Start here
 
+![Two rows of days from September 27 to December 22, 2026, METR's work at Anthropic above and the Secure AI Project below, the question if the two directors are the same man, and four sentences from METR's report, the bill and a post of 2025](figures/metrs_report_on_anthropic_and_a_lobbying_groups_board/CARD.png)
+
+**[METR's report on Anthropic's AI lists its team's conflicts of interest. The first name on it is Ryan Greenblatt. A Ryan Greenblatt is also a director of a group that lobbies to make such checks the law, and the report doesn't mention it](figures/metrs_report_on_anthropic_and_a_lobbying_groups_board/).** No paper says that it's the same man, and the page says so. It has what ties the two and what isn't shown, the days of METR's work at Anthropic next to the days of the Secure AI Project, METR's rule for conflicts of interest, California's bill AB 1, and what speaks for METR: a board seat is legal, this one is unpaid, the rule names no such seat, and METR may have known.
+
 ![Four sheets of paper for the reviews of March, May, July and October 2026, each with a sign that says could veto, and below them what Anthropic, METR and Anthropic's paper on the law say](figures/anthropic_could_veto_four_reviews_of_its_risk_reports/CARD.png)
 
 **[Anthropic could veto four outside reviews of its own risk reports, the reviews say so themselves. Now it wants a law that lets testers publish "without the developer's editorial control"](figures/anthropic_could_veto_four_reviews_of_its_risk_reports/).** All reviews of Anthropic's risk reports by METR and SecureBio that we know, side by side: what they say on Anthropic's right and what was cut, both versions of Anthropic's page on its testers, and what speaks against it: all four came out, next to nothing was cut, nobody says that the veto was used, and METR's reviews of Anthropic since November don't have it any more.

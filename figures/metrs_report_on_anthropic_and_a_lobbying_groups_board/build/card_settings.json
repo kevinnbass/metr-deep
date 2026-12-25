@@ -1,0 +1,132 @@
+{
+ "card": {
+  "title": [
+   "Ryan Greenblatt is the first name on METR's report on Anthropic.",
+   "A lobbying group has a director with the same name,",
+   "and the report doesn't mention it."
+  ],
+  "under": "",
+  "foot_size": 54,
+  "foot": [
+   "The group paid its director nothing in 2025. If it's him, he may have told METR. The",
+   "examples in METR's rule are ties to the company that gets checked, and the group isn't",
+   "Anthropic. At Anthropic the program is voluntary, and METR wasn't paid for the report.",
+   "Under the bill the state would pick the evaluators. Sources: METR, X, LessWrong,",
+   "Florida's record (via FoundingPost), IRS, Companies House, Forethought, assureact.org."
+  ]
+ },
+ "picture": {
+  "kind": "twolanes",
+  "table": "the_days",
+  "tables": [
+   "the_days"
+  ],
+  "high": 3750,
+  "title_size": 92,
+  "columns": {
+   "day": "day",
+   "what": "what_happened"
+  },
+  "lanes": {
+   "over": "METR and its Ryan Greenblatt:",
+   "under": "The Secure AI Project, a group that lobbies for AI laws, in the same weeks:",
+   "ask": "Is it the same man?",
+   "note": [
+    "We can't show it. The group's papers don't say where the director works.",
+    "METR's Greenblatt sits with one of its policy directors on another board."
+   ],
+   "since": "2026-09-21",
+   "until": "2026-12-26",
+   "band": {
+    "at": "2026-09-28",
+    "to": "2026-12-11",
+    "from_day": "September 28, 2026",
+    "from_has": "METR's team starts at Anthropic",
+    "to_day": "December 11, 2026",
+    "to_has": "METR's team is done",
+    "words": "METR's team works inside Anthropic",
+    "said": "Sept. 28 to Dec. 11, 2026"
+   },
+   "dots": [
+    {
+     "at": "2026-09-27",
+     "day": "September 27, 2026",
+     "has": "joining METR",
+     "says": [
+      "Sept. 27",
+      "\"I'm joining METR\""
+     ],
+     "side": "right"
+    },
+    {
+     "at": "2026-12-22",
+     "day": "December 22, 2026",
+     "has": "METR's report comes out",
+     "says": [
+      "Dec. 22",
+      "METR's report"
+     ],
+     "side": "left"
+    }
+   ],
+   "pins": [
+    {
+     "at": "2026-10-07",
+     "day": "October 7, 2026",
+     "has": "slides for California",
+     "says": [
+      "Dated Oct. 7",
+      "Its slides ask",
+      "for embedded",
+      "checkers"
+     ]
+    },
+    {
+     "at": "2026-10-27",
+     "day": "October 27, 2026",
+     "has": "names three directors",
+     "says": [
+      "Oct. 27",
+      "Names three directors in Florida:",
+      "Hilton, Greenblatt, Beckstead"
+     ]
+    },
+    {
+     "at": "2026-12-07",
+     "day": "December 7, 2026",
+     "has": "AB 1 is introduced",
+     "says": [
+      "Dec. 7",
+      "The bill AB 1,",
+      "which it",
+      "co-sponsors"
+     ]
+    }
+   ]
+  },
+  "two": [
+   {
+    "cut": "CUT_program",
+    "over": "METR on its work at Anthropic:",
+    "size": 0.53
+   },
+   {
+    "cut": "CUT_bill",
+    "over": "The bill that the group co-sponsors:",
+    "size": 0.64
+   }
+  ],
+  "rest": [
+   {
+    "cut": "CUT_conflicts",
+    "over": "METR's report, after its list of conflicts:",
+    "size": 0.6
+   },
+   {
+    "cut": "CUT_note",
+    "over": "A 2025 post by METR's Greenblatt and two others, on that other board:",
+    "size": 0.68
+   }
+  ]
+ }
+}

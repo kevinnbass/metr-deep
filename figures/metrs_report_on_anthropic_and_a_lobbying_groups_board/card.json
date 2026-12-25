@@ -1,0 +1,516 @@
+{
+ "card": {
+  "foot": [
+   "The group paid its director nothing in 2025. If it’s him, he may have told METR. The",
+   "examples in METR’s rule are ties to the company that gets checked, and the group isn’t",
+   "Anthropic. At Anthropic the program is voluntary, and METR wasn’t paid for the report.",
+   "Under the bill the state would pick the evaluators. Sources: METR, X, LessWrong,",
+   "Florida’s record (via FoundingPost), IRS, Companies House, Forethought, assureact.org."
+  ],
+  "high": 3750,
+  "kind": "twolanes",
+  "lanes": {
+   "ask": "Is it the same man?",
+   "band": {
+    "at": "2026-09-28",
+    "day": "Sept. 28 to Dec. 11, 2026",
+    "to": "2026-12-11",
+    "words": "METR’s team works inside Anthropic"
+   },
+   "dots": [
+    {
+     "at": "2026-09-27",
+     "says": [
+      "Sept. 27",
+      "“I’m joining METR”"
+     ],
+     "side": "right"
+    },
+    {
+     "at": "2026-12-22",
+     "says": [
+      "Dec. 22",
+      "METR’s report"
+     ],
+     "side": "left"
+    }
+   ],
+   "note": [
+    "We can’t show it. The group’s papers don’t say where the director works.",
+    "METR’s Greenblatt sits with one of its policy directors on another board."
+   ],
+   "over": "METR and its Ryan Greenblatt:",
+   "pins": [
+    {
+     "at": "2026-10-07",
+     "says": [
+      "Dated Oct. 7",
+      "Its slides ask",
+      "for embedded",
+      "checkers"
+     ]
+    },
+    {
+     "at": "2026-10-27",
+     "says": [
+      "Oct. 27",
+      "Names three directors in Florida:",
+      "Hilton, Greenblatt, Beckstead"
+     ]
+    },
+    {
+     "at": "2026-12-07",
+     "says": [
+      "Dec. 7",
+      "The bill AB 1,",
+      "which it",
+      "co-sponsors"
+     ]
+    }
+   ],
+   "since": "2026-09-21",
+   "under": "The Secure AI Project, a group that lobbies for AI laws, in the same weeks:",
+   "until": "2026-12-26"
+  },
+  "rest": [
+   {
+    "after": "",
+    "cut": "CUT_conflicts",
+    "marked": "no other staff conflicts",
+    "marks": [
+     [
+      1461,
+      0,
+      3039,
+      159
+     ]
+    ],
+    "over": "METR’s report, after its list of conflicts:",
+    "size": 0.6,
+    "words": "We believe there are no other staff conflicts that would cause a reasonable person not affiliated with METR to have materially less trust in this assessment."
+   },
+   {
+    "after": "",
+    "cut": "CUT_note",
+    "marked": "Note COI:",
+    "marks": [
+     [
+      53,
+      0,
+      670,
+      154
+     ]
+    ],
+    "over": "A 2025 post by METR’s Greenblatt and two others, on that other board:",
+    "size": 0.68,
+    "words": "Note COI: Ryan Greenblatt is on the board of Forethought."
+   }
+  ],
+  "title": [
+   "Ryan Greenblatt is the first name on METR’s report on Anthropic.",
+   "A lobbying group has a director with the same name,",
+   "and the report doesn’t mention it."
+  ],
+  "title_size": 92,
+  "two": [
+   {
+    "cut": "CUT_program",
+    "marked": "embedded evaluators",
+    "marks": [
+     [
+      826,
+      192,
+      2353,
+      358
+     ]
+    ],
+    "over": "METR on its work at Anthropic:",
+    "size": 0.53,
+    "words": "This investigation was part of Anthropic’s embedded evaluators program."
+   },
+   {
+    "cut": "CUT_bill",
+    "marked": "embedded evaluators",
+    "marks": [
+     [
+      5,
+      350,
+      1414,
+      499
+     ]
+    ],
+    "over": "The bill that the group co-sponsors:",
+    "size": 0.64,
+    "words": "A large frontier developer shall compensate its assigned embedded evaluators at a reasonable market rate."
+   }
+  ],
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2857,
+    213
+   ],
+   "text": "Ryan Greenblatt is the first name on METR’s report on Anthropic."
+  },
+  {
+   "box": [
+    130,
+    247,
+    2347,
+    336
+   ],
+   "text": "A lobbying group has a director with the same name,"
+  },
+  {
+   "box": [
+    130,
+    370,
+    1537,
+    458
+   ],
+   "text": "and the report doesn’t mention it."
+  },
+  {
+   "box": [
+    130,
+    3564,
+    2840,
+    3635
+   ],
+   "text": "Florida’s record (via FoundingPost), IRS, Companies House, Forethought, assureact.org."
+  },
+  {
+   "box": [
+    130,
+    3470,
+    2645,
+    3538
+   ],
+   "text": "Under the bill the state would pick the evaluators. Sources: METR, X, LessWrong,"
+  },
+  {
+   "box": [
+    130,
+    3377,
+    2799,
+    3444
+   ],
+   "text": "Anthropic. At Anthropic the program is voluntary, and METR wasn’t paid for the report."
+  },
+  {
+   "box": [
+    130,
+    3284,
+    2828,
+    3351
+   ],
+   "text": "examples in METR’s rule are ties to the company that gets checked, and the group isn’t"
+  },
+  {
+   "box": [
+    130,
+    3190,
+    2696,
+    3258
+   ],
+   "text": "The group paid its director nothing in 2025. If it’s him, he may have told METR. The"
+  },
+  {
+   "box": [
+    130,
+    522,
+    1053,
+    584
+   ],
+   "text": "METR and its Ryan Greenblatt:"
+  },
+  {
+   "box": [
+    293,
+    615,
+    533,
+    675
+   ],
+   "text": "Sept. 27"
+  },
+  {
+   "box": [
+    293,
+    689,
+    800,
+    749
+   ],
+   "text": "“I’m joining METR”"
+  },
+  {
+   "box": [
+    2544,
+    615,
+    2764,
+    663
+   ],
+   "text": "Dec. 22"
+  },
+  {
+   "box": [
+    2372,
+    689,
+    2764,
+    749
+   ],
+   "text": "METR’s report"
+  },
+  {
+   "box": [
+    370,
+    832,
+    1619,
+    901
+   ],
+   "text": "METR’s team works inside Anthropic"
+  },
+  {
+   "box": [
+    370,
+    907,
+    1035,
+    967
+   ],
+   "text": "Sept. 28 to Dec. 11, 2026"
+  },
+  {
+   "box": [
+    130,
+    1036,
+    2362,
+    1098
+   ],
+   "text": "The Secure AI Project, a group that lobbies for AI laws, in the same weeks:"
+  },
+  {
+   "box": [
+    611,
+    1129,
+    972,
+    1177
+   ],
+   "text": "Dated Oct. 7"
+  },
+  {
+   "box": [
+    611,
+    1203,
+    962,
+    1251
+   ],
+   "text": "Its slides ask"
+  },
+  {
+   "box": [
+    611,
+    1277,
+    1003,
+    1325
+   ],
+   "text": "for embedded"
+  },
+  {
+   "box": [
+    611,
+    1351,
+    864,
+    1399
+   ],
+   "text": "checkers"
+  },
+  {
+   "box": [
+    1182,
+    1129,
+    1390,
+    1177
+   ],
+   "text": "Oct. 27"
+  },
+  {
+   "box": [
+    1182,
+    1203,
+    2078,
+    1251
+   ],
+   "text": "Names three directors in Florida:"
+  },
+  {
+   "box": [
+    1182,
+    1277,
+    1989,
+    1333
+   ],
+   "text": "Hilton, Greenblatt, Beckstead"
+  },
+  {
+   "box": [
+    2352,
+    1129,
+    2531,
+    1177
+   ],
+   "text": "Dec. 7"
+  },
+  {
+   "box": [
+    2352,
+    1203,
+    2704,
+    1259
+   ],
+   "text": "The bill AB 1,"
+  },
+  {
+   "box": [
+    2352,
+    1277,
+    2567,
+    1325
+   ],
+   "text": "which it"
+  },
+  {
+   "box": [
+    2352,
+    1364,
+    2701,
+    1411
+   ],
+   "text": "co-sponsors"
+  },
+  {
+   "box": [
+    130,
+    1464,
+    698,
+    1512
+   ],
+   "text": "Is it the same man?"
+  },
+  {
+   "box": [
+    716,
+    1464,
+    2710,
+    1524
+   ],
+   "text": "We can’t show it. The group’s papers don’t say where the director works."
+  },
+  {
+   "box": [
+    130,
+    1548,
+    2102,
+    1608
+   ],
+   "text": "METR’s Greenblatt sits with one of its policy directors on another board."
+  },
+  {
+   "box": [
+    130,
+    1661,
+    1069,
+    1723
+   ],
+   "text": "METR on its work at Anthropic:"
+  },
+  {
+   "box": [
+    1520,
+    1661,
+    2603,
+    1723
+   ],
+   "text": "The bill that the group co-sponsors:"
+  },
+  {
+   "box": [
+    130,
+    2278,
+    1302,
+    2340
+   ],
+   "text": "METR’s report, after its list of conflicts:"
+  },
+  {
+   "box": [
+    130,
+    2781,
+    2274,
+    2843
+   ],
+   "text": "A 2025 post by METR’s Greenblatt and two others, on that other board:"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    600,
+    2870,
+    980
+   ],
+   "name": "the band",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    1110,
+    2870,
+    1427
+   ],
+   "name": "the pins",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    1741,
+    1480,
+    2232
+   ],
+   "name": "the print CUT_program"
+  },
+  {
+   "box": [
+    1520,
+    1741,
+    2870,
+    2232
+   ],
+   "name": "the print CUT_bill"
+  },
+  {
+   "box": [
+    130,
+    2358,
+    2870,
+    2735
+   ],
+   "name": "the print CUT_conflicts"
+  },
+  {
+   "box": [
+    130,
+    2861,
+    2870,
+    3026
+   ],
+   "name": "the print CUT_note"
+  }
+ ],
+ "size": 1
+}

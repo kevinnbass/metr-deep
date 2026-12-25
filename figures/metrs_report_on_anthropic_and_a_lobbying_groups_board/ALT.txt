@@ -1,0 +1,12 @@
+Ryan Greenblatt is the first name on METR’s report on Anthropic. A lobbying group has a director with the same name, and the report doesn’t mention it.
+METR and its Ryan Greenblatt: Sept. 27 “I’m joining METR”; METR’s team works inside Anthropic, Sept. 28 to Dec. 11, 2026; Dec. 22 METR’s report.
+The Secure AI Project, a group that lobbies for AI laws, in the same weeks: Dated Oct. 7 Its slides ask for embedded checkers; Oct. 27 Names three directors in Florida: Hilton, Greenblatt, Beckstead; Dec. 7 The bill AB 1, which it co-sponsors. Is it the same man? We can’t show it. The group’s papers don’t say where the director works. METR’s Greenblatt sits with one of its policy directors on another board.
+METR on its work at Anthropic: This investigation was part of Anthropic’s embedded evaluators program.
+The bill that the group co-sponsors: A large frontier developer shall compensate its assigned embedded evaluators at a reasonable market rate.
+METR’s report, after its list of conflicts: We believe there are no other staff conflicts that would cause a reasonable person not affiliated with METR to have materially less trust in this assessment.
+A 2025 post by METR’s Greenblatt and two others, on that other board: Note COI: Ryan Greenblatt is on the board of Forethought.
+The group paid its director nothing in 2025. If it’s him, he may have told METR. The
+examples in METR’s rule are ties to the company that gets checked, and the group isn’t
+Anthropic. At Anthropic the program is voluntary, and METR wasn’t paid for the report.
+Under the bill the state would pick the evaluators. Sources: METR, X, LessWrong,
+Florida’s record (via FoundingPost), IRS, Companies House, Forethought, assureact.org.

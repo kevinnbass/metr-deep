@@ -1,0 +1,70 @@
+{
+ "sha256": "a7a9f861a3738d96efca937bfcbf1ef2afe9c0e075a604584ff748fe311656c9",
+ "box": null,
+ "document": "METR, December 22, 2026, Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models, Appendix B",
+ "words": "This investigation was part of Anthropic’s embedded evaluators program.",
+ "marked_words": "embedded evaluators",
+ "marks": [
+  [
+   826,
+   192,
+   2353,
+   358
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2060,
+   166
+  ],
+  [
+   0,
+   192,
+   2378,
+   358
+  ],
+  [
+   0,
+   384,
+   683,
+   550
+  ]
+ ],
+ "row_words": [
+  "This investigation was part of",
+  "Anthropic’s embedded evaluators",
+  "program."
+ ],
+ "places": [
+  [
+   66,
+   66,
+   2126,
+   232
+  ],
+  [
+   66,
+   303,
+   2444,
+   469
+  ],
+  [
+   66,
+   540,
+   749,
+   706
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+ "page_sha256": "fd2b89bd1b65402c4d7a6c1546ac5a0c33da8b39bf091e930298d9eb1e0376b6",
+ "how": "a whole sentence of the saved page as a browser shows it, nothing set anew",
+ "seen": "2026-12-25T02:22:57Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

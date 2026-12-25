@@ -1,0 +1,83 @@
+{
+ "sha256": "3e37d97233c91ccbd122c2267c347f42f94f433db9f4c73c4eaa7a389984b887",
+ "box": null,
+ "document": "AB 1 (Bauer-Kahan), the ASSURE Act, as introduced on December 7, 2026, section 22757.12.7 (a)(8)",
+ "words": "A large frontier developer shall compensate its assigned embedded evaluators at a reasonable market rate.",
+ "marked_words": "embedded evaluators",
+ "marks": [
+  [
+   5,
+   350,
+   1414,
+   499
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1684,
+   149
+  ],
+  [
+   0,
+   175,
+   1972,
+   324
+  ],
+  [
+   0,
+   350,
+   1712,
+   499
+  ],
+  [
+   0,
+   525,
+   1565,
+   674
+  ]
+ ],
+ "row_words": [
+  "A large frontier developer",
+  "shall compensate its assigned",
+  "embedded evaluators at a",
+  "reasonable market rate."
+ ],
+ "places": [
+  [
+   445,
+   55,
+   2129,
+   204
+  ],
+  [
+   258,
+   276,
+   2230,
+   425
+  ],
+  [
+   258,
+   497,
+   1970,
+   646
+  ],
+  [
+   258,
+   718,
+   1823,
+   867
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://assureact.org/text/",
+ "page_sha256": "de3031aa4549365a41a6096fc6957ccb8c36fa263987edfee59c363ecae8f04c",
+ "how": "a whole sentence of the saved page as a browser shows it, nothing set anew",
+ "seen": "2026-12-25T02:22:14Z",
+ "paper": [
+  238,
+  243,
+  247
+ ]
+}

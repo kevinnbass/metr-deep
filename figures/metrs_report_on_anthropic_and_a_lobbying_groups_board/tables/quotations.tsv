@@ -1,0 +1,26 @@
+id	source_id	who	words
+Q1	S1	METR	Between Sep 28, 2026 and Dec 11, 2026, a team of researchers from METR was embedded at Anthropic to investigate misalignment in Anthropic models.
+Q2	S1	METR	We believe there are no other staff conflicts that would cause a reasonable person not affiliated with METR to have materially less trust in this assessment.
+Q3	S1	METR	We followed v1.1 of our conflict of interest policy when selecting the team for this project with Anthropic.
+Q4	S1	METR	This investigation was part of Anthropic's embedded evaluators program.
+Q5	S1	METR	The staff member selected to lead the writing of this report
+Q6	S3	METR	Write down the full details of any potential conflict(s) of staff working on the risk assessment, and how those staff contributed. If we published that in full, would a reasonable person not affiliated with METR have materially less trust in the assessment?
+Q7	S3	METR	Share any interest of theirs which might cause a reasonable person not affiliated with METR to have less trust in the project's conclusions
+Q8	S3	METR	To date, we have not received payment for work on company-identifying risk assessments (or other work with frontier AI companies).
+Q9	S3	METR	A conflict might arise which does not clearly fit into any of these categories. If in doubt about how to handle a potential issue, return to the key test, and benchmark against the tiers above.
+Q10	S11	Ryan Greenblatt	I'm joining METR to work on more investigations like our Hugging Face report.
+Q11	S11	Ryan Greenblatt	Getting verified information about what's going on inside AI companies seems particularly urgent now.
+Q12	S10	the post	Note COI: Ryan Greenblatt is on the board of Forethought.
+Q13	S5	Secure AI Project	WE SUPPORTED EFFORTS TO PASS KEY BILLS INCLUDING CALIFORNIA SB 53 AND NEW YORKS RAISE ACT BEING SIGNED INTO LAW.
+Q14	S6	Secure AI Project	Access to all relevant information to assess severe risks.
+Q15	S6	Secure AI Project	Companies pay for IVOs through a process managed by the state.
+Q16	S6	Secure AI Project	The state should assign the most qualified evaluator for each function.
+Q17	S8	AB 1	A large frontier developer shall compensate its assigned embedded evaluators at a reasonable market rate.
+Q18	S8	AB 1	An embedded evaluator shall perform its duties independently of its assigned large frontier developer and shall ensure that neither the evaluator nor any of its employees engage in any conduct that could reasonably compromise the embedded evaluator's independence, whether within or outside the scope of employment.
+Q19	S16	the website for AB 1	Co-sponsored by California Attorney General Rob Bonta, Encode and Secure AI Project.
+Q20	S16	the website for AB 1	Third-party organizations like METR had restricted access in the Hugging Face incident. Public accountability cannot rely simply on the companies' willingness to share information.
+Q21	S16	the website for AB 1	A project of Encode and Secure AI Project.
+Q22	S20	Forethought	Ryan is a Member of Technical Staff at METR.
+Q23	S21	Forethought	Howie Lempel is a policy director at the Secure AI Project.
+Q24	S9	Secure AI Project	He previously served as the founding operations lead at METR and before that, the Alignment Research Center.
+Q25	S12	his profile	I work at METR.

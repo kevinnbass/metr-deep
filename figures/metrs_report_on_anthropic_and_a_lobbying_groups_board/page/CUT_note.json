@@ -1,0 +1,44 @@
+{
+ "sha256": "de109a38b08f98bfc45de0d58c43bd55631407c34b8643dc3b8d12a963140b0d",
+ "box": null,
+ "document": "LessWrong, September 26, 2025, Reasons to sell frontier lab equity to donate now rather than later, by three authors",
+ "words": "Note COI: Ryan Greenblatt is on the board of Forethought.",
+ "marked_words": "Note COI:",
+ "marks": [
+  [
+   53,
+   0,
+   670,
+   154
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3619,
+   154
+  ]
+ ],
+ "row_words": [
+  "Note COI: Ryan Greenblatt is on the board of Forethought."
+ ],
+ "places": [
+  [
+   16,
+   76,
+   3635,
+   230
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://www.lesswrong.com/posts/yjiaNbjDWrPAFaNZs/reasons-to-sell-frontier-lab-equity-to-donate-now-rather",
+ "page_sha256": "65c1d49cb39907254cfe64ace000d2dabf628dcb45a9b27d7f2cc5b28f9985a2",
+ "how": "a whole sentence of the saved page as a browser shows it, nothing set anew",
+ "seen": "2026-12-25T02:25:34Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "sha256": "dd72517c4b5b25cf90949b17b9642628ea46ba23661b977671f6d8fbcb11955b",
+ "box": null,
+ "document": "METR, December 22, 2026, Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models, Appendix H",
+ "words": "We believe there are no other staff conflicts that would cause a reasonable person not affiliated with METR to have materially less trust in this assessment.",
+ "marked_words": "no other staff conflicts",
+ "marks": [
+  [
+   1461,
+   0,
+   3039,
+   159
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3831,
+   159
+  ],
+  [
+   0,
+   185,
+   4112,
+   344
+  ],
+  [
+   0,
+   370,
+   2733,
+   529
+  ]
+ ],
+ "row_words": [
+  "We believe there are no other staff conflicts that would",
+  "cause a reasonable person not affiliated with METR to have",
+  "materially less trust in this assessment."
+ ],
+ "places": [
+  [
+   66,
+   65,
+   3897,
+   224
+  ],
+  [
+   66,
+   302,
+   4178,
+   461
+  ],
+  [
+   66,
+   539,
+   2799,
+   698
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+ "page_sha256": "fd2b89bd1b65402c4d7a6c1546ac5a0c33da8b39bf091e930298d9eb1e0376b6",
+ "how": "a whole sentence of the saved page as a browser shows it, nothing set anew",
+ "seen": "2026-12-25T02:15:31Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}
