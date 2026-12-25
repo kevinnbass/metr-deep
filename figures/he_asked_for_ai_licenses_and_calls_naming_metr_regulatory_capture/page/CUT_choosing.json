@@ -1,0 +1,43 @@
+{
+ "sha256": "984e3f47edbeda2af117550a6df3b70e673400e055a7b381a45fa1fe2871e456",
+ "box": null,
+ "document": "Gary Marcus, Two cheers (out of three) for Dario Amodei, September 13, 2026",
+ "words": "Certainly Anthropic themselves shouldn’t be choosing who does the evaluation.",
+ "marked_words": "shouldn’t be choosing",
+ "marks": [
+  [
+   1952,
+   0,
+   3286,
+   145
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   4807,
+   145
+  ]
+ ],
+ "row_words": [
+  "Certainly Anthropic themselves shouldn’t be choosing who does the evaluation."
+ ],
+ "places": [
+  [
+   66,
+   76,
+   4873,
+   221
+  ]
+ ],
+ "address": "https://garymarcus.substack.com/p/two-cheers-out-of-three-for-dario",
+ "page_sha256": "439f6c2d7cc64ed50854e95d72f906d2ade4e54baf63e956173c2c140c03f4e9",
+ "how": "as a browser shows the saved page, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T12:32:20Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

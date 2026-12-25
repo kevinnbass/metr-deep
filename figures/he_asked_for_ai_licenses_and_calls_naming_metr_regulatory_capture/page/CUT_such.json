@@ -1,0 +1,43 @@
+{
+ "sha256": "abe2a49393e73f61d3d7ca84e0ec864b4a81789cbf753ecff93e29ba9623cd8a",
+ "box": null,
+ "document": "Dario Amodei, We Must Pace the Frontier, September 12, 2026",
+ "words": "a team of embedded third-party evaluators (such as METR),",
+ "marked_words": "(such as METR ),",
+ "marks": [
+  [
+   2903,
+   0,
+   4033,
+   165
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   4038,
+   165
+  ]
+ ],
+ "row_words": [
+  "a team of embedded third-party evaluators (such as METR ),"
+ ],
+ "places": [
+  [
+   1681,
+   65,
+   5719,
+   230
+  ]
+ ],
+ "address": "https://darioamodei.com/post/we-must-pace-the-frontier",
+ "page_sha256": "346a14ea12a7eedc79251aac8fdfb131f912fe3000607698ab2ca58cdcff48eb",
+ "how": "as a browser shows the saved page, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T12:32:26Z",
+ "paper": [
+  245,
+  244,
+  238
+ ]
+}

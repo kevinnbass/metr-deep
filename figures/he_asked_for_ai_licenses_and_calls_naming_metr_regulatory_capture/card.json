@@ -1,0 +1,377 @@
+{
+ "card": {
+  "dated": [
+   {
+    "date": "May 2023",
+    "more": "“Absolutely,” he says to AI licenses. And he warns them:",
+    "prints": [
+     {
+      "cut": "CUT_peril",
+      "marks": [
+       [
+        1696,
+        0,
+        2338,
+        113
+       ],
+       [
+        5,
+        139,
+        522,
+        252
+       ]
+      ],
+      "size": 0.62,
+      "words": "The other obvious peril is regulatory capture."
+     }
+    ],
+    "who": "Gary Marcus, a scientist, to the Senate"
+   },
+   {
+    "date": "Sept. 12",
+    "more": "On who should look inside the AI companies:",
+    "prints": [
+     {
+      "cut": "CUT_such",
+      "marks": [
+       [
+        2903,
+        0,
+        4033,
+        165
+       ]
+      ],
+      "size": 0.6,
+      "words": "a team of embedded third-party evaluators (such as METR),"
+     }
+    ],
+    "who": "Anthropic’s CEO, Dario Amodei, in 2026"
+   },
+   {
+    "date": "Sept. 13",
+    "more": "METR is “very much in the same orbit,” he writes, and:",
+    "prints": [
+     {
+      "cut": "CUT_capture",
+      "marks": [
+       [
+        1640,
+        0,
+        3374,
+        145
+       ]
+      ],
+      "size": 0.6,
+      "words": "Dropping METR’s name is a form of regulatory capture:"
+     },
+     {
+      "cut": "CUT_choosing",
+      "marks": [
+       [
+        1952,
+        0,
+        3286,
+        145
+       ]
+      ],
+      "size": 0.55,
+      "words": "Certainly Anthropic themselves shouldn’t be choosing who does the evaluation."
+     }
+    ],
+    "who": "Gary Marcus, one day later"
+   },
+   {
+    "date": "Dec. 15",
+    "more": "On companies that pick their own testers:",
+    "prints": [
+     {
+      "cut": "CUT_lenient",
+      "marks": [
+       [
+        364,
+        170,
+        2255,
+        314
+       ]
+      ],
+      "size": 0.6,
+      "words": "If developers choose and pay their own IVOs, they may shop for lenient ones,"
+     }
+    ],
+    "who": "Anthropic itself"
+   }
+  ],
+  "foot": [
+   "Regulatory capture is when companies end up running the people who are supposed to",
+   "watch them. Marcus likes a lot of Amodei’s plan, and he says that METR is good. METR",
+   "says that it takes no money from AI companies. IVOs are outside testers, and Anthropic",
+   "writes that for now the companies may have to pick them, so that nothing gets delayed."
+  ],
+  "high": 2991,
+  "kind": "datedpapers",
+  "title": [
+   "Anthropic’s CEO named a group that could check the AI",
+   "companies. That’s “a form of regulatory capture,” one of",
+   "the loudest voices for AI rules wrote the next day."
+  ],
+  "title_size": 98,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2626,
+    219
+   ],
+   "text": "Anthropic’s CEO named a group that could check the AI"
+  },
+  {
+   "box": [
+    130,
+    253,
+    2644,
+    347
+   ],
+   "text": "companies. That’s “a form of regulatory capture,” one of"
+  },
+  {
+   "box": [
+    130,
+    381,
+    2344,
+    474
+   ],
+   "text": "the loudest voices for AI rules wrote the next day."
+  },
+  {
+   "box": [
+    130,
+    2809,
+    2843,
+    2876
+   ],
+   "text": "writes that for now the companies may have to pick them, so that nothing gets delayed."
+  },
+  {
+   "box": [
+    130,
+    2715,
+    2835,
+    2783
+   ],
+   "text": "says that it takes no money from AI companies. IVOs are outside testers, and Anthropic"
+  },
+  {
+   "box": [
+    130,
+    2622,
+    2830,
+    2689
+   ],
+   "text": "watch them. Marcus likes a lot of Amodei’s plan, and he says that METR is good. METR"
+  },
+  {
+   "box": [
+    130,
+    2529,
+    2852,
+    2596
+   ],
+   "text": "Regulatory capture is when companies end up running the people who are supposed to"
+  },
+  {
+   "box": [
+    132,
+    582,
+    670,
+    687
+   ],
+   "text": "May 2023"
+  },
+  {
+   "box": [
+    910,
+    568,
+    2007,
+    627
+   ],
+   "text": "Gary Marcus, a scientist, to the Senate"
+  },
+  {
+   "box": [
+    910,
+    642,
+    2248,
+    696
+   ],
+   "text": "“Absolutely,” he says to AI licenses. And he warns them:"
+  },
+  {
+   "box": [
+    132,
+    1048,
+    559,
+    1155
+   ],
+   "text": "Sept. 12"
+  },
+  {
+   "box": [
+    909,
+    1036,
+    2034,
+    1095
+   ],
+   "text": "Anthropic’s CEO, Dario Amodei, in 2026"
+  },
+  {
+   "box": [
+    910,
+    1110,
+    1996,
+    1164
+   ],
+   "text": "On who should look inside the AI companies:"
+  },
+  {
+   "box": [
+    132,
+    1459,
+    559,
+    1566
+   ],
+   "text": "Sept. 13"
+  },
+  {
+   "box": [
+    910,
+    1447,
+    1671,
+    1506
+   ],
+   "text": "Gary Marcus, one day later"
+  },
+  {
+   "box": [
+    910,
+    1521,
+    2212,
+    1575
+   ],
+   "text": "METR is “very much in the same orbit,” he writes, and:"
+  },
+  {
+   "box": [
+    132,
+    2027,
+    520,
+    2110
+   ],
+   "text": "Dec. 15"
+  },
+  {
+   "box": [
+    909,
+    2014,
+    1352,
+    2073
+   ],
+   "text": "Anthropic itself"
+  },
+  {
+   "box": [
+    910,
+    2088,
+    1917,
+    2142
+   ],
+   "text": "On companies that pick their own testers:"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    538,
+    2870,
+    544
+   ],
+   "name": "the row May 2023"
+  },
+  {
+   "box": [
+    130,
+    714,
+    2870,
+    942
+   ],
+   "name": "the print CUT_peril"
+  },
+  {
+   "box": [
+    130,
+    1006,
+    2870,
+    1012
+   ],
+   "name": "the row Sept. 12"
+  },
+  {
+   "box": [
+    130,
+    1182,
+    2870,
+    1353
+   ],
+   "name": "the print CUT_such"
+  },
+  {
+   "box": [
+    130,
+    1417,
+    2870,
+    1423
+   ],
+   "name": "the row Sept. 13"
+  },
+  {
+   "box": [
+    130,
+    1593,
+    2870,
+    1752
+   ],
+   "name": "the print CUT_capture"
+  },
+  {
+   "box": [
+    130,
+    1768,
+    2870,
+    1920
+   ],
+   "name": "the print CUT_choosing"
+  },
+  {
+   "box": [
+    130,
+    1984,
+    2870,
+    1990
+   ],
+   "name": "the row Dec. 15"
+  },
+  {
+   "box": [
+    130,
+    2160,
+    2870,
+    2420
+   ],
+   "name": "the print CUT_lenient"
+  }
+ ],
+ "size": 1
+}

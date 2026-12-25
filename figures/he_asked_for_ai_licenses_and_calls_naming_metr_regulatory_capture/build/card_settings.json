@@ -1,0 +1,76 @@
+{
+ "card": {
+  "title": [
+   "Anthropic's CEO named a group that could check the AI",
+   "companies. That's \"a form of regulatory capture,\" one of",
+   "the loudest voices for AI rules wrote the next day."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "Regulatory capture is when companies end up running the people who are supposed to",
+   "watch them. Marcus likes a lot of Amodei's plan, and he says that METR is good. METR",
+   "says that it takes no money from AI companies. IVOs are outside testers, and Anthropic",
+   "writes that for now the companies may have to pick them, so that nothing gets delayed."
+  ]
+ },
+ "picture": {
+  "kind": "datedpapers",
+  "table": "quotations",
+  "tables": [
+   "quotations"
+  ],
+  "high": 2991,
+  "title_size": 98,
+  "dated": [
+   {
+    "date": "May 2023",
+    "who": "Gary Marcus, a scientist, to the Senate",
+    "more": "\"Absolutely,\" he says to AI licenses. And he warns them:",
+    "prints": [
+     {
+      "cut": "CUT_peril",
+      "size": 0.62
+     }
+    ]
+   },
+   {
+    "date": "Sept. 12",
+    "who": "Anthropic's CEO, Dario Amodei, in 2026",
+    "more": "On who should look inside the AI companies:",
+    "prints": [
+     {
+      "cut": "CUT_such",
+      "size": 0.6
+     }
+    ]
+   },
+   {
+    "date": "Sept. 13",
+    "who": "Gary Marcus, one day later",
+    "more": "METR is \"very much in the same orbit,\" he writes, and:",
+    "prints": [
+     {
+      "cut": "CUT_capture",
+      "size": 0.6
+     },
+     {
+      "cut": "CUT_choosing",
+      "size": 0.55
+     }
+    ]
+   },
+   {
+    "date": "Dec. 15",
+    "who": "Anthropic itself",
+    "more": "On companies that pick their own testers:",
+    "prints": [
+     {
+      "cut": "CUT_lenient",
+      "size": 0.6
+     }
+    ]
+   }
+  ]
+ }
+}

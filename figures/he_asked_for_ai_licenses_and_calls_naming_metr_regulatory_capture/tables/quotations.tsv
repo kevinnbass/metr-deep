@@ -1,0 +1,15 @@
+id	source_id	who	page	words
+Q1	S1	the hearing	-	Senator Graham. Do you agree with that, Mr. Marcus? Professor Marcus. Absolutely.
+Q2	S1	Gary Marcus	-	The other obvious peril is regulatory capture. If we make it appear as if we are doing something, but it's more like greenwashing, and nothing really happens, we just keep out the little players because we put so much burden that only the big players can do it.
+Q3	S2	Dario Amodei	-	Each frontier AI company commits to giving ongoing, employee-like access to a team of embedded third-party evaluators (such as METR), whose role is to verify adherence to safety practices and commitments, report incidents, and help assess the alignment of not just completed AI models but training pipelines and processes.
+Q4	S3	Gary Marcus	-	That makes some sense but he points to a group called METR that is very much in the same orbit as the AI companies themselves:
+Q5	S3	Gary Marcus	-	Rightly, this got some pushback. Dropping METR's name is a form of regulatory capture:
+Q6	S3	Gary Marcus	-	Because the reality is that METR, as good as they are, are creatures of the Valley:
+Q7	S3	Gary Marcus	-	Certainly Anthropic themselves shouldn't be choosing who does the evaluation.
+Q8	S3	Gary Marcus	-	Then there is the self-indulgent construction of the whole thing, which David Sacks well-deconstructed in a long tweet yesterday
+Q9	S5	Anthropic	-	We're partnering with Accenture on independent evaluation of frontier AI.
+Q10	S4	Gary Marcus	-	One is METR, deeply enmeshed in the same Bay Area ideology and social circles as Anthropic, and the other is Accenture, which Anthropic is already in business with. Choosing them as external voices speaks volumes about Amodei's insincerity.
+Q11	S6	Anthropic	-	If developers choose and pay their own IVOs, they may shop for lenient ones, and IVOs may be incentivized to soften their findings to win future work.
+Q12	S6	Anthropic	-	Ideally, IVOs should be funded and selected independently of the developers they assess, for instance, through a pooled fund and a neutral process for assigning them.
+Q13	S6	Anthropic	-	However, this may not be possible everywhere in the short run, and it may be necessary for developers to choose and pay their IVOs directly so that evaluations are not delayed.
+Q14	S7	METR	-	METR has not accepted funding from AI companies, though we make use of significant free tokens, which we use for evaluations, research, and engineering, as noted above.

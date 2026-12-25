@@ -1,0 +1,56 @@
+{
+ "sha256": "067d346e7794672466316cad72dcb23f7d39c5ce6e20dff46c37497b3b600045",
+ "box": null,
+ "document": "Anthropic, Policy principles for embedding independent evaluators, December 15, 2026",
+ "words": "If developers choose and pay their own IVOs, they may shop for lenient ones,",
+ "marked_words": "they may shop for lenient ones,",
+ "marks": [
+  [
+   364,
+   170,
+   2255,
+   314
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2373,
+   144
+  ],
+  [
+   0,
+   170,
+   2260,
+   314
+  ]
+ ],
+ "row_words": [
+  "If developers choose and pay their own",
+  "IVOs, they may shop for lenient ones,"
+ ],
+ "places": [
+  [
+   2465,
+   64,
+   4838,
+   208
+  ],
+  [
+   66,
+   262,
+   2326,
+   406
+  ]
+ ],
+ "address": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+ "page_sha256": "273fad00140db582d468ec58079057de9c34cb2d6015f59dc26ade121a815fa8",
+ "how": "as a browser shows the saved page, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T12:32:31Z",
+ "paper": [
+  250,
+  249,
+  245
+ ]
+}

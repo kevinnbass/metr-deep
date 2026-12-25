@@ -1,0 +1,14 @@
+Anthropic’s CEO named a group that could check the AI companies. That’s “a form of regulatory capture,” one of the loudest voices for AI rules wrote the next day.
+May 2023. Gary Marcus, a scientist, to the Senate. “Absolutely,” he says to AI licenses. And he warns them:.
+The other obvious peril is regulatory capture.
+Sept. 12. Anthropic’s CEO, Dario Amodei, in 2026. On who should look inside the AI companies:.
+a team of embedded third-party evaluators (such as METR),
+Sept. 13. Gary Marcus, one day later. METR is “very much in the same orbit,” he writes, and:.
+Dropping METR’s name is a form of regulatory capture:
+Certainly Anthropic themselves shouldn’t be choosing who does the evaluation.
+Dec. 15. Anthropic itself. On companies that pick their own testers:.
+If developers choose and pay their own IVOs, they may shop for lenient ones,
+Regulatory capture is when companies end up running the people who are supposed to
+watch them. Marcus likes a lot of Amodei’s plan, and he says that METR is good. METR
+says that it takes no money from AI companies. IVOs are outside testers, and Anthropic
+writes that for now the companies may have to pick them, so that nothing gets delayed.

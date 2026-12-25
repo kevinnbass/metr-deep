@@ -1,0 +1,43 @@
+{
+ "sha256": "6886f6969e1d50b9a983e2779bb8bec29a3611d4dc410ed1da9fa69ab2f79bcd",
+ "box": null,
+ "document": "Gary Marcus, Two cheers (out of three) for Dario Amodei, September 13, 2026",
+ "words": "Dropping METR’s name is a form of regulatory capture:",
+ "marked_words": "a form of regulatory capture:",
+ "marks": [
+  [
+   1640,
+   0,
+   3374,
+   145
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3379,
+   145
+  ]
+ ],
+ "row_words": [
+  "Dropping METR’s name is a form of regulatory capture:"
+ ],
+ "places": [
+  [
+   2045,
+   81,
+   5424,
+   226
+  ]
+ ],
+ "address": "https://garymarcus.substack.com/p/two-cheers-out-of-three-for-dario",
+ "page_sha256": "439f6c2d7cc64ed50854e95d72f906d2ade4e54baf63e956173c2c140c03f4e9",
+ "how": "as a browser shows the saved page, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T12:32:09Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

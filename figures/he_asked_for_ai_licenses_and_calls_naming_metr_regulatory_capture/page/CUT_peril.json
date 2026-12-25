@@ -1,0 +1,62 @@
+{
+ "sha256": "3485fc617352d1b3f16a696b80dfd4c79f14e4c9d21bce330af295dc0981b0df",
+ "box": null,
+ "document": "Senate Judiciary subcommittee, hearing of May 16, 2023, the printed record",
+ "words": "The other obvious peril is regulatory capture.",
+ "marked_words": "regulatory capture.",
+ "marks": [
+  [
+   1696,
+   0,
+   2338,
+   113
+  ],
+  [
+   5,
+   139,
+   522,
+   252
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2343,
+   113
+  ],
+  [
+   0,
+   139,
+   527,
+   252
+  ]
+ ],
+ "row_words": [
+  "The other obvious peril is regulatory",
+  "capture."
+ ],
+ "places": [
+  [
+   1427,
+   43,
+   3770,
+   156
+  ],
+  [
+   50,
+   163,
+   577,
+   276
+  ]
+ ],
+ "address": "https://www.govinfo.gov/content/pkg/CHRG-118shrg52706/html/CHRG-118shrg52706.htm",
+ "page_sha256": "b2ff9090299422f0ddb41ad2d6f30bea52f68751b9b770a717844239b923d0f0",
+ "how": "as a browser shows the saved page, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T12:32:09Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}
