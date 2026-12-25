@@ -1,0 +1,43 @@
+{
+ "sha256": "a15a8482b53e5e1508cf9c98af4083fc3cdfa9d6053553e8c25be9d3f1b61094",
+ "box": null,
+ "document": "AI 2040, Summary of Plan A, the row of the authors",
+ "words": "Thomas Larsen, Romeo Dean, Brendan Halstead, Eli Lifland, Ryan Greenblatt, Daniel Kokotajlo",
+ "marked_words": "Ryan Greenblatt,",
+ "marks": [
+  [
+   2958,
+   0,
+   3800,
+   130
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   4660,
+   130
+  ]
+ ],
+ "row_words": [
+  "Thomas Larsen, Romeo Dean, Brendan Halstead, Eli Lifland, Ryan Greenblatt, Daniel Kokotajlo"
+ ],
+ "places": [
+  [
+   0,
+   691,
+   4660,
+   821
+  ]
+ ],
+ "address": "https://ai-2040.com/summary",
+ "page_sha256": "b4634c263ae7977ffc11240ea20b5ae0db27deb3dba89ec58fe5abc71738cf7b",
+ "how": "as a browser shows the saved page, the fonts and styles from the network",
+ "seen": "2026-12-25T06:50:20Z",
+ "paper": [
+  255,
+  255,
+  248
+ ]
+}

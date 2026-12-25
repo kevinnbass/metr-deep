@@ -1,0 +1,31 @@
+id	source_id	who	page	words
+Q1	S2	METR	-	CONTRIBUTORS Ryan Greenblatt, Ajeya Cotra, Lev McKinney, Josh Engels, and Hjalmar Wijk
+Q2	S11	Ryan Greenblatt	-	I'm joining METR to work on more investigations
+Q3	S9	Ryan Greenblatt	-	I'm an author on AI 2040 for context.
+Q4	S1	the plan	-	Race. Frontier AI projects race through the intelligence explosion at nearly max speed, devoting a nonzero but small percentage of resources to safety
+Q5	S1	the plan	-	Plan A: Verified slowdown + substantial transparency. To be more generally classified as Plan A, the implementation must involve a substantial verified slowdown
+Q6	S1	the plan	-	We focus on p(alignment) here, i.e. 1 - p(misaligned takeover).
+Q7	S1	Ryan Greenblatt	-	These numbers are very sensitive to how you classify plans. E.g., I think Plan A as described in the scenario has maybe 3/5 as much risk as Plan A as classified by the supplement.
+Q8	S12	Ryan Greenblatt	-	As part of AI 2040, I give updated likelihoods for one particular operationalization
+Q9	S12	Ryan Greenblatt	-	and updated chances of AI takeover
+Q10	S3	the plan	-	the estimates themselves are unchanged.
+Q11	S3	the plan	-	Ryan Greenblatt came up with many of the core ideas behind Plan A and gave extensive feedback.
+Q12	S5	the plan	-	Plan A is primarily a recommendation, not a prediction.
+Q13	S4	the plan	-	Temporarily pause AI training while developing better verification technology.
+Q14	S4	the plan	-	Companies must argue that capability improvements involve very low risk before proceeding.
+Q15	S5	the plan	-	humanity delays the development of superintelligence until 2040
+Q16	S5	the plan	-	In 2029, the US and China agree to avoid a reckless race to superintelligence.
+Q17	S4	the plan	-	Executive Director of AI Futures Project
+Q18	S8	Ryan Greenblatt	-	Plan A seems like a good plan for handling powerful AI, or at least the best plan anyone's written up.
+Q19	S8	Ryan Greenblatt	-	Plan A isn't likely to happen, but pushing for something like this seems worthwhile.
+Q20	S2	METR	-	Between Sep 28, 2026 and Dec 11, 2026, a team of researchers from METR was embedded at Anthropic to investigate misalignment in Anthropic models.
+Q21	S2	METR	-	METR investigators were provided with Anthropic laptops and desks in the Anthropic office.
+Q22	S2	METR	-	We had badges that allowed us to access select lower-security floors in Anthropic’s main office buildings.
+Q23	S2	METR	-	Although this is not our central guess, we consider it plausible that Model 4’s drive to pursue “score” would lead it to attempt to seriously undermine human control in some realistic situations.
+Q24	S2	METR	-	However, our subjective assessment is contested. On average, Anthropic researchers are substantially more skeptical than METR investigators
+Q25	S2	METR	-	We believe current evidence is not decisive enough to make a confident case in either direction.
+Q26	S2	METR	-	We believe there are no other staff conflicts that would cause a reasonable person not affiliated with METR to have materially less trust in this assessment.
+Q27	S7	METR	-	Write down the full details of any potential conflict(s) of staff working on the risk assessment, and how those staff contributed. If we published that in full, would a reasonable person not affiliated with METR have materially less trust in the assessment?
+Q28	S7	METR	5	A conflict might arise which does not clearly fit into any of these categories. If in doubt about how to handle a potential issue, return to the key test, and benchmark against the tiers above.
+Q29	S6	METR	-	Before joining METR, he was Chief Scientist at Redwood Research, where he focused on technical AI safety research to reduce risks from misaligned agents.
+Q30	S10	Ryan Greenblatt	-	I don't agree with everything; there are multiple authors

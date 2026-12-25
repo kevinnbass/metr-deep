@@ -1,0 +1,52 @@
+{
+ "card": {
+  "title": [
+   "The man named first in the new report on Anthropic's AI",
+   "had already put a number on AI taking over."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "He never hid it, and somebody else led the writing of the report. METR's examples of a",
+   "conflict are ties to the company, and a plan isn't one. The plan's page prints the chance",
+   "of avoiding a takeover, 55 and 81 percent. We print 100 minus that."
+  ]
+ },
+ "picture": {
+  "kind": "chances",
+  "table": "the_numbers",
+  "tables": [
+   "the_numbers"
+  ],
+  "high": 2466,
+  "title_size": 100,
+  "who": "Ryan",
+  "other": "Daniel",
+  "head": "Ryan Greenblatt on the chance that AI takes over, July 2026:",
+  "rows": [
+   {
+    "plan": "D",
+    "says": "if the companies race on",
+    "mark": "{n}, says the head of the group behind the plan"
+   },
+   {
+    "plan": "A",
+    "says": "with a slowdown plan like his",
+    "mark": "{n}, says the head of the group"
+   }
+  ],
+  "prints": [
+   {
+    "over": "The authors of that plan, \"AI 2040\":",
+    "cut": "CUT_plan",
+    "wide": 2668
+   },
+   {
+    "over": "METR's report on Anthropic, December 22, 2026:",
+    "cut": "CUT_report",
+    "wide": 1900
+   }
+  ],
+  "black": "The report doesn't mention the plan."
+ }
+}

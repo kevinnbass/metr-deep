@@ -1,0 +1,10 @@
+The man named first in the new report on Anthropic’s AI had already put a number on AI taking over.
+Ryan Greenblatt on the chance that AI takes over, July 2026:
+45% if the companies race on. Marked on the same bar: 90, says the head of the group behind the plan.
+19% with a slowdown plan like his. Marked on the same bar: 20, says the head of the group.
+The authors of that plan, “AI 2040”: Thomas Larsen, Romeo Dean, Brendan Halstead, Eli Lifland, Ryan Greenblatt, Daniel Kokotajlo
+METR’s report on Anthropic, December 22, 2026: Ryan Greenblatt , Ajeya Cotra , Lev McKinney , Josh Engels , and Hjalmar Wijk
+The report doesn’t mention the plan.
+He never hid it, and somebody else led the writing of the report. METR’s examples of a
+conflict are ties to the company, and a plan isn’t one. The plan’s page prints the chance
+of avoiding a takeover, 55 and 81 percent. We print 100 minus that.

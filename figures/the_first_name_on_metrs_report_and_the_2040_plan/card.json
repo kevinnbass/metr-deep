@@ -1,0 +1,265 @@
+{
+ "card": {
+  "black": "The report doesn’t mention the plan.",
+  "foot": [
+   "He never hid it, and somebody else led the writing of the report. METR’s examples of a",
+   "conflict are ties to the company, and a plan isn’t one. The plan’s page prints the chance",
+   "of avoiding a takeover, 55 and 81 percent. We print 100 minus that."
+  ],
+  "head": "Ryan Greenblatt on the chance that AI takes over, July 2026:",
+  "high": 2466,
+  "kind": "chances",
+  "prints": [
+   {
+    "cut": "CUT_plan",
+    "marks": [
+     [
+      2958,
+      0,
+      3800,
+      130
+     ]
+    ],
+    "over": "The authors of that plan, “AI 2040”:",
+    "paper": [
+     255,
+     255,
+     248
+    ],
+    "wide": 2668,
+    "words": "Thomas Larsen, Romeo Dean, Brendan Halstead, Eli Lifland, Ryan Greenblatt, Daniel Kokotajlo"
+   },
+   {
+    "cut": "CUT_report",
+    "marks": [
+     [
+      0,
+      0,
+      963,
+      133
+     ]
+    ],
+    "over": "METR’s report on Anthropic, December 22, 2026:",
+    "paper": [
+     249,
+     250,
+     251
+    ],
+    "wide": 1900,
+    "words": "Ryan Greenblatt , Ajeya Cotra , Lev McKinney , Josh Engels , and Hjalmar Wijk"
+   }
+  ],
+  "rows": [
+   {
+    "mark": "90, says the head of the group behind the plan",
+    "other": 90,
+    "says": "if the companies race on",
+    "share": 45
+   },
+   {
+    "mark": "20, says the head of the group",
+    "other": 20,
+    "says": "with a slowdown plan like his",
+    "share": 19
+   }
+  ],
+  "title": [
+   "The man named first in the new report on Anthropic’s AI",
+   "had already put a number on AI taking over."
+  ],
+  "title_size": 100,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2688,
+    220
+   ],
+   "text": "The man named first in the new report on Anthropic’s AI"
+  },
+  {
+   "box": [
+    130,
+    254,
+    2115,
+    349
+   ],
+   "text": "had already put a number on AI taking over."
+  },
+  {
+   "box": [
+    130,
+    2283,
+    2194,
+    2351
+   ],
+   "text": "of avoiding a takeover, 55 and 81 percent. We print 100 minus that."
+  },
+  {
+   "box": [
+    130,
+    2190,
+    2817,
+    2257
+   ],
+   "text": "conflict are ties to the company, and a plan isn’t one. The plan’s page prints the chance"
+  },
+  {
+   "box": [
+    130,
+    2097,
+    2808,
+    2164
+   ],
+   "text": "He never hid it, and somebody else led the writing of the report. METR’s examples of a"
+  },
+  {
+   "box": [
+    130,
+    424,
+    2234,
+    494
+   ],
+   "text": "Ryan Greenblatt on the chance that AI takes over, July 2026:"
+  },
+  {
+   "box": [
+    124,
+    553,
+    697,
+    763
+   ],
+   "text": "45%"
+  },
+  {
+   "box": [
+    740,
+    549,
+    1552,
+    616
+   ],
+   "text": "if the companies race on"
+  },
+  {
+   "box": [
+    1534,
+    769,
+    2662,
+    823
+   ],
+   "text": "90, says the head of the group behind the plan"
+  },
+  {
+   "box": [
+    124,
+    891,
+    660,
+    1103
+   ],
+   "text": "19%"
+  },
+  {
+   "box": [
+    740,
+    885,
+    1695,
+    952
+   ],
+   "text": "with a slowdown plan like his"
+  },
+  {
+   "box": [
+    1161,
+    1105,
+    1898,
+    1159
+   ],
+   "text": "20, says the head of the group"
+  },
+  {
+   "box": [
+    130,
+    1207,
+    1130,
+    1266
+   ],
+   "text": "The authors of that plan, “AI 2040”:"
+  },
+  {
+   "box": [
+    130,
+    1461,
+    1526,
+    1520
+   ],
+   "text": "METR’s report on Anthropic, December 22, 2026:"
+  },
+  {
+   "box": [
+    849,
+    1875,
+    2152,
+    1949
+   ],
+   "text": "The report doesn’t mention the plan."
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    740,
+    635,
+    2870,
+    745
+   ],
+   "name": "bar, if the companies race on",
+   "other": 90,
+   "share": 45
+  },
+  {
+   "box": [
+    740,
+    971,
+    2870,
+    1081
+   ],
+   "name": "bar, with a slowdown plan like his",
+   "other": 20,
+   "share": 19
+  },
+  {
+   "box": [
+    130,
+    1281,
+    2870,
+    1415
+   ],
+   "name": "the print CUT_plan"
+  },
+  {
+   "box": [
+    130,
+    1535,
+    2870,
+    1786
+   ],
+   "name": "the print CUT_report"
+  },
+  {
+   "box": [
+    130,
+    1830,
+    2870,
+    1980
+   ],
+   "holds": [
+    "The report doesn’t mention the plan."
+   ],
+   "name": "the black line"
+  }
+ ],
+ "size": 1
+}

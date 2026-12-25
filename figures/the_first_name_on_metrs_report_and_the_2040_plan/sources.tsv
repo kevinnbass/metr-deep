@@ -1,0 +1,13 @@
+source_id	what	address	file	saved	sha256_of_the_saved_file
+S1	AI 2040, Comparing Possible Plans, with the authors' own numbers	https://ai-2040.com/supplements/comparing-possible-plans	plan_comparing.html	2026-12-25	7bba2f961fdb45ad4f3798ba6b0439343b71dc4941d3a2a7afa455dcb27cf428
+S2	METR, December 22, 2026, Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models	https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/	metr_dec22.html	2026-12-24	fd2b89bd1b65402c4d7a6c1546ac5a0c33da8b39bf091e930298d9eb1e0376b6
+S3	AI 2040, the page on its authors, with the list of changes	https://ai-2040.com/about	plan_about.html	2026-12-23	f487c5cb17efd380a1d1d7e7d6848fd34a7ed4796b11f5844f3531cebf3f7051
+S4	AI 2040, the summary of Plan A	https://ai-2040.com/summary	plan_summary.html	2026-12-23	b4634c263ae7977ffc11240ea20b5ae0db27deb3dba89ec58fe5abc71738cf7b
+S5	AI 2040, Plan A, the scenario	https://ai-2040.com/	plan_home.html	2026-12-23	e66a119f0818cb8c44613b3e997419eca76319e9bf8371788d7d4f8ef4154be9
+S6	METR, its page on Ryan Greenblatt	https://metr.org/team/ryan-greenblatt/	metr_greenblatt.html	2026-12-24	b8c9083531932bb60e18ca9d49ef8487974915061ffc12382d1c0d5edcfafa08
+S7	METR, Conflict of interest policy, version 1.1	https://metr.org/coi-policy.pdf	metr_coi.pdf	2026-12-24	a669fe710124d8283ec4e0b8867fc85ea50fcaff1e0f8ce8e8cac1125bb03334
+S8	Ryan Greenblatt on X, July 9, 2026	https://x.com/RyanGreenblatt/status/2075254312260055307	x_july9.json	2026-12-24	070c3cd7570cd0b65d0505a4bab3644ca836bffa5660be56c99e0978b7899993
+S9	Ryan Greenblatt on X, July 10, 2026	https://x.com/RyanGreenblatt/status/2075703049117687893	x_july10.json	2026-12-24	9f9951e90c944d024cd1ab4b871ad2ee50ac705636e370a6991e5787a5e27987
+S10	Ryan Greenblatt on X, July 17, 2026	https://x.com/RyanGreenblatt/status/2078226837243928603	x_july17.json	2026-12-24	1f70b2b11fbecb1a2a6fe0d009e30c56fd18da5475b66ea62f871c9062a4398a
+S11	Ryan Greenblatt on X, September 27, 2026	https://x.com/RyanGreenblatt/status/2104268596553957477	x_announcement.json	2026-12-24	1b7043e3a20b25f39f80b12988905384fb7056b9ebaae0ebad41b647d8e81dec
+S12	LessWrong, a comment by ryan_greenblatt, July 12, 2026	https://www.lesswrong.com/posts/E8n93nnEaFeXTbHn5/plans-a-b-c-and-d-for-misalignment-risk?commentId=ED2Kg8KGwGJsSCfMi	lw_all_comments.json	2026-12-24	4467f0c06aa300bf14ebddca4c5e236fead16f19e336db0f0d2cfc05a6190e11

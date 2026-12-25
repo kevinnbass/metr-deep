@@ -1,0 +1,56 @@
+{
+ "sha256": "458f22ad02bcda5e17967f84fa18a437bd89f6e6f806d1f5995b1043eaf64706",
+ "box": null,
+ "document": "METR, Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models, December 22, 2026, CONTRIBUTORS",
+ "words": "Ryan Greenblatt , Ajeya Cotra , Lev McKinney , Josh Engels , and Hjalmar Wijk",
+ "marked_words": "Ryan Greenblatt",
+ "marks": [
+  [
+   0,
+   0,
+   963,
+   133
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2903,
+   133
+  ],
+  [
+   0,
+   159,
+   1464,
+   292
+  ]
+ ],
+ "row_words": [
+  "Ryan Greenblatt , Ajeya Cotra , Lev McKinney , Josh",
+  "Engels , and Hjalmar Wijk"
+ ],
+ "places": [
+  [
+   0,
+   220,
+   2903,
+   353
+  ],
+  [
+   0,
+   412,
+   1464,
+   545
+  ]
+ ],
+ "address": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+ "page_sha256": "fd2b89bd1b65402c4d7a6c1546ac5a0c33da8b39bf091e930298d9eb1e0376b6",
+ "how": "as a browser shows the saved page, the fonts and styles from the network",
+ "seen": "2026-12-25T06:50:21Z",
+ "paper": [
+  249,
+  250,
+  251
+ ]
+}

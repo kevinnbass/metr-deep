@@ -2,6 +2,10 @@
 
 ## Start here
 
+![Two bars, Ryan Greenblatt on the chance that AI takes over: 45 percent if the companies race on, 19 percent with a slowdown plan like his, and below them the row of the plan's six authors and the row of the report's contributors, his name marked in both](figures/the_first_name_on_metrs_report_and_the_2040_plan/CARD.png)
+
+**[The first name on METR's worst-case report on Anthropic's AI is Ryan Greenblatt. In July he was one of six authors of a plan to put off superintelligence until 2040, and he gave AI a 45 percent chance of taking over if the companies race on. The report doesn't mention it](figures/the_first_name_on_metrs_report_and_the_2040_plan/).** The page has what the five authors who gave numbers say, how to read them, the plan in its own words, what METR's report says about its own people, how often the plan's words stand in it (never), METR's rule for conflicts of interest, and what speaks for him and for METR: he said it openly, he doesn't agree with all of the plan, somebody else led the writing, and an opinion isn't among the rule's examples.
+
 ![Two rows of days from September 27 to December 22, 2026, METR's work at Anthropic above and the Secure AI Project below, the question if the two directors are the same man, and four sentences from METR's report, the bill and a post of 2025](figures/metrs_report_on_anthropic_and_a_lobbying_groups_board/CARD.png)
 
 **[METR's report on Anthropic's AI lists its team's conflicts of interest. The first name on it is Ryan Greenblatt. A Ryan Greenblatt is also a director of a group that lobbies to make such checks the law, and the report doesn't mention it](figures/metrs_report_on_anthropic_and_a_lobbying_groups_board/).** No paper says that it's the same man, and the page says so. It has what ties the two and what isn't shown, the days of METR's work at Anthropic next to the days of the Secure AI Project, METR's rule for conflicts of interest, California's bill AB 1, and what speaks for METR: a board seat is legal, this one is unpaid, the rule names no such seat, and METR may have known.
