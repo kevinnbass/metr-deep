@@ -1,0 +1,107 @@
+{
+ "sha256": "79ae8e18ebf8acb9f26feb354f8dfa7c4dd1c04b4ab07f6c09af05e81911fa49",
+ "box": null,
+ "document": "METR, Independent Assessment of Anthropic's Agent Control and Monitoring Systems, December 22, 2026, page 76",
+ "words": "We relied on AI agents throughout this assessment, and they sometimes left out important information without telling us, because they were uncertain whether we had permission to see it. These were Anthropic’s own internal agents (mostly agent ensembles, which we were also assessing). They mediated much of our access to data, implemented most of our experiments, and helped draft, fact-check, and edit this report.",
+ "marked_words": "which we were also assessing). helped draft, fact-check, and edit this report.",
+ "marks": [
+  [
+   3083,
+   244,
+   3688,
+   340
+  ],
+  [
+   5,
+   366,
+   647,
+   462
+  ],
+  [
+   721,
+   488,
+   2530,
+   584
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3663,
+   96
+  ],
+  [
+   0,
+   122,
+   3627,
+   218
+  ],
+  [
+   0,
+   244,
+   3693,
+   340
+  ],
+  [
+   0,
+   366,
+   3427,
+   462
+  ],
+  [
+   0,
+   488,
+   2535,
+   584
+  ]
+ ],
+ "row_words": [
+  "We relied on AI agents throughout this assessment, and they sometimes left out important",
+  "information without telling us, because they were uncertain whether we had permission to",
+  "see it. These were Anthropic’s own internal agents (mostly agent ensembles, which we were",
+  "also assessing). They mediated much of our access to data, implemented most of our",
+  "experiments, and helped draft, fact-check, and edit this report."
+ ],
+ "places": [
+  [
+   66,
+   52,
+   3729,
+   148
+  ],
+  [
+   66,
+   176,
+   3693,
+   272
+  ],
+  [
+   66,
+   299,
+   3759,
+   395
+  ],
+  [
+   66,
+   423,
+   3493,
+   519
+  ],
+  [
+   66,
+   546,
+   2601,
+   642
+  ]
+ ],
+ "address": "https://metr.org/anthropic-control-assessment-dec-2026.pdf",
+ "page_sha256": "b1e3d1591d126c3418b1bd26530011a56c3fcd7e56817142384d5050d1ad7511",
+ "how": "as pdftoppm draws page 76 of the saved PDF, the whole paragraph",
+ "seen": "2026-12-25T06:11:06Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

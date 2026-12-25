@@ -1,0 +1,298 @@
+{
+ "card": {
+  "above": [
+   {
+    "cut": "CUT_title",
+    "marks": [
+     [
+      5,
+      0,
+      2529,
+      209
+     ]
+    ],
+    "over": "METR, December 22, 2026, page 1:",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "wide": 1500,
+    "words": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems"
+   }
+  ],
+  "below": [
+   {
+    "cut": "CUT_page76",
+    "marks": [
+     [
+      3083,
+      244,
+      3688,
+      340
+     ],
+     [
+      5,
+      366,
+      647,
+      462
+     ],
+     [
+      721,
+      488,
+      2530,
+      584
+     ]
+    ],
+    "over": "Page 76:",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "wide": 2668,
+    "words": "We relied on AI agents throughout this assessment, and they sometimes left out important information without telling us, because they were uncertain whether we had permission to see it. These were Anthropic’s own internal agents (mostly agent ensembles, which we were also assessing). They mediated much of our access to data, implemented most of our experiments, and helped draft, fact-check, and edit this report."
+   }
+  ],
+  "foot": [
+   "METR says all of this itself, and its report isn’t kind to Anthropic. The three authors that it",
+   "names are people. The agents ran most of the experiments, not all of them."
+  ],
+  "from_": 1560,
+  "high": 2706,
+  "kind": "twocols",
+  "rows": [
+   {
+    "fill": "#c96442",
+    "ink": "#ffffff",
+    "left": "Who was tested?",
+    "right": "Anthropic’s AI"
+   },
+   {
+    "fill": "#c96442",
+    "ink": "#ffffff",
+    "left": "Who ran most of the experiments?",
+    "right": "Anthropic’s AI"
+   },
+   {
+    "fill": "#c96442",
+    "ink": "#ffffff",
+    "left": "Who helped write the report?",
+    "right": "Anthropic’s AI"
+   },
+   {
+    "fill": "#c96442",
+    "ink": "#ffffff",
+    "left": "Who helped fact-check it?",
+    "right": "Anthropic’s AI"
+   }
+  ],
+  "title": [
+   "This report is called “Independent Assessment.”",
+   "The AI that was tested helped write it."
+  ],
+  "title_size": 100,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2337,
+    220
+   ],
+   "text": "This report is called “Independent Assessment.”"
+  },
+  {
+   "box": [
+    130,
+    254,
+    1867,
+    349
+   ],
+   "text": "The AI that was tested helped write it."
+  },
+  {
+   "box": [
+    130,
+    2524,
+    2460,
+    2591
+   ],
+   "text": "names are people. The agents ran most of the experiments, not all of them."
+  },
+  {
+   "box": [
+    130,
+    2431,
+    2856,
+    2498
+   ],
+   "text": "METR says all of this itself, and its report isn’t kind to Anthropic. The three authors that it"
+  },
+  {
+   "box": [
+    130,
+    425,
+    1115,
+    484
+   ],
+   "text": "METR, December 22, 2026, page 1:"
+  },
+  {
+   "box": [
+    170,
+    1006,
+    779,
+    1063
+   ],
+   "text": "Who was tested?"
+  },
+  {
+   "box": [
+    1689,
+    980,
+    2600,
+    1106
+   ],
+   "text": "Anthropic’s AI"
+  },
+  {
+   "box": [
+    170,
+    1202,
+    1379,
+    1272
+   ],
+   "text": "Who ran most of the experiments?"
+  },
+  {
+   "box": [
+    1689,
+    1176,
+    2600,
+    1302
+   ],
+   "text": "Anthropic’s AI"
+  },
+  {
+   "box": [
+    170,
+    1398,
+    1196,
+    1468
+   ],
+   "text": "Who helped write the report?"
+  },
+  {
+   "box": [
+    1689,
+    1372,
+    2600,
+    1498
+   ],
+   "text": "Anthropic’s AI"
+  },
+  {
+   "box": [
+    170,
+    1594,
+    1098,
+    1664
+   ],
+   "text": "Who helped fact-check it?"
+  },
+  {
+   "box": [
+    1689,
+    1568,
+    2600,
+    1694
+   ],
+   "text": "Anthropic’s AI"
+  },
+  {
+   "box": [
+    130,
+    1758,
+    374,
+    1817
+   ],
+   "text": "Page 76:"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    499,
+    2870,
+    900
+   ],
+   "name": "the print CUT_title"
+  },
+  {
+   "box": [
+    130,
+    944,
+    2870,
+    1124
+   ],
+   "holds": [
+    "Who was tested?",
+    "Anthropic’s AI"
+   ],
+   "name": "row 0"
+  },
+  {
+   "box": [
+    130,
+    1140,
+    2870,
+    1320
+   ],
+   "holds": [
+    "Who ran most of the experiments?",
+    "Anthropic’s AI"
+   ],
+   "name": "row 1"
+  },
+  {
+   "box": [
+    130,
+    1336,
+    2870,
+    1516
+   ],
+   "holds": [
+    "Who helped write the report?",
+    "Anthropic’s AI"
+   ],
+   "name": "row 2"
+  },
+  {
+   "box": [
+    130,
+    1532,
+    2870,
+    1712
+   ],
+   "holds": [
+    "Who helped fact-check it?",
+    "Anthropic’s AI"
+   ],
+   "name": "row 3"
+  },
+  {
+   "box": [
+    130,
+    1832,
+    2870,
+    2314
+   ],
+   "name": "the print CUT_page76"
+  }
+ ],
+ "size": 1
+}

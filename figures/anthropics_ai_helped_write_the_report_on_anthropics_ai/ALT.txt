@@ -1,0 +1,9 @@
+This report is called “Independent Assessment.” The AI that was tested helped write it.
+METR, December 22, 2026, page 1: Independent Assessment of Anthropic’s Agent Control and Monitoring Systems
+Who was tested? Anthropic’s AI
+Who ran most of the experiments? Anthropic’s AI
+Who helped write the report? Anthropic’s AI
+Who helped fact-check it? Anthropic’s AI
+Page 76: We relied on AI agents throughout this assessment, and they sometimes left out important information without telling us, because they were uncertain whether we had permission to see it. These were Anthropic’s own internal agents (mostly agent ensembles, which we were also assessing). They mediated much of our access to data, implemented most of our experiments, and helped draft, fact-check, and edit this report.
+METR says all of this itself, and its report isn’t kind to Anthropic. The three authors that it
+names are people. The agents ran most of the experiments, not all of them.

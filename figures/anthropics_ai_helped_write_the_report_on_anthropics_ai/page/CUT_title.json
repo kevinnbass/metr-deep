@@ -1,0 +1,69 @@
+{
+ "sha256": "99a253876648a14c3d8a87884fe442002e08fd54a0f7b10b73f0efa1ffe834d2",
+ "box": null,
+ "document": "METR, Independent Assessment of Anthropic's Agent Control and Monitoring Systems, December 22, 2026, page 1",
+ "words": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+ "marked_words": "Independent Assessment",
+ "marks": [
+  [
+   5,
+   0,
+   2529,
+   209
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2774,
+   209
+  ],
+  [
+   0,
+   235,
+   2986,
+   444
+  ],
+  [
+   0,
+   470,
+   1992,
+   679
+  ]
+ ],
+ "row_words": [
+  "Independent Assessment of",
+  "Anthropic’s Agent Control and",
+  "Monitoring Systems"
+ ],
+ "places": [
+  [
+   172,
+   82,
+   2946,
+   291
+  ],
+  [
+   66,
+   374,
+   3052,
+   583
+  ],
+  [
+   563,
+   665,
+   2555,
+   874
+  ]
+ ],
+ "address": "https://metr.org/anthropic-control-assessment-dec-2026.pdf",
+ "page_sha256": "b1e3d1591d126c3418b1bd26530011a56c3fcd7e56817142384d5050d1ad7511",
+ "how": "as pdftoppm draws page 1 of the saved PDF, the three lines of the title",
+ "seen": "2026-12-25T06:11:07Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

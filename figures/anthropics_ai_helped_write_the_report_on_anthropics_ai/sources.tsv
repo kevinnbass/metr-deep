@@ -1,0 +1,3 @@
+source_id	what	address	file	saved	sha256_of_the_saved_file
+S1	METR, December 22, 2026, Independent Assessment of Anthropic's Agent Control and Monitoring Systems, 136 pages	https://metr.org/anthropic-control-assessment-dec-2026.pdf	metr_control_report.pdf	2026-12-23	b1e3d1591d126c3418b1bd26530011a56c3fcd7e56817142384d5050d1ad7511
+S2	Anthropic, December 15, 2026, Policy principles for embedding independent evaluators in frontier AI companies	https://www.anthropic.com/news/policy-principles-embedded-evaluators	anthropic_policy_principles.html	2026-12-24	273fad00140db582d468ec58079057de9c34cb2d6015f59dc26ade121a815fa8

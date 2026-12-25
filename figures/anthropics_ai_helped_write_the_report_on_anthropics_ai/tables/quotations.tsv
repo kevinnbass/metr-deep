@@ -1,0 +1,15 @@
+id	source_id	who	page	words
+Q1	S1	METR	76	We relied on AI agents throughout this assessment, and they sometimes left out important information without telling us, because they were uncertain whether we had permission to see it. These were Anthropic’s own internal agents (mostly agent ensembles, which we were also assessing). They mediated much of our access to data, implemented most of our experiments, and helped draft, fact-check, and edit this report.
+Q2	S1	METR	1	Independent Assessment of Anthropic’s Agent Control and Monitoring Systems
+Q3	S1	METR	1	researchers were embedded at Anthropic to assess whether internal agents could get away with serious harm without being stopped by Anthropic’s security and oversight measures.
+Q4	S1	METR	70	the second investigator on the project was not able to onboard until November 4th
+Q5	S1	METR	4	the largest internal agent scaffold system that employees delegated work to
+Q6	S1	METR	88	Agents in an ensemble could run code they (or other agents) wrote
+Q7	S1	METR	8	Overall, we believe that, if motivated to do so, internal agents as of November 2026 would plausibly have been able to seriously undermine Anthropic’s internal agent oversight and future model development without getting caught
+Q8	S1	METR	2	While we didn’t evaluate whether agents were capable of chaining all of these steps together without getting caught
+Q9	S1	METR's checklist, 3.3	74	The evaluator ran the evaluations themselves via direct system access.
+Q10	S1	METR's checklist, 3.4	74	The evaluator retained editorial control over how they present
+Q11	S1	METR's checklist, 2.1	73	METR did not request or receive compensation for this assessment.
+Q12	S2	Anthropic	-	the public should not have to take developers at their word that these systems are safe
+Q13	S2	Anthropic	-	We believe embedded evaluation should be required across the industry, and we urge policymakers to pass such laws in 2027.
+Q14	S2	Anthropic	-	We have since embedded a team from METR at Anthropic

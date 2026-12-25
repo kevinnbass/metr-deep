@@ -1,0 +1,59 @@
+{
+ "card": {
+  "title": [
+   "This report is called \"Independent Assessment.\"",
+   "The AI that was tested helped write it."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "METR says all of this itself, and its report isn't kind to Anthropic. The three authors that it",
+   "names are people. The agents ran most of the experiments, not all of them."
+  ]
+ },
+ "picture": {
+  "kind": "twocols",
+  "table": "who_did_what",
+  "tables": [
+   "who_did_what"
+  ],
+  "high": 2706,
+  "title_size": 100,
+  "many": 4,
+  "left": "question",
+  "right": "who",
+  "fills": [
+   [
+    "#c96442",
+    "#ffffff"
+   ],
+   [
+    "#c96442",
+    "#ffffff"
+   ],
+   [
+    "#c96442",
+    "#ffffff"
+   ],
+   [
+    "#c96442",
+    "#ffffff"
+   ]
+  ],
+  "above": [
+   {
+    "over": "METR, December 22, 2026, page 1:",
+    "cut": "CUT_title",
+    "wide": 1500
+   }
+  ],
+  "below": [
+   {
+    "over": "Page 76:",
+    "cut": "CUT_page76",
+    "wide": 2668
+   }
+  ],
+  "from": 1560
+ }
+}

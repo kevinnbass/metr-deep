@@ -2,6 +2,10 @@
 
 ## Start here
 
+![The title Independent Assessment of METR's report, four questions with the same answer, Anthropic's AI: who was tested, who ran most of the experiments, who helped write the report, who helped fact-check it, and below them the passage on page 76](figures/anthropics_ai_helped_write_the_report_on_anthropics_ai/CARD.png)
+
+**[METR spent two months at Anthropic to find out if its AI could do serious harm and get away with it. Anthropic's own AI helped to draft, fact-check and edit the report](figures/anthropics_ai_helped_write_the_report_on_anthropics_ai/).** METR says it itself, on page 76 of its report of December 22, 2026 on Anthropic's agent control and monitoring. The page has that passage whole, who chose the questions, what the report found, and what speaks for METR: it tells you all of this, three people stand on the report as its authors, and it isn't kind to Anthropic.
+
 ![Two bars, Ryan Greenblatt on the chance that AI takes over: 45 percent if the companies race on, 19 percent with a slowdown plan like his, and below them the row of the plan's six authors and the row of the report's contributors, his name marked in both](figures/the_first_name_on_metrs_report_and_the_2040_plan/CARD.png)
 
 **[The first name on METR's worst-case report on Anthropic's AI is Ryan Greenblatt. In July he was one of six authors of a plan to put off superintelligence until 2040, and he gave AI a 45 percent chance of taking over if the companies race on. The report doesn't mention it](figures/the_first_name_on_metrs_report_and_the_2040_plan/).** The page has what the five authors who gave numbers say, how to read them, the plan in its own words, what METR's report says about its own people, how often the plan's words stand in it (never), METR's rule for conflicts of interest, and what speaks for him and for METR: he said it openly, he doesn't agree with all of the plan, somebody else led the writing, and an opinion isn't among the rule's examples.
