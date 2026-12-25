@@ -1,0 +1,95 @@
+{
+ "card": {
+  "title": [
+   "Anthropic could veto four reviews",
+   "of its own risk reports."
+  ],
+  "under": "",
+  "foot_size": 54,
+  "foot": [
+   "Both sentences are true: the first is about the new contract, the review of October 20",
+   "was still done under the old one. The testers wrote about the veto in their reviews",
+   "themselves, and nobody says that Anthropic used it. By their own words next to nothing",
+   "was cut from these four. METR's reviews of Anthropic since November don't have a",
+   "veto any more. OpenAI had to approve METR's report on GPT-5 in 2025, too. METR",
+   "and SecureBio test AI models, \"IVOs\" are such testers. A day later Anthropic took out",
+   "the word \"narrow\". Sources: anthropic.com, metr.org, securebio.org."
+  ]
+ },
+ "picture": {
+  "kind": "foursheets",
+  "table": "reviews",
+  "tables": [
+   "reviews"
+  ],
+  "high": 3750,
+  "title_size": 126,
+  "columns": {
+   "day": "published",
+   "who": "who",
+   "words": "the_words_on_anthropics_right",
+   "address": "address"
+  },
+  "word": "veto",
+  "sheets": [
+   {
+    "day_in_the_table": "2026-03-12",
+    "month": "March",
+    "who": "METR",
+    "about": [
+     "on Claude",
+     "Opus 4.6"
+    ]
+   },
+   {
+    "day_in_the_table": "2026-05-08",
+    "month": "May",
+    "who": "METR",
+    "about": [
+     "on automated",
+     "AI research"
+    ]
+   },
+   {
+    "day_in_the_table": "2026-07",
+    "month": "July",
+    "who": "SecureBio",
+    "about": [
+     "on chemical and",
+     "biological weapons"
+    ]
+   },
+   {
+    "day_in_the_table": "2026-10-20",
+    "month": "October",
+    "who": "METR",
+    "about": [
+     "on AI that does",
+     "harm on its own"
+    ]
+   }
+  ],
+  "stop": [
+   "could",
+   "veto"
+  ],
+  "below": "All four came out. Anthropic could have stopped each of them.",
+  "prints": [
+   {
+    "cut": "CUT_cant",
+    "size": 0.575,
+    "over": "Anthropic, October 15 (wording of Oct. 16):"
+   },
+   {
+    "cut": "CUT_had",
+    "size": 0.5,
+    "over": "METR, October 20:"
+   },
+   {
+    "cut": "CUT_law",
+    "size": 0.7,
+    "over": "What Anthropic wants in the law, December 15:"
+   }
+  ]
+ }
+}

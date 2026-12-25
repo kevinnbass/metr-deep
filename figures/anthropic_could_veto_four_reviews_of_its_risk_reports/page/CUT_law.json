@@ -1,0 +1,89 @@
+{
+ "sha256": "424388147e391cb789d4039acf10f80a8850cce91c60200419543d8e0e939aa9",
+ "box": null,
+ "document": "Anthropic, Policy principles for embedding independent evaluators in frontier AI companies, December 15, 2026",
+ "words": "IVOs should be able to publish their key findings on both internal and released models without the developer’s editorial control, even when those findings are unfavorable.",
+ "marked_words": "without the developer’s editorial control,",
+ "marks": [
+  [
+   2241,
+   171,
+   2955,
+   316
+  ],
+  [
+   5,
+   342,
+   1716,
+   487
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2922,
+   145
+  ],
+  [
+   0,
+   171,
+   2960,
+   316
+  ],
+  [
+   0,
+   342,
+   2758,
+   487
+  ],
+  [
+   0,
+   513,
+   1514,
+   658
+  ]
+ ],
+ "row_words": [
+  "IVOs should be able to publish their key findings",
+  "on both internal and released models without the",
+  "developer’s editorial control, even when those",
+  "findings are unfavorable."
+ ],
+ "places": [
+  [
+   66,
+   61,
+   2988,
+   206
+  ],
+  [
+   66,
+   257,
+   3026,
+   402
+  ],
+  [
+   66,
+   453,
+   2824,
+   598
+  ],
+  [
+   66,
+   650,
+   1580,
+   795
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+ "page_sha256": "273fad00140db582d468ec58079057de9c34cb2d6015f59dc26ade121a815fa8",
+ "how": "whole sentences of the saved page as a browser shows it, nothing set anew",
+ "seen": "2026-12-24T22:17:19Z",
+ "paper": [
+  250,
+  249,
+  245
+ ]
+}

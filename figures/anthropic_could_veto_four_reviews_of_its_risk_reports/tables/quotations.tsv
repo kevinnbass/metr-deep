@@ -1,0 +1,51 @@
+id	source_id	who	words
+Q1	S1	Anthropic	Anthropic can't veto publication, but we can require them to redact information if it falls into predefined categories such as reproducing confidential IP. (Anthropic ultimately decides what information does and does not fall into these categories, although METR reserves the right to make certain statements about the level of access and information it received.)
+Q2	S12	METR	Anthropic had the right to veto publication of this review and to redact any part of it.
+Q3	S12	METR	The authors of this review were engaged prior to the "An update on independent evaluators" announcement and did not have the level of access to information described in that post. We expect future engagements to be governed by different terms.
+Q4	S12	METR	No redactions were made to our review and we did not change any of our conclusions during the publication review process.
+Q5	S7	METR	As we are still piloting the review process, Anthropic also had the general ability to veto the publication of METR's review, and allowed us to speak publicly about the fact that we were reviewing the Sabotage Risk Report throughout the duration of the entire review process.
+Q6	S7	METR	METR aims to move in the direction of restricting publication review to purely cover redactions (and not include general veto rights) in the future.
+Q7	S7	METR	Anthropic's editorial control was primarily in place to redact sensitive information from our review
+Q8	S7	METR	METR rephrased one minor issue to be less revealing
+Q9	S7	METR	Those are the only redactions that happened.
+Q10	S7	METR	Anthropic also had the general ability to veto the publication of METR's review
+Q11	S9	METR	Anthropic also had the general ability to veto the publication of METR's review, and allowed us to speak publicly about the fact that we were reviewing the report
+Q12	S9	METR	No redactions happened.
+Q13	S11	SecureBio	Anthropic reviewed it and had the right to veto and/or redact sensitive or proprietary information; they exercised neither right.
+Q14	S11	SecureBio	Anthropic did not have editorial control over the final public report.
+Q15	S5	METR	As a result of our mutual nondisclosure agreement, this document went through a publication review process by Anthropic.
+Q16	S5	METR	They did not make any modifications and agreed to link to our write-up as is.
+Q17	S5	METR	We had an informal understanding that this publication review process was intended to ensure that we would not leak confidential information, rather than approving conclusions about safety or risk.
+Q18	S13	METR	Anthropic had rights to redact any non-public information in this post.
+Q19	S13	METR	All redactions that were important to our conclusions are described in the report below.
+Q20	S1	Anthropic	Over the past year, we've worked with METR on several reviews of our Risk Reports
+Q21	S1	Anthropic	Updated on October 16 to clarify METR's current project terms with Anthropic.
+Q22	S1	Anthropic	Updated on October 15 to clarify SecureBio's current project terms with Anthropic.
+Q23	S1	Anthropic	evaluators can publish their findings with our approval
+Q24	S1	Anthropic	SecureBio is in the process of reviewing the chemical and biological weapons chapter of our August Risk Report, after completing and publishing a pilot review of our previous risk report.
+Q25	S1	Anthropic	we can require them to redact information if it falls into predefined categories such as reproducing confidential IP. (Anthropic ultimately decides what information does and does not fall into these categories,
+Q26	S1	Anthropic	METR reserves the right to make certain statements about the level of access and information it received.
+Q27	S2	TechCrunch	the company has given up the right to block them
+Q28	S2	TechCrunch	Evaluators in the bottom tier, like biosecurity nonprofit SecureBio, run narrow reviews and require Anthropic's approval to publish.
+Q29	S3	Anthropic, first version	we can require them to redact information if it falls into narrow, predefined categories like the ones above.
+Q30	S3	Anthropic, first version	METR is free to characterize our redactions publicly, and say whether it believes the redactions were justified, as long as it does so without revealing the redacted information.
+Q31	S2	Anthropic, first version, by TechCrunch	we can require them to redact information if it falls into narrow, pre-defined categories
+Q32	S4	SecureBio	This description did not reflect the agreement we have with Anthropic, and Anthropic has since revised it.
+Q33	S11	SecureBio	in this engagement Anthropic could choose to restrict publication via its (1) right to veto and (2) right to redact
+Q34	S4	SecureBio	Under the terms of this assessment, we may publish our results and methodology without Anthropic's approval.
+Q35	S14	METR	While we were able to freely share our highest-level conclusions about risk, Anthropic redacted a majority of the evidence we found most informative for these conclusions.
+Q36	S14	Anthropic, by METR	aimed at removing confidential information that could accelerate other AI developers.
+Q37	S14	METR	We agree that Anthropic's redactions were limited to confidential information that could potentially accelerate other AI developers, though most of the redacted information was very high-level.
+Q38	S15	METR	Under our embedded evaluation contract, Anthropic could not veto publication.
+Q39	S16	Anthropic	IVOs should be able to publish their key findings on both internal and released models without the developer's editorial control, even when those findings are unfavorable.
+Q40	S16	Anthropic	the terms of that work don't exactly match everything we recommend below
+Q41	S16	Anthropic	we urge policymakers to pass such laws in 2027
+Q42	S17	Carnegie Endowment	This review did not have full editorial independence from Anthropic, although METR states that Anthropic made only minor redactions.
+Q43	S18	METR	giving counterparties veto power over our object-level outputs, as long as we have the right to disclose that they could do so.
+Q44	S19	METR	OpenAI's comms and legal team required review and approval of this post (the latter is not true of any other METR reports shared on our website).
+Q45	S19	METR	We had an informal understanding with OpenAI that their review was checking for confidentiality / IP issues, rather than approving conclusions about safety or risk.
+Q46	S20	METR	OpenAI's comms and legal team required review and approval of this post.
+Q47	S21	METR	did not have approval rights over this final report
+Q48	S22	METR	OpenAI had the right to redact from this public version any information that OpenAI (in its sole discretion) determined to be confidential or otherwise sensitive.
+Q49	S23	Anthropic	we have continued to conduct pilot external reviews
+Q50	S24	California's bill AB 1	A large frontier developer shall not direct, control, approve, modify, or otherwise interfere with, the findings, conclusions, or submission of a report prepared by an embedded evaluator pursuant to this section except as expressly authorized by this section.

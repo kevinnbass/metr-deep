@@ -1,0 +1,96 @@
+{
+ "sha256": "b8dfbf658643a11b7bb41ceab9effdf2a81eec95c5835a12fe1f5ff73d44707a",
+ "box": null,
+ "document": "Anthropic, An update on independent evaluators, October 15, 2026, as it stands since October 16",
+ "words": "Anthropic can’t veto publication, but we can require them to redact information if it falls into predefined categories such as reproducing confidential IP.",
+ "marked_words": "can’t veto publication,",
+ "marks": [
+  [
+   645,
+   0,
+   1977,
+   146
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2211,
+   146
+  ],
+  [
+   0,
+   172,
+   1793,
+   318
+  ],
+  [
+   0,
+   344,
+   2188,
+   490
+  ],
+  [
+   0,
+   516,
+   1872,
+   662
+  ],
+  [
+   0,
+   688,
+   912,
+   834
+  ]
+ ],
+ "row_words": [
+  "Anthropic can’t veto publication, but",
+  "we can require them to redact",
+  "information if it falls into predefined",
+  "categories such as reproducing",
+  "confidential IP."
+ ],
+ "places": [
+  [
+   66,
+   63,
+   2277,
+   209
+  ],
+  [
+   66,
+   259,
+   1859,
+   405
+  ],
+  [
+   66,
+   455,
+   2254,
+   601
+  ],
+  [
+   66,
+   651,
+   1938,
+   797
+  ],
+  [
+   66,
+   847,
+   978,
+   993
+  ]
+ ],
+ "left_out_after": "(Anthropic ultimately decides what information does and does not fall into these categories, although METR reserves the right to make certain statements about the level of access and information it received.)",
+ "address": "https://www.anthropic.com/news/an-update-on-independent-evaluators",
+ "page_sha256": "46cddb453accd25fc87a94efe2d046f24cb3b80fe1b08bbd4d7ef46aa46e89b1",
+ "how": "whole sentences of the saved page as a browser shows it, nothing set anew",
+ "seen": "2026-12-24T22:17:21Z",
+ "paper": [
+  250,
+  249,
+  245
+ ]
+}

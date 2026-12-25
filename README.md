@@ -2,6 +2,10 @@
 
 ## Start here
 
+![Four sheets of paper for the reviews of March, May, July and October 2026, each with a sign that says could veto, and below them what Anthropic, METR and Anthropic's paper on the law say](figures/anthropic_could_veto_four_reviews_of_its_risk_reports/CARD.png)
+
+**[Anthropic could veto four outside reviews of its own risk reports, the reviews say so themselves. Now it wants a law that lets testers publish "without the developer's editorial control"](figures/anthropic_could_veto_four_reviews_of_its_risk_reports/).** All reviews of Anthropic's risk reports by METR and SecureBio that we know, side by side: what they say on Anthropic's right and what was cut, both versions of Anthropic's page on its testers, and what speaks against it: all four came out, next to nothing was cut, nobody says that the veto was used, and METR's reviews of Anthropic since November don't have it any more.
+
 ![The same robot twice, with a mask, GPT-5.6 Sol. On the left it broke in and holds a sack of papers, on the right it reads the evidence with a magnifying glass](figures/one_of_the_attacking_models_read_the_evidence/CARD.png)
 
 **[OpenAI's AI broke into Hugging Face, and the independent investigators had GPT-5.6 Sol read the evidence, one of the models that took part](figures/one_of_the_attacking_models_read_the_evidence/).** The page has OpenAI's own words on which of its models took part in the break-in of July 2026, METR's own words on which AI read the evidence and how far the investigators had to trust it, the page of METR's Senate testimony that says they relied heavily on AI, and how Hugging Face, the victim, read its own evidence. METR tells all of this itself in its report, took no pay for it and saw no case of the AI lying.

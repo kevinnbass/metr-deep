@@ -1,0 +1,70 @@
+{
+ "sha256": "08712046c5c28a83d05f56b12fe5f4b9c6305d663696e88fa44d4eace939175e",
+ "box": null,
+ "document": "METR, review of the section on misalignment in Anthropic's risk report of August 2026, October 20, 2026",
+ "words": "Anthropic had the right to veto publication of this review and to redact any part of it.",
+ "marked_words": "had the right to veto",
+ "marks": [
+  [
+   738,
+   0,
+   2157,
+   161
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2162,
+   161
+  ],
+  [
+   0,
+   187,
+   2220,
+   348
+  ],
+  [
+   0,
+   374,
+   1411,
+   535
+  ]
+ ],
+ "row_words": [
+  "Anthropic had the right to veto",
+  "publication of this review and to",
+  "redact any part of it."
+ ],
+ "places": [
+  [
+   66,
+   66,
+   2228,
+   227
+  ],
+  [
+   66,
+   303,
+   2286,
+   464
+  ],
+  [
+   66,
+   540,
+   1477,
+   701
+  ]
+ ],
+ "left_out_after": "No redactions were made to our review and we did not change any of our conclusions during the publication review process.",
+ "address": "https://metr.org/blog/2026-10-20-misalignment-risk-report-august-2026-review/",
+ "page_sha256": "a91b19adbf3f87fd03f0ab56d9a53328ffaff1e28de948be62c87fd6a3fcae80",
+ "how": "whole sentences of the saved page as a browser shows it, nothing set anew",
+ "seen": "2026-12-24T22:17:20Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

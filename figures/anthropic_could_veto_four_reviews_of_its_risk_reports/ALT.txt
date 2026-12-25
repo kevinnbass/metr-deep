@@ -1,0 +1,13 @@
+Anthropic could veto four reviews of its own risk reports.
+4 sheets of paper in a row, each with a stop mark that says could veto: March, METR, on Claude Opus 4.6; May, METR, on automated AI research; July, SecureBio, on chemical and biological weapons; October, METR, on AI that does harm on its own.
+All four came out. Anthropic could have stopped each of them.
+Anthropic, October 15 (wording of Oct. 16): Anthropic can’t veto publication, but we can require them to redact information if it falls into predefined categories such as reproducing confidential IP.
+METR, October 20: Anthropic had the right to veto publication of this review and to redact any part of it.
+What Anthropic wants in the law, December 15: IVOs should be able to publish their key findings on both internal and released models without the developer’s editorial control, even when those findings are unfavorable.
+Both sentences are true: the first is about the new contract, the review of October 20
+was still done under the old one. The testers wrote about the veto in their reviews
+themselves, and nobody says that Anthropic used it. By their own words next to nothing
+was cut from these four. METR’s reviews of Anthropic since November don’t have a
+veto any more. OpenAI had to approve METR’s report on GPT-5 in 2025, too. METR
+and SecureBio test AI models, “IVOs” are such testers. A day later Anthropic took out
+the word “narrow”. Sources: anthropic.com, metr.org, securebio.org.
